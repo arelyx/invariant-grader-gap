@@ -43,7 +43,7 @@ without editing those paths. The result files are complete and can be read as th
 |---|---|
 | Rerun the 291 undecided with a longer limit | done (`nov23/x_undecided`) |
 | Rerun the overflow cases with `--ir`, across all candidates | done (`nov23/x_overflow`, Task A and Task B) |
-| Second model family, or Wonda's 0.6B and 1.7B | done for a second family (`nov23/x_lake`); the smaller Wonda models were not graded here |
+| Second model family, or Wonda's 0.6B and 1.7B | done for a second family (`nov23/x_lake`). Wonda's 0.6B model was started on 30 November and is only partly graded (`nov30/x_wonda_small`): 811 of 2,875 usable answers accepted at bound 10, UAutomizer decided 643 of those (642 proved, 1 refuted pointer comparison), and it never ran on the other 2,064, so there is no rate. No 1.7B model under the Wonda name exists. |
 | Long-loop analysis | pull request 1; see the note below |
 | Trace the 23 pointer cases | answered in `nov23/x_pointer` |
 | Figures | drafts in `nov30/fig_*.png` |
@@ -80,6 +80,7 @@ Later the same evening (`nov30/notes.md`, items 7 to 10):
 
 ## Open
 
+- Finish grading Wonda's 0.6B model (`nov30/x_wonda_small/notes.md` says how).
 - How to state the headline: 0.4% for the 11 November models against 1.2% for the Coder base
   model, and the two differ in kind.
 - 441 base-model invariants and 160 earlier ones have no UAutomizer verdict.
