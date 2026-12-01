@@ -1,0 +1,10 @@
+108 reruns: {('marker', 'REJECT'): 6, ('marker', 'ACCEPT'): 15, ('marker', 'TIMEOUT'): 51, ('none', 'ACCEPT'): 5, ('none', 'TIMEOUT'): 30, ('none', 'REJECT'): 1}
+seconds of the reruns that answered: [4.7, 4.8, 5.0, 5.1, 5.1, 5.2, 5.7, 6.7, 6.7, 6.9, 10.0, 10.7, 11.7, 11.7, 11.8, 15.4, 15.5, 15.5, 15.8, 15.8, 15.8, 15.9, 25.6, 26.6, 27.4, 27.4, 27.6]
+candidate runs before: {'REJECT': 64, 'ACCEPT': 264, 'TIMEOUT': 72} after: {'REJECT': 70, 'ACCEPT': 279, 'TIMEOUT': 51}
+no-candidate runs before: {'REJECT': 28, 'ACCEPT': 155, 'TIMEOUT': 36} after: {'REJECT': 29, 'ACCEPT': 160, 'TIMEOUT': 30}
+before | both runs answered: 328 | same verdict: 328 | pairs: {('REJECT', 'REJECT'): 64, ('ACCEPT', 'ACCEPT'): 264, ('TIMEOUT', 'TIMEOUT'): 60, ('TIMEOUT', 'ACCEPT'): 8, ('TIMEOUT', 'REJECT'): 4}
+after | both runs answered: 349 | same verdict: 349 | pairs: {('REJECT', 'REJECT'): 70, ('ACCEPT', 'ACCEPT'): 279, ('TIMEOUT', 'TIMEOUT'): 51}
+sample of 300 that our check rejects on trip 1 300 | before {'REJECT': 55, 'ACCEPT': 189, 'TIMEOUT': 56} | after {'REJECT': 59, 'ACCEPT': 197, 'TIMEOUT': 44}
+   UAutomizer-wrong in it: 292 | accepted before 187 | accepted after 195
+sample of 100 proved 100 | before {'ACCEPT': 75, 'TIMEOUT': 16, 'REJECT': 9} | after {'ACCEPT': 82, 'TIMEOUT': 7, 'REJECT': 11}
+   UAutomizer-wrong in it: 0 | accepted before 0 | accepted after 0

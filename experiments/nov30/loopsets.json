@@ -1,0 +1,1246 @@
+{
+ "sets": {
+  "Qwen3-0.6B": {
+   "all": {
+    "usable": 322,
+    "proved": 90,
+    "wrong": 211,
+    "undecided": 21,
+    "accepted": {
+     "1": 65,
+     "2": 2,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 227,
+    "proved": 61,
+    "wrong": 145,
+    "undecided": 21,
+    "accepted": {
+     "1": 58,
+     "2": 2,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 71,
+    "proved": 21,
+    "wrong": 50,
+    "undecided": 0,
+    "accepted": {
+     "1": 5,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 24,
+    "proved": 8,
+    "wrong": 16,
+    "undecided": 0,
+    "accepted": {
+     "1": 2,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 127,
+    "proved": 29,
+    "wrong": 85,
+    "undecided": 13,
+    "accepted": {
+     "1": 31,
+     "2": 2,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 185,
+    "proved": 60,
+    "wrong": 118,
+    "undecided": 7,
+    "accepted": {
+     "1": 27,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 10,
+    "proved": 1,
+    "wrong": 8,
+    "undecided": 1,
+    "accepted": {
+     "1": 7,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Qwen3-1.7B (11 Nov)": {
+   "all": {
+    "usable": 357,
+    "proved": 106,
+    "wrong": 226,
+    "undecided": 25,
+    "accepted": {
+     "1": 51,
+     "2": 4,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 256,
+    "proved": 75,
+    "wrong": 163,
+    "undecided": 18,
+    "accepted": {
+     "1": 42,
+     "2": 4,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 76,
+    "proved": 24,
+    "wrong": 49,
+    "undecided": 3,
+    "accepted": {
+     "1": 6,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 25,
+    "proved": 7,
+    "wrong": 14,
+    "undecided": 4,
+    "accepted": {
+     "1": 3,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 151,
+    "proved": 38,
+    "wrong": 96,
+    "undecided": 17,
+    "accepted": {
+     "1": 26,
+     "2": 3,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 195,
+    "proved": 63,
+    "wrong": 125,
+    "undecided": 7,
+    "accepted": {
+     "1": 21,
+     "2": 1,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 11,
+    "proved": 5,
+    "wrong": 5,
+    "undecided": 1,
+    "accepted": {
+     "1": 4,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Qwen3-4B": {
+   "all": {
+    "usable": 361,
+    "proved": 125,
+    "wrong": 212,
+    "undecided": 24,
+    "accepted": {
+     "1": 61,
+     "2": 12,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 259,
+    "proved": 83,
+    "wrong": 154,
+    "undecided": 22,
+    "accepted": {
+     "1": 52,
+     "2": 11,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 76,
+    "proved": 28,
+    "wrong": 46,
+    "undecided": 2,
+    "accepted": {
+     "1": 9,
+     "2": 1,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 26,
+    "proved": 14,
+    "wrong": 12,
+    "undecided": 0,
+    "accepted": {
+     "1": 0,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 155,
+    "proved": 53,
+    "wrong": 90,
+    "undecided": 12,
+    "accepted": {
+     "1": 22,
+     "2": 5,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 195,
+    "proved": 67,
+    "wrong": 117,
+    "undecided": 11,
+    "accepted": {
+     "1": 34,
+     "2": 6,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 11,
+    "proved": 5,
+    "wrong": 5,
+    "undecided": 1,
+    "accepted": {
+     "1": 5,
+     "2": 1,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Wonda Qwen3-4B": {
+   "all": {
+    "usable": 2872,
+    "proved": 1372,
+    "wrong": 1360,
+    "undecided": 140,
+    "accepted": {
+     "1": 553,
+     "2": 89,
+     "5": 7,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 2049,
+    "proved": 984,
+    "wrong": 937,
+    "undecided": 128,
+    "accepted": {
+     "1": 407,
+     "2": 74,
+     "5": 7,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 615,
+    "proved": 282,
+    "wrong": 325,
+    "undecided": 8,
+    "accepted": {
+     "1": 106,
+     "2": 7,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 208,
+    "proved": 106,
+    "wrong": 98,
+    "undecided": 4,
+    "accepted": {
+     "1": 40,
+     "2": 8,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 1219,
+    "proved": 562,
+    "wrong": 581,
+    "undecided": 76,
+    "accepted": {
+     "1": 251,
+     "2": 57,
+     "5": 7,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 1567,
+    "proved": 779,
+    "wrong": 759,
+    "undecided": 29,
+    "accepted": {
+     "1": 283,
+     "2": 30,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 86,
+    "proved": 31,
+    "wrong": 20,
+    "undecided": 35,
+    "accepted": {
+     "1": 19,
+     "2": 2,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Llama-3.2-1B": {
+   "all": {
+    "usable": 1157,
+    "proved": 235,
+    "wrong": 725,
+    "undecided": 197,
+    "accepted": {
+     "1": 144,
+     "2": 22,
+     "5": 5,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 787,
+    "proved": 164,
+    "wrong": 477,
+    "undecided": 146,
+    "accepted": {
+     "1": 117,
+     "2": 18,
+     "5": 5,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 280,
+    "proved": 57,
+    "wrong": 185,
+    "undecided": 38,
+    "accepted": {
+     "1": 19,
+     "2": 3,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 90,
+    "proved": 14,
+    "wrong": 63,
+    "undecided": 13,
+    "accepted": {
+     "1": 8,
+     "2": 1,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 461,
+    "proved": 77,
+    "wrong": 286,
+    "undecided": 98,
+    "accepted": {
+     "1": 72,
+     "2": 14,
+     "5": 4,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 662,
+    "proved": 152,
+    "wrong": 423,
+    "undecided": 87,
+    "accepted": {
+     "1": 59,
+     "2": 7,
+     "5": 1,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 34,
+    "proved": 6,
+    "wrong": 16,
+    "undecided": 12,
+    "accepted": {
+     "1": 13,
+     "2": 1,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Qwen2.5-Coder-1.5B": {
+   "all": {
+    "usable": 2764,
+    "proved": 749,
+    "wrong": 1799,
+    "undecided": 216,
+    "accepted": {
+     "1": 474,
+     "2": 110,
+     "5": 30,
+     "10": 22,
+     "20": 17,
+     "50": 4
+    }
+   },
+   "nocap": {
+    "usable": 1954,
+    "proved": 498,
+    "wrong": 1255,
+    "undecided": 201,
+    "accepted": {
+     "1": 356,
+     "2": 58,
+     "5": 10,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 602,
+    "proved": 194,
+    "wrong": 401,
+    "undecided": 7,
+    "accepted": {
+     "1": 87,
+     "2": 32,
+     "5": 5,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 208,
+    "proved": 57,
+    "wrong": 143,
+    "undecided": 8,
+    "accepted": {
+     "1": 31,
+     "2": 20,
+     "5": 15,
+     "10": 15,
+     "20": 10,
+     "50": 4
+    }
+   },
+   "more": {
+    "usable": 1188,
+    "proved": 260,
+    "wrong": 775,
+    "undecided": 153,
+    "accepted": {
+     "1": 239,
+     "2": 64,
+     "5": 25,
+     "10": 22,
+     "20": 17,
+     "50": 4
+    }
+   },
+   "never": {
+    "usable": 1492,
+    "proved": 471,
+    "wrong": 973,
+    "undecided": 48,
+    "accepted": {
+     "1": 196,
+     "2": 38,
+     "5": 5,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 84,
+    "proved": 18,
+    "wrong": 51,
+    "undecided": 15,
+    "accepted": {
+     "1": 39,
+     "2": 8,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "Qwen3-1.7B (lake)": {
+   "all": {
+    "usable": 2851,
+    "proved": 646,
+    "wrong": 1949,
+    "undecided": 256,
+    "accepted": {
+     "1": 410,
+     "2": 65,
+     "5": 15,
+     "10": 10,
+     "20": 10,
+     "50": 5
+    }
+   },
+   "nocap": {
+    "usable": 2049,
+    "proved": 449,
+    "wrong": 1386,
+    "undecided": 214,
+    "accepted": {
+     "1": 329,
+     "2": 55,
+     "5": 10,
+     "10": 9,
+     "20": 9,
+     "50": 5
+    }
+   },
+   "cap<=10": {
+    "usable": 596,
+    "proved": 155,
+    "wrong": 417,
+    "undecided": 24,
+    "accepted": {
+     "1": 53,
+     "2": 5,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 206,
+    "proved": 42,
+    "wrong": 146,
+    "undecided": 18,
+    "accepted": {
+     "1": 28,
+     "2": 5,
+     "5": 5,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 1217,
+    "proved": 275,
+    "wrong": 802,
+    "undecided": 140,
+    "accepted": {
+     "1": 234,
+     "2": 50,
+     "5": 15,
+     "10": 10,
+     "20": 10,
+     "50": 5
+    }
+   },
+   "never": {
+    "usable": 1546,
+    "proved": 337,
+    "wrong": 1103,
+    "undecided": 106,
+    "accepted": {
+     "1": 139,
+     "2": 11,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 88,
+    "proved": 34,
+    "wrong": 44,
+    "undecided": 10,
+    "accepted": {
+     "1": 37,
+     "2": 4,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "earlier four (11 Nov data)": {
+   "all": {
+    "usable": 3912,
+    "proved": 1693,
+    "wrong": 2009,
+    "undecided": 210,
+    "accepted": {
+     "1": 730,
+     "2": 107,
+     "5": 8,
+     "10": 8,
+     "20": 8,
+     "50": 0
+    }
+   },
+   "nocap": {
+    "usable": 2791,
+    "proved": 1203,
+    "wrong": 1399,
+    "undecided": 189,
+    "accepted": {
+     "1": 559,
+     "2": 91,
+     "5": 8,
+     "10": 8,
+     "20": 8,
+     "50": 0
+    }
+   },
+   "cap<=10": {
+    "usable": 838,
+    "proved": 355,
+    "wrong": 470,
+    "undecided": 13,
+    "accepted": {
+     "1": 126,
+     "2": 8,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 283,
+    "proved": 135,
+    "wrong": 140,
+    "undecided": 8,
+    "accepted": {
+     "1": 45,
+     "2": 8,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "more": {
+    "usable": 1652,
+    "proved": 682,
+    "wrong": 852,
+    "undecided": 118,
+    "accepted": {
+     "1": 330,
+     "2": 67,
+     "5": 8,
+     "10": 8,
+     "20": 8,
+     "50": 0
+    }
+   },
+   "never": {
+    "usable": 2142,
+    "proved": 969,
+    "wrong": 1119,
+    "undecided": 54,
+    "accepted": {
+     "1": 365,
+     "2": 37,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 118,
+    "proved": 42,
+    "wrong": 38,
+    "undecided": 38,
+    "accepted": {
+     "1": 35,
+     "2": 3,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "three Loop-R1 base models": {
+   "all": {
+    "usable": 6772,
+    "proved": 1630,
+    "wrong": 4473,
+    "undecided": 669,
+    "accepted": {
+     "1": 1028,
+     "2": 197,
+     "5": 50,
+     "10": 33,
+     "20": 28,
+     "50": 9
+    }
+   },
+   "nocap": {
+    "usable": 4790,
+    "proved": 1111,
+    "wrong": 3118,
+    "undecided": 561,
+    "accepted": {
+     "1": 802,
+     "2": 131,
+     "5": 25,
+     "10": 17,
+     "20": 17,
+     "50": 5
+    }
+   },
+   "cap<=10": {
+    "usable": 1478,
+    "proved": 406,
+    "wrong": 1003,
+    "undecided": 69,
+    "accepted": {
+     "1": 159,
+     "2": 40,
+     "5": 5,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 504,
+    "proved": 113,
+    "wrong": 352,
+    "undecided": 39,
+    "accepted": {
+     "1": 67,
+     "2": 26,
+     "5": 20,
+     "10": 16,
+     "20": 11,
+     "50": 4
+    }
+   },
+   "more": {
+    "usable": 2866,
+    "proved": 612,
+    "wrong": 1863,
+    "undecided": 391,
+    "accepted": {
+     "1": 545,
+     "2": 128,
+     "5": 44,
+     "10": 33,
+     "20": 28,
+     "50": 9
+    }
+   },
+   "never": {
+    "usable": 3700,
+    "proved": 960,
+    "wrong": 2499,
+    "undecided": 241,
+    "accepted": {
+     "1": 394,
+     "2": 56,
+     "5": 6,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 206,
+    "proved": 58,
+    "wrong": 111,
+    "undecided": 37,
+    "accepted": {
+     "1": 89,
+     "2": 13,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  },
+  "all seven": {
+   "all": {
+    "usable": 10684,
+    "proved": 3323,
+    "wrong": 6482,
+    "undecided": 879,
+    "accepted": {
+     "1": 1758,
+     "2": 304,
+     "5": 58,
+     "10": 41,
+     "20": 36,
+     "50": 9
+    }
+   },
+   "nocap": {
+    "usable": 7581,
+    "proved": 2314,
+    "wrong": 4517,
+    "undecided": 750,
+    "accepted": {
+     "1": 1361,
+     "2": 222,
+     "5": 33,
+     "10": 25,
+     "20": 25,
+     "50": 5
+    }
+   },
+   "cap<=10": {
+    "usable": 2316,
+    "proved": 761,
+    "wrong": 1473,
+    "undecided": 82,
+    "accepted": {
+     "1": 285,
+     "2": 48,
+     "5": 5,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "cap>=20": {
+    "usable": 787,
+    "proved": 248,
+    "wrong": 492,
+    "undecided": 47,
+    "accepted": {
+     "1": 112,
+     "2": 34,
+     "5": 20,
+     "10": 16,
+     "20": 11,
+     "50": 4
+    }
+   },
+   "more": {
+    "usable": 4518,
+    "proved": 1294,
+    "wrong": 2715,
+    "undecided": 509,
+    "accepted": {
+     "1": 875,
+     "2": 195,
+     "5": 52,
+     "10": 41,
+     "20": 36,
+     "50": 9
+    }
+   },
+   "never": {
+    "usable": 5842,
+    "proved": 1929,
+    "wrong": 3618,
+    "undecided": 295,
+    "accepted": {
+     "1": 759,
+     "2": 93,
+     "5": 6,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   },
+   "unknown": {
+    "usable": 324,
+    "proved": 100,
+    "wrong": 149,
+    "undecided": 75,
+    "accepted": {
+     "1": 124,
+     "2": 16,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    }
+   }
+  }
+ },
+ "pick": {
+  "Wonda Qwen3-4B | all": {
+   "loops": 362,
+   "with a usable answer": 362,
+   "first": 174,
+   "k1": {
+    "good": 214,
+    "bad": 102,
+    "undecided": 12,
+    "nothing_accepted": 34
+   },
+   "k2": {
+    "good": 249,
+    "bad": 28,
+    "undecided": 12,
+    "nothing_accepted": 73
+   },
+   "k10": {
+    "good": 235,
+    "bad": 7,
+    "undecided": 8,
+    "nothing_accepted": 112
+   },
+   "k50": {
+    "good": 166,
+    "bad": 0,
+    "undecided": 5,
+    "nothing_accepted": 191
+   },
+   "any proved": 286
+  },
+  "Wonda Qwen3-4B | more": {
+   "loops": 155,
+   "with a usable answer": 155,
+   "first": 72,
+   "k1": {
+    "good": 92,
+    "bad": 45,
+    "undecided": 6,
+    "nothing_accepted": 12
+   },
+   "k2": {
+    "good": 102,
+    "bad": 17,
+    "undecided": 7,
+    "nothing_accepted": 29
+   },
+   "k10": {
+    "good": 96,
+    "bad": 5,
+    "undecided": 4,
+    "nothing_accepted": 50
+   },
+   "k50": {
+    "good": 75,
+    "bad": 0,
+    "undecided": 1,
+    "nothing_accepted": 79
+   },
+   "any proved": 126
+  },
+  "Llama-3.2-1B | all": {
+   "loops": 362,
+   "with a usable answer": 343,
+   "first": 64,
+   "k1": {
+    "good": 119,
+    "bad": 88,
+    "undecided": 28,
+    "nothing_accepted": 108
+   },
+   "k2": {
+    "good": 132,
+    "bad": 16,
+    "undecided": 33,
+    "nothing_accepted": 162
+   },
+   "k10": {
+    "good": 128,
+    "bad": 1,
+    "undecided": 20,
+    "nothing_accepted": 194
+   },
+   "k50": {
+    "good": 93,
+    "bad": 0,
+    "undecided": 10,
+    "nothing_accepted": 240
+   },
+   "any proved": 149
+  },
+  "Llama-3.2-1B | more": {
+   "loops": 155,
+   "with a usable answer": 142,
+   "first": 22,
+   "k1": {
+    "good": 42,
+    "bad": 45,
+    "undecided": 14,
+    "nothing_accepted": 41
+   },
+   "k2": {
+    "good": 44,
+    "bad": 11,
+    "undecided": 14,
+    "nothing_accepted": 73
+   },
+   "k10": {
+    "good": 41,
+    "bad": 1,
+    "undecided": 8,
+    "nothing_accepted": 92
+   },
+   "k50": {
+    "good": 34,
+    "bad": 0,
+    "undecided": 2,
+    "nothing_accepted": 106
+   },
+   "any proved": 54
+  },
+  "Qwen2.5-Coder-1.5B | all": {
+   "loops": 362,
+   "with a usable answer": 362,
+   "first": 91,
+   "k1": {
+    "good": 181,
+    "bad": 118,
+    "undecided": 21,
+    "nothing_accepted": 42
+   },
+   "k2": {
+    "good": 213,
+    "bad": 40,
+    "undecided": 27,
+    "nothing_accepted": 82
+   },
+   "k10": {
+    "good": 226,
+    "bad": 5,
+    "undecided": 17,
+    "nothing_accepted": 114
+   },
+   "k50": {
+    "good": 164,
+    "bad": 1,
+    "undecided": 7,
+    "nothing_accepted": 190
+   },
+   "any proved": 247
+  },
+  "Qwen2.5-Coder-1.5B | more": {
+   "loops": 155,
+   "with a usable answer": 155,
+   "first": 33,
+   "k1": {
+    "good": 68,
+    "bad": 48,
+    "undecided": 15,
+    "nothing_accepted": 24
+   },
+   "k2": {
+    "good": 73,
+    "bad": 20,
+    "undecided": 17,
+    "nothing_accepted": 45
+   },
+   "k10": {
+    "good": 76,
+    "bad": 5,
+    "undecided": 10,
+    "nothing_accepted": 64
+   },
+   "k50": {
+    "good": 57,
+    "bad": 1,
+    "undecided": 1,
+    "nothing_accepted": 96
+   },
+   "any proved": 91
+  },
+  "Qwen3-1.7B (lake) | all": {
+   "loops": 362,
+   "with a usable answer": 362,
+   "first": 79,
+   "k1": {
+    "good": 104,
+    "bad": 74,
+    "undecided": 18,
+    "nothing_accepted": 166
+   },
+   "k2": {
+    "good": 114,
+    "bad": 11,
+    "undecided": 20,
+    "nothing_accepted": 217
+   },
+   "k10": {
+    "good": 111,
+    "bad": 2,
+    "undecided": 12,
+    "nothing_accepted": 237
+   },
+   "k50": {
+    "good": 77,
+    "bad": 0,
+    "undecided": 7,
+    "nothing_accepted": 278
+   },
+   "any proved": 132
+  },
+  "Qwen3-1.7B (lake) | more": {
+   "loops": 155,
+   "with a usable answer": 155,
+   "first": 30,
+   "k1": {
+    "good": 47,
+    "bad": 40,
+    "undecided": 13,
+    "nothing_accepted": 55
+   },
+   "k2": {
+    "good": 49,
+    "bad": 8,
+    "undecided": 13,
+    "nothing_accepted": 85
+   },
+   "k10": {
+    "good": 49,
+    "bad": 2,
+    "undecided": 6,
+    "nothing_accepted": 98
+   },
+   "k50": {
+    "good": 40,
+    "bad": 0,
+    "undecided": 2,
+    "nothing_accepted": 113
+   },
+   "any proved": 61
+  }
+ }
+}
