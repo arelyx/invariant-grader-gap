@@ -1,0 +1,615 @@
+Checking for ERROR reachability
+Using default analysis
+Version d790fecc
+Calling Ultimate with: /usr/bin/java -Dosgi.configuration.area=/home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/data/config -Xmx15G -Xms4m -jar /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/plugins/org.eclipse.equinox.launcher_1.6.800.v20240513-1750.jar -data @noDefault -ultimatedata /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/data -tc /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/config/AutomizerReach.xml -i /home/arelyx/cse216_igg/audit/cohencu5_9/ua/prog.c -s /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/config/svcomp-Reach-32bit-Automizer_Default.epf --cacsl2boogietranslator.entry.function main --witnessprinter.witness.directory /home/arelyx/cse216_igg/audit/cohencu5_9/ua --witnessprinter.witness.filename w --witnessprinter.write.witness.besides.input.file false --witnessprinter.graph.data.specification CHECK( init(main()), LTL(G ! call(reach_error())) )
+
+ --witnessprinter.graph.data.producer Automizer --witnessprinter.graph.data.architecture 32bit --witnessprinter.graph.data.programhash bdf87b432d82eb30ec3339311bc518b8a6b98e5e7f10be6d266ec35c873f89cf
+--- Real Ultimate output ---
+This is Ultimate 0.3.0-dev-d790fec
+[2026-11-23 21:41:09,291 INFO  L188        SettingsManager]: Resetting all preferences to default values...
+[2026-11-23 21:41:09,359 INFO  L114        SettingsManager]: Loading settings from /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/config/svcomp-Reach-32bit-Automizer_Default.epf
+[2026-11-23 21:41:09,364 WARN  L101        SettingsManager]: Preference file contains the following unknown settings:
+[2026-11-23 21:41:09,364 WARN  L103        SettingsManager]:   * de.uni_freiburg.informatik.ultimate.core.Log level for class
+[2026-11-23 21:41:09,381 INFO  L130        SettingsManager]: Preferences different from defaults after loading the file:
+[2026-11-23 21:41:09,381 INFO  L151        SettingsManager]: Preferences of UltimateCore differ from their defaults:
+[2026-11-23 21:41:09,381 INFO  L153        SettingsManager]:  * Log level for class=de.uni_freiburg.informatik.ultimate.lib.smtlibutils.quantifier.QuantifierPusher=ERROR;
+[2026-11-23 21:41:09,381 INFO  L151        SettingsManager]: Preferences of Boogie Preprocessor differ from their defaults:
+[2026-11-23 21:41:09,381 INFO  L153        SettingsManager]:  * Use memory slicer=true
+[2026-11-23 21:41:09,382 INFO  L151        SettingsManager]: Preferences of Boogie Procedure Inliner differ from their defaults:
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Ignore calls to procedures called more than once=ONLY_FOR_SEQUENTIAL_PROGRAMS
+[2026-11-23 21:41:09,382 INFO  L151        SettingsManager]: Preferences of BlockEncodingV2 differ from their defaults:
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Create parallel compositions if possible=false
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Use SBE=true
+[2026-11-23 21:41:09,382 INFO  L151        SettingsManager]: Preferences of CACSL2BoogieTranslator differ from their defaults:
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Pointer base address is valid at dereference=IGNORE
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * sizeof long=4
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Overapproximate operations on floating types=true
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * sizeof POINTER=4
+[2026-11-23 21:41:09,382 INFO  L153        SettingsManager]:  * Check division by zero=IGNORE
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Pointer to allocated memory at dereference=IGNORE
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * If two pointers are subtracted or compared they have the same base address=IGNORE
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Check array bounds for arrays that are off heap=IGNORE
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * sizeof long double=12
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Check if freed pointer was valid=false
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Behaviour of calls to undefined functions=OVERAPPROXIMATE_BEHAVIOUR
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Use constant arrays=true
+[2026-11-23 21:41:09,383 INFO  L151        SettingsManager]: Preferences of IcfgBuilder differ from their defaults:
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Size of a code block=SequenceOfStatements
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Only consider context switches at boundaries of atomic blocks=true
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * SMT solver=External_DefaultMode
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Command for external solver=z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000
+[2026-11-23 21:41:09,383 INFO  L151        SettingsManager]: Preferences of RCFGBuilder differ from their defaults:
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Size of a code block=SequenceOfStatements
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Only consider context switches at boundaries of atomic blocks=true
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * SMT solver=External_DefaultMode
+[2026-11-23 21:41:09,383 INFO  L153        SettingsManager]:  * Command for external solver=z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000
+[2026-11-23 21:41:09,384 INFO  L151        SettingsManager]: Preferences of TraceAbstraction differ from their defaults:
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Compute Interpolants along a Counterexample=FPandBP
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Compute procedure contracts=false
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Positions where we compute the Hoare Annotation=LoopHeads
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Trace refinement strategy=CAMEL
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Command for external solver=z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Apply one-shot large block encoding in concurrent analysis=false
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Automaton type used in concurrency analysis=PETRI_NET
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Order on configurations for Petri net unfoldings=DBO
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * SMT solver=External_ModelsAndUnsatCoreMode
+[2026-11-23 21:41:09,384 INFO  L153        SettingsManager]:  * Looper check in Petri net analysis=SEMANTIC
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator: Entry function -> main
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Witness directory -> /home/arelyx/cse216_igg/audit/cohencu5_9/ua
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Witness filename -> w
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Write witness besides input file -> false
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Graph data specification -> CHECK( init(main()), LTL(G ! call(reach_error())) )
+
+
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Graph data producer -> Automizer
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Graph data architecture -> 32bit
+Applying setting for plugin de.uni_freiburg.informatik.ultimate.witnessprinter: Graph data programhash -> bdf87b432d82eb30ec3339311bc518b8a6b98e5e7f10be6d266ec35c873f89cf
+[2026-11-23 21:41:09,566 INFO  L75    nceAwareModelManager]: Repository-Root is: /tmp
+[2026-11-23 21:41:09,572 INFO  L261   ainManager$Toolchain]: [Toolchain 1]: Applicable parser(s) successfully (re)initialized
+[2026-11-23 21:41:09,573 INFO  L217   ainManager$Toolchain]: [Toolchain 1]: Toolchain selected.
+[2026-11-23 21:41:09,574 INFO  L270        PluginConnector]: Initializing CDTParser...
+[2026-11-23 21:41:09,576 INFO  L274        PluginConnector]: CDTParser initialized
+[2026-11-23 21:41:09,577 INFO  L431   ainManager$Toolchain]: [Toolchain 1]: Parsing single file: /home/arelyx/cse216_igg/audit/cohencu5_9/ua/prog.c
+Unable to find full path for "g++"
+[2026-11-23 21:41:10,436 INFO  L533              CDTParser]: Created temporary CDT project at /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/data/50b823acc/05c0e18947594f6d9990913794cbf86b/FLAG9fe8c1f9e
+[2026-11-23 21:41:10,578 INFO  L384              CDTParser]: Found 1 translation units.
+[2026-11-23 21:41:10,578 INFO  L180              CDTParser]: Scanning /home/arelyx/cse216_igg/audit/cohencu5_9/ua/prog.c
+[2026-11-23 21:41:10,584 INFO  L427              CDTParser]: About to delete temporary CDT project at /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/data/50b823acc/05c0e18947594f6d9990913794cbf86b/FLAG9fe8c1f9e
+[2026-11-23 21:41:10,601 INFO  L435              CDTParser]: Successfully deleted /home/arelyx/cse216_igg/experiments/wonda/uautomizer/UAutomizer-linux/data/50b823acc/05c0e18947594f6d9990913794cbf86b
+[2026-11-23 21:41:10,604 INFO  L299   ainManager$Toolchain]: ####################### [Toolchain 1] #######################
+[2026-11-23 21:41:10,607 INFO  L133        ToolchainWalker]: Walking toolchain with 6 elements.
+[2026-11-23 21:41:10,608 INFO  L112        PluginConnector]: ------------------------CACSL2BoogieTranslator----------------------------
+[2026-11-23 21:41:10,608 INFO  L270        PluginConnector]: Initializing CACSL2BoogieTranslator...
+[2026-11-23 21:41:10,611 INFO  L274        PluginConnector]: CACSL2BoogieTranslator initialized
+[2026-11-23 21:41:10,612 INFO  L184        PluginConnector]: Executing the observer ACSLObjectContainerObserver from plugin CACSL2BoogieTranslator for "CDTParser AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,614 INFO  L204        PluginConnector]: Invalid model from CACSL2BoogieTranslator for observer de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator.ACSLObjectContainerObserver@274fd8d8 and model type de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10, skipping insertion in model container
+[2026-11-23 21:41:10,614 INFO  L184        PluginConnector]: Executing the observer CACSL2BoogieTranslatorObserver from plugin CACSL2BoogieTranslator for "CDTParser AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,626 INFO  L175         MainTranslator]: Built tables and reachable declarations
+[2026-11-23 21:41:10,718 INFO  L210          PostProcessor]: Analyzing one entry point: main
+[2026-11-23 21:41:10,721 INFO  L200         MainTranslator]: Completed pre-run
+[2026-11-23 21:41:10,728 INFO  L210          PostProcessor]: Analyzing one entry point: main
+[2026-11-23 21:41:10,736 INFO  L204         MainTranslator]: Completed translation
+[2026-11-23 21:41:10,737 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10 WrapperNode
+[2026-11-23 21:41:10,737 INFO  L131        PluginConnector]: ------------------------ END CACSL2BoogieTranslator----------------------------
+[2026-11-23 21:41:10,738 INFO  L112        PluginConnector]: ------------------------Boogie Procedure Inliner----------------------------
+[2026-11-23 21:41:10,738 INFO  L270        PluginConnector]: Initializing Boogie Procedure Inliner...
+[2026-11-23 21:41:10,738 INFO  L274        PluginConnector]: Boogie Procedure Inliner initialized
+[2026-11-23 21:41:10,743 INFO  L184        PluginConnector]: Executing the observer TypeChecker from plugin Boogie Procedure Inliner for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,746 INFO  L184        PluginConnector]: Executing the observer Inliner from plugin Boogie Procedure Inliner for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,754 INFO  L138                Inliner]: procedures = 5, calls = 4, calls flagged for inlining = 4, calls inlined = 4, statements flattened = 35
+[2026-11-23 21:41:10,754 INFO  L131        PluginConnector]: ------------------------ END Boogie Procedure Inliner----------------------------
+[2026-11-23 21:41:10,755 INFO  L112        PluginConnector]: ------------------------Boogie Preprocessor----------------------------
+[2026-11-23 21:41:10,755 INFO  L270        PluginConnector]: Initializing Boogie Preprocessor...
+[2026-11-23 21:41:10,755 INFO  L274        PluginConnector]: Boogie Preprocessor initialized
+[2026-11-23 21:41:10,759 INFO  L184        PluginConnector]: Executing the observer EnsureBoogieModelObserver from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,759 INFO  L184        PluginConnector]: Executing the observer TypeChecker from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,759 INFO  L184        PluginConnector]: Executing the observer MemorySlicer from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,762 INFO  L175           MemorySlicer]: No memory access in input program.
+[2026-11-23 21:41:10,762 INFO  L184        PluginConnector]: Executing the observer ConstExpander from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,762 INFO  L184        PluginConnector]: Executing the observer StructExpander from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,765 INFO  L184        PluginConnector]: Executing the observer ReplaceArrayAssignments from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,766 INFO  L184        PluginConnector]: Executing the observer UnstructureCode from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,769 INFO  L184        PluginConnector]: Executing the observer FunctionInliner from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,769 INFO  L184        PluginConnector]: Executing the observer LTLStepAnnotator from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,769 INFO  L184        PluginConnector]: Executing the observer BoogieSymbolTableConstructor from plugin Boogie Preprocessor for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,770 INFO  L131        PluginConnector]: ------------------------ END Boogie Preprocessor----------------------------
+[2026-11-23 21:41:10,771 INFO  L112        PluginConnector]: ------------------------RCFGBuilder----------------------------
+[2026-11-23 21:41:10,771 INFO  L270        PluginConnector]: Initializing RCFGBuilder...
+[2026-11-23 21:41:10,771 INFO  L274        PluginConnector]: RCFGBuilder initialized
+[2026-11-23 21:41:10,771 INFO  L184        PluginConnector]: Executing the observer RCFGBuilderObserver from plugin RCFGBuilder for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (1/1) ...
+[2026-11-23 21:41:10,778 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000
+[2026-11-23 21:41:10,788 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 21:41:10,796 INFO  L229       MonitoredProcess]: Starting monitored process 1 with /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (exit command is (exit), workingDir is null)
+[2026-11-23 21:41:10,798 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Waiting until timeout for monitored process
+[2026-11-23 21:41:10,816 INFO  L130     BoogieDeclarations]: Found specification of procedure ULTIMATE.start
+[2026-11-23 21:41:10,816 INFO  L138     BoogieDeclarations]: Found implementation of procedure ULTIMATE.start
+[2026-11-23 21:41:10,852 INFO  L234             CfgBuilder]: Building ICFG
+[2026-11-23 21:41:10,853 INFO  L260             CfgBuilder]: Building CFG for each procedure with an implementation
+[2026-11-23 21:41:10,921 INFO  L?                        ?]: Removed 9 outVars from TransFormulas that were not future-live.
+[2026-11-23 21:41:10,921 INFO  L283             CfgBuilder]: Performing block encoding
+[2026-11-23 21:41:10,928 INFO  L307             CfgBuilder]: Using the 1 location(s) as analysis (start of procedure ULTIMATE.start)
+[2026-11-23 21:41:10,929 INFO  L312             CfgBuilder]: Removed 2 assume(true) statements.
+[2026-11-23 21:41:10,929 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 09:41:10 BoogieIcfgContainer
+[2026-11-23 21:41:10,929 INFO  L131        PluginConnector]: ------------------------ END RCFGBuilder----------------------------
+[2026-11-23 21:41:10,934 INFO  L112        PluginConnector]: ------------------------TraceAbstraction----------------------------
+[2026-11-23 21:41:10,934 INFO  L270        PluginConnector]: Initializing TraceAbstraction...
+[2026-11-23 21:41:10,945 INFO  L274        PluginConnector]: TraceAbstraction initialized
+[2026-11-23 21:41:10,946 INFO  L184        PluginConnector]: Executing the observer TraceAbstractionObserver from plugin TraceAbstraction for "CDTParser AST 23.11 09:41:10" (1/3) ...
+[2026-11-23 21:41:10,946 INFO  L204        PluginConnector]: Invalid model from TraceAbstraction for observer de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction.TraceAbstractionObserver@3d472836 and model type de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction AST 23.11 09:41:10, skipping insertion in model container
+[2026-11-23 21:41:10,946 INFO  L184        PluginConnector]: Executing the observer TraceAbstractionObserver from plugin TraceAbstraction for "de.uni_freiburg.informatik.ultimate.plugins.generator.cacsl2boogietranslator AST 23.11 09:41:10" (2/3) ...
+[2026-11-23 21:41:10,946 INFO  L204        PluginConnector]: Invalid model from TraceAbstraction for observer de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction.TraceAbstractionObserver@3d472836 and model type de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction AST 23.11 09:41:10, skipping insertion in model container
+[2026-11-23 21:41:10,947 INFO  L184        PluginConnector]: Executing the observer TraceAbstractionObserver from plugin TraceAbstraction for "de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 09:41:10" (3/3) ...
+[2026-11-23 21:41:10,947 INFO  L128   eAbstractionObserver]: Analyzing ICFG prog.c
+[2026-11-23 21:41:10,958 INFO  L216   ceAbstractionStarter]: Automizer settings: Hoare:LoopHeads NWA Interpolation:FPandBP Determinization: PREDICATE_ABSTRACTION
+[2026-11-23 21:41:10,960 INFO  L151   ceAbstractionStarter]: Applying trace abstraction to ICFG prog.c that has 1 procedures, 14 locations, 1 initial locations, 1 loop locations, and 1 error locations.
+[2026-11-23 21:41:10,994 INFO  L332      AbstractCegarLoop]: ======== Iteration 0 == of CEGAR loop == AllErrorsAtOnce ========
+[2026-11-23 21:41:11,003 INFO  L333      AbstractCegarLoop]: Settings: SEPARATE_VIOLATION_CHECK=true, mInterprocedural=true, mMaxIterations=1000000, mWatchIteration=1000000, mArtifact=RCFG, mInterpolation=FPandBP, mInterpolantAutomaton=STRAIGHT_LINE, mDumpAutomata=false, mAutomataFormat=ATS_NUMERATE, mDumpPath=., mDeterminiation=PREDICATE_ABSTRACTION, mMinimize=MINIMIZE_SEVPA, mAutomataTypeConcurrency=PETRI_NET, mHoareTripleChecks=INCREMENTAL, mHoareAnnotationPositions=LoopHeads, mDumpOnlyReuseAutomata=false, mLimitTraceHistogram=0, mErrorLocTimeLimit=0, mLimitPathProgramCount=0, mCollectInterpolantStatistics=true, mHeuristicEmptinessCheck=false, mHeuristicEmptinessCheckAStarHeuristic=ZERO, mHeuristicEmptinessCheckAStarHeuristicRandomSeed=1337, mHeuristicEmptinessCheckSmtFeatureScoringMethod=DAGSIZE, mSMTFeatureExtraction=false, mSMTFeatureExtractionDumpPath=., mOverrideInterpolantAutomaton=false, mMcrInterpolantMethod=WP, mPorIndependenceSettings=[Lde.uni_freiburg.informatik.ultimate.lib.tracecheckerutils.partialorder.independence.IndependenceSettings;@2f06f1ae, mLbeIndependenceSettings=[IndependenceType=SEMANTIC, AbstractionType=NONE, UseConditional=false, UseSemiCommutativity=true, Solver=Z3, SolverTimeout=1000ms]
+[2026-11-23 21:41:11,003 INFO  L334      AbstractCegarLoop]: Starting to check reachability of 1 error locations.
+[2026-11-23 21:41:11,006 INFO  L276                IsEmpty]: Start isEmpty. Operand  has 14 states, 12 states have (on average 1.5) internal successors, (18), 13 states have internal predecessors, (18), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,009 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 8
+[2026-11-23 21:41:11,010 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:11,010 INFO  L218           NwaCegarLoop]: trace histogram [1, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:11,010 INFO  L396      AbstractCegarLoop]: === Iteration 1 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:11,014 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:11,014 INFO  L85        PathProgramCache]: Analyzing trace with hash 1804972333, now seen corresponding path program 1 times
+[2026-11-23 21:41:11,019 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:11,020 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1038571471]
+[2026-11-23 21:41:11,020 INFO  L97    rtionOrderModulation]: Keeping assertion order NOT_INCREMENTALLY
+[2026-11-23 21:41:11,020 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:11,075 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is unsat
+[2026-11-23 21:41:11,106 INFO  L134       CoverageAnalysis]: Checked inductivity of 0 backedges. 0 proven. 0 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:11,106 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:11,107 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [1038571471]
+[2026-11-23 21:41:11,107 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [1038571471] provided 1 perfect and 0 imperfect interpolant sequences
+[2026-11-23 21:41:11,107 INFO  L185   FreeRefinementEngine]: Found 1 perfect and 0 imperfect interpolant sequences.
+[2026-11-23 21:41:11,107 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [2] imperfect sequences [] total 2
+[2026-11-23 21:41:11,108 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [1975577622]
+[2026-11-23 21:41:11,109 INFO  L85    oduleStraightlineAll]: Using 1 perfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:11,112 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 2 states
+[2026-11-23 21:41:11,112 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:11,127 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 2 interpolants.
+[2026-11-23 21:41:11,128 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=1, Invalid=1, Unknown=0, NotChecked=0, Total=2
+[2026-11-23 21:41:11,130 INFO  L87              Difference]: Start difference. First operand  has 14 states, 12 states have (on average 1.5) internal successors, (18), 13 states have internal predecessors, (18), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Second operand  has 2 states, 2 states have (on average 3.5) internal successors, (7), 2 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,139 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:11,140 INFO  L93              Difference]: Finished difference Result 25 states and 32 transitions.
+[2026-11-23 21:41:11,140 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 2 states. 
+[2026-11-23 21:41:11,141 INFO  L78                 Accepts]: Start accepts. Automaton has  has 2 states, 2 states have (on average 3.5) internal successors, (7), 2 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 7
+[2026-11-23 21:41:11,142 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:11,146 INFO  L225             Difference]: With dead ends: 25
+[2026-11-23 21:41:11,146 INFO  L226             Difference]: Without dead ends: 10
+[2026-11-23 21:41:11,148 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 2 GetRequests, 2 SyntacticMatches, 0 SemanticMatches, 0 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 0 ImplicationChecksByTransitivity, 0.0s TimeCoverageRelationStatistics Valid=1, Invalid=1, Unknown=0, NotChecked=0, Total=2
+[2026-11-23 21:41:11,151 INFO  L435           NwaCegarLoop]: 14 mSDtfsCounter, 0 mSDsluCounter, 0 mSDsCounter, 0 mSdLazyCounter, 0 mSolverCounterSat, 0 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.0s Time, 0 mProtectedPredicate, 0 mProtectedAction, 0 SdHoareTripleChecker+Valid, 14 SdHoareTripleChecker+Invalid, 0 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Valid, 0 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.0s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:11,151 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [0 Valid, 14 Invalid, 0 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [0 Valid, 0 Invalid, 0 Unknown, 0 Unchecked, 0.0s Time]
+[2026-11-23 21:41:11,162 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 10 states.
+[2026-11-23 21:41:11,171 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 10 to 10.
+[2026-11-23 21:41:11,172 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 10 states, 9 states have (on average 1.1111111111111112) internal successors, (10), 9 states have internal predecessors, (10), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,174 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 10 states to 10 states and 10 transitions.
+[2026-11-23 21:41:11,175 INFO  L78                 Accepts]: Start accepts. Automaton has 10 states and 10 transitions. Word has length 7
+[2026-11-23 21:41:11,175 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:11,175 INFO  L471      AbstractCegarLoop]: Abstraction has 10 states and 10 transitions.
+[2026-11-23 21:41:11,176 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 2 states, 2 states have (on average 3.5) internal successors, (7), 2 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,176 INFO  L276                IsEmpty]: Start isEmpty. Operand 10 states and 10 transitions.
+[2026-11-23 21:41:11,176 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 8
+[2026-11-23 21:41:11,176 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:11,176 INFO  L218           NwaCegarLoop]: trace histogram [1, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:11,176 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable0
+[2026-11-23 21:41:11,177 INFO  L396      AbstractCegarLoop]: === Iteration 2 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:11,177 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:11,177 INFO  L85        PathProgramCache]: Analyzing trace with hash 1806819375, now seen corresponding path program 1 times
+[2026-11-23 21:41:11,177 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:11,177 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1418090710]
+[2026-11-23 21:41:11,177 INFO  L97    rtionOrderModulation]: Keeping assertion order NOT_INCREMENTALLY
+[2026-11-23 21:41:11,178 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:11,192 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is unsat
+[2026-11-23 21:41:11,308 INFO  L134       CoverageAnalysis]: Checked inductivity of 0 backedges. 0 proven. 0 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:11,309 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:11,309 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [1418090710]
+[2026-11-23 21:41:11,309 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [1418090710] provided 1 perfect and 0 imperfect interpolant sequences
+[2026-11-23 21:41:11,309 INFO  L185   FreeRefinementEngine]: Found 1 perfect and 0 imperfect interpolant sequences.
+[2026-11-23 21:41:11,309 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [4] imperfect sequences [] total 4
+[2026-11-23 21:41:11,309 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [176830431]
+[2026-11-23 21:41:11,309 INFO  L85    oduleStraightlineAll]: Using 1 perfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:11,310 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 4 states
+[2026-11-23 21:41:11,310 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:11,310 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 4 interpolants.
+[2026-11-23 21:41:11,310 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=5, Invalid=7, Unknown=0, NotChecked=0, Total=12
+[2026-11-23 21:41:11,311 INFO  L87              Difference]: Start difference. First operand 10 states and 10 transitions. Second operand  has 4 states, 4 states have (on average 1.75) internal successors, (7), 4 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,350 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:11,350 INFO  L93              Difference]: Finished difference Result 16 states and 16 transitions.
+[2026-11-23 21:41:11,351 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 4 states. 
+[2026-11-23 21:41:11,351 INFO  L78                 Accepts]: Start accepts. Automaton has  has 4 states, 4 states have (on average 1.75) internal successors, (7), 4 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 7
+[2026-11-23 21:41:11,351 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:11,351 INFO  L225             Difference]: With dead ends: 16
+[2026-11-23 21:41:11,351 INFO  L226             Difference]: Without dead ends: 14
+[2026-11-23 21:41:11,351 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 5 GetRequests, 2 SyntacticMatches, 0 SemanticMatches, 3 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 0 ImplicationChecksByTransitivity, 0.0s TimeCoverageRelationStatistics Valid=9, Invalid=11, Unknown=0, NotChecked=0, Total=20
+[2026-11-23 21:41:11,352 INFO  L435           NwaCegarLoop]: 7 mSDtfsCounter, 3 mSDsluCounter, 11 mSDsCounter, 0 mSdLazyCounter, 11 mSolverCounterSat, 0 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.0s Time, 0 mProtectedPredicate, 0 mProtectedAction, 3 SdHoareTripleChecker+Valid, 18 SdHoareTripleChecker+Invalid, 11 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Valid, 11 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.0s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:11,352 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [3 Valid, 18 Invalid, 11 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [0 Valid, 11 Invalid, 0 Unknown, 0 Unchecked, 0.0s Time]
+[2026-11-23 21:41:11,353 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 14 states.
+[2026-11-23 21:41:11,354 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 14 to 12.
+[2026-11-23 21:41:11,355 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 12 states, 11 states have (on average 1.0909090909090908) internal successors, (12), 11 states have internal predecessors, (12), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,355 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 12 states to 12 states and 12 transitions.
+[2026-11-23 21:41:11,355 INFO  L78                 Accepts]: Start accepts. Automaton has 12 states and 12 transitions. Word has length 7
+[2026-11-23 21:41:11,355 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:11,355 INFO  L471      AbstractCegarLoop]: Abstraction has 12 states and 12 transitions.
+[2026-11-23 21:41:11,355 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 4 states, 4 states have (on average 1.75) internal successors, (7), 4 states have internal predecessors, (7), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:11,355 INFO  L276                IsEmpty]: Start isEmpty. Operand 12 states and 12 transitions.
+[2026-11-23 21:41:11,355 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 12
+[2026-11-23 21:41:11,355 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:11,356 INFO  L218           NwaCegarLoop]: trace histogram [2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:11,356 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable1
+[2026-11-23 21:41:11,356 INFO  L396      AbstractCegarLoop]: === Iteration 3 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:11,356 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:11,356 INFO  L85        PathProgramCache]: Analyzing trace with hash -1959385150, now seen corresponding path program 1 times
+[2026-11-23 21:41:11,356 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:11,356 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [267929290]
+[2026-11-23 21:41:11,357 INFO  L97    rtionOrderModulation]: Keeping assertion order NOT_INCREMENTALLY
+[2026-11-23 21:41:11,357 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:11,369 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is unsat
+[2026-11-23 21:41:11,478 INFO  L134       CoverageAnalysis]: Checked inductivity of 2 backedges. 0 proven. 2 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:11,478 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:11,478 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [267929290]
+[2026-11-23 21:41:11,478 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [267929290] provided 0 perfect and 1 imperfect interpolant sequences
+[2026-11-23 21:41:11,479 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleZ3 [1438370259]
+[2026-11-23 21:41:11,479 INFO  L97    rtionOrderModulation]: Keeping assertion order NOT_INCREMENTALLY
+[2026-11-23 21:41:11,479 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:11,479 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 21:41:11,481 INFO  L229       MonitoredProcess]: Starting monitored process 2 with /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (exit command is (exit), workingDir is null)
+[2026-11-23 21:41:11,482 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (2)] Waiting until timeout for monitored process
+[2026-11-23 21:41:11,513 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is unsat
+[2026-11-23 21:41:11,515 INFO  L256         TraceCheckSpWp]: Trace formula consists of 40 conjuncts, 9 conjuncts are in the unsatisfiable core
+[2026-11-23 21:41:11,518 INFO  L279         TraceCheckSpWp]: Computing forward predicates...
+[2026-11-23 21:41:11,752 INFO  L134       CoverageAnalysis]: Checked inductivity of 2 backedges. 0 proven. 2 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:11,752 INFO  L312         TraceCheckSpWp]: Computing backward predicates...
+[2026-11-23 21:41:11,939 INFO  L134       CoverageAnalysis]: Checked inductivity of 2 backedges. 0 proven. 2 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:11,939 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleZ3 [1438370259] provided 0 perfect and 2 imperfect interpolant sequences
+[2026-11-23 21:41:11,939 INFO  L185   FreeRefinementEngine]: Found 0 perfect and 3 imperfect interpolant sequences.
+[2026-11-23 21:41:11,940 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [] imperfect sequences [5, 5, 5] total 10
+[2026-11-23 21:41:11,941 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [1797340164]
+[2026-11-23 21:41:11,941 INFO  L85    oduleStraightlineAll]: Using 3 imperfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:11,941 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 10 states
+[2026-11-23 21:41:11,941 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:11,942 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 10 interpolants.
+[2026-11-23 21:41:11,942 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=24, Invalid=66, Unknown=0, NotChecked=0, Total=90
+[2026-11-23 21:41:11,942 INFO  L87              Difference]: Start difference. First operand 12 states and 12 transitions. Second operand  has 10 states, 10 states have (on average 2.4) internal successors, (24), 10 states have internal predecessors, (24), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,002 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:12,002 INFO  L93              Difference]: Finished difference Result 20 states and 20 transitions.
+[2026-11-23 21:41:12,003 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 6 states. 
+[2026-11-23 21:41:12,003 INFO  L78                 Accepts]: Start accepts. Automaton has  has 10 states, 10 states have (on average 2.4) internal successors, (24), 10 states have internal predecessors, (24), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 11
+[2026-11-23 21:41:12,003 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:12,003 INFO  L225             Difference]: With dead ends: 20
+[2026-11-23 21:41:12,003 INFO  L226             Difference]: Without dead ends: 18
+[2026-11-23 21:41:12,004 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 28 GetRequests, 16 SyntacticMatches, 1 SemanticMatches, 11 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 13 ImplicationChecksByTransitivity, 0.2s TimeCoverageRelationStatistics Valid=46, Invalid=110, Unknown=0, NotChecked=0, Total=156
+[2026-11-23 21:41:12,004 INFO  L435           NwaCegarLoop]: 8 mSDtfsCounter, 6 mSDsluCounter, 31 mSDsCounter, 0 mSdLazyCounter, 37 mSolverCounterSat, 0 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.0s Time, 0 mProtectedPredicate, 0 mProtectedAction, 6 SdHoareTripleChecker+Valid, 39 SdHoareTripleChecker+Invalid, 37 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Valid, 37 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.0s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:12,005 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [6 Valid, 39 Invalid, 37 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [0 Valid, 37 Invalid, 0 Unknown, 0 Unchecked, 0.0s Time]
+[2026-11-23 21:41:12,005 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 18 states.
+[2026-11-23 21:41:12,007 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 18 to 16.
+[2026-11-23 21:41:12,007 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 16 states, 15 states have (on average 1.0666666666666667) internal successors, (16), 15 states have internal predecessors, (16), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,007 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 16 states to 16 states and 16 transitions.
+[2026-11-23 21:41:12,007 INFO  L78                 Accepts]: Start accepts. Automaton has 16 states and 16 transitions. Word has length 11
+[2026-11-23 21:41:12,007 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:12,008 INFO  L471      AbstractCegarLoop]: Abstraction has 16 states and 16 transitions.
+[2026-11-23 21:41:12,008 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 10 states, 10 states have (on average 2.4) internal successors, (24), 10 states have internal predecessors, (24), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,008 INFO  L276                IsEmpty]: Start isEmpty. Operand 16 states and 16 transitions.
+[2026-11-23 21:41:12,008 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 16
+[2026-11-23 21:41:12,008 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:12,008 INFO  L218           NwaCegarLoop]: trace histogram [3, 2, 2, 2, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:12,019 INFO  L540       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (2)] Forceful destruction successful, exit code 0
+[2026-11-23 21:41:12,209 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable2,2 /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:12,209 INFO  L396      AbstractCegarLoop]: === Iteration 4 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:12,210 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:12,210 INFO  L85        PathProgramCache]: Analyzing trace with hash 961965525, now seen corresponding path program 2 times
+[2026-11-23 21:41:12,210 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:12,210 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1670428343]
+[2026-11-23 21:41:12,210 INFO  L95    rtionOrderModulation]: Changing assertion order to OUTSIDE_LOOP_FIRST1
+[2026-11-23 21:41:12,210 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:12,236 INFO  L229   tOrderPrioritization]: Assert order OUTSIDE_LOOP_FIRST1 issued 2 check-sat command(s)
+[2026-11-23 21:41:12,237 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:12,428 INFO  L134       CoverageAnalysis]: Checked inductivity of 8 backedges. 0 proven. 8 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:12,428 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:12,428 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [1670428343]
+[2026-11-23 21:41:12,428 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [1670428343] provided 0 perfect and 1 imperfect interpolant sequences
+[2026-11-23 21:41:12,428 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleZ3 [717428578]
+[2026-11-23 21:41:12,428 INFO  L95    rtionOrderModulation]: Changing assertion order to OUTSIDE_LOOP_FIRST1
+[2026-11-23 21:41:12,428 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:12,428 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 21:41:12,431 INFO  L229       MonitoredProcess]: Starting monitored process 3 with /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (exit command is (exit), workingDir is null)
+[2026-11-23 21:41:12,441 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (3)] Waiting until timeout for monitored process
+[2026-11-23 21:41:12,472 INFO  L229   tOrderPrioritization]: Assert order OUTSIDE_LOOP_FIRST1 issued 2 check-sat command(s)
+[2026-11-23 21:41:12,472 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:12,473 INFO  L256         TraceCheckSpWp]: Trace formula consists of 55 conjuncts, 16 conjuncts are in the unsatisfiable core
+[2026-11-23 21:41:12,475 INFO  L279         TraceCheckSpWp]: Computing forward predicates...
+[2026-11-23 21:41:12,620 INFO  L134       CoverageAnalysis]: Checked inductivity of 8 backedges. 0 proven. 8 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:12,621 INFO  L312         TraceCheckSpWp]: Computing backward predicates...
+[2026-11-23 21:41:12,739 INFO  L134       CoverageAnalysis]: Checked inductivity of 8 backedges. 0 proven. 8 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:12,739 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleZ3 [717428578] provided 0 perfect and 2 imperfect interpolant sequences
+[2026-11-23 21:41:12,739 INFO  L185   FreeRefinementEngine]: Found 0 perfect and 3 imperfect interpolant sequences.
+[2026-11-23 21:41:12,739 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [] imperfect sequences [6, 6, 6] total 13
+[2026-11-23 21:41:12,740 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [914865864]
+[2026-11-23 21:41:12,740 INFO  L85    oduleStraightlineAll]: Using 3 imperfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:12,740 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 13 states
+[2026-11-23 21:41:12,740 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:12,740 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 13 interpolants.
+[2026-11-23 21:41:12,741 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=35, Invalid=121, Unknown=0, NotChecked=0, Total=156
+[2026-11-23 21:41:12,741 INFO  L87              Difference]: Start difference. First operand 16 states and 16 transitions. Second operand  has 13 states, 13 states have (on average 2.769230769230769) internal successors, (36), 13 states have internal predecessors, (36), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,867 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:12,867 INFO  L93              Difference]: Finished difference Result 28 states and 29 transitions.
+[2026-11-23 21:41:12,868 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 10 states. 
+[2026-11-23 21:41:12,868 INFO  L78                 Accepts]: Start accepts. Automaton has  has 13 states, 13 states have (on average 2.769230769230769) internal successors, (36), 13 states have internal predecessors, (36), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 15
+[2026-11-23 21:41:12,868 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:12,868 INFO  L225             Difference]: With dead ends: 28
+[2026-11-23 21:41:12,868 INFO  L226             Difference]: Without dead ends: 26
+[2026-11-23 21:41:12,868 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 41 GetRequests, 23 SyntacticMatches, 0 SemanticMatches, 18 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 48 ImplicationChecksByTransitivity, 0.2s TimeCoverageRelationStatistics Valid=92, Invalid=288, Unknown=0, NotChecked=0, Total=380
+[2026-11-23 21:41:12,876 INFO  L435           NwaCegarLoop]: 9 mSDtfsCounter, 9 mSDsluCounter, 39 mSDsCounter, 0 mSdLazyCounter, 68 mSolverCounterSat, 4 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.0s Time, 0 mProtectedPredicate, 0 mProtectedAction, 9 SdHoareTripleChecker+Valid, 48 SdHoareTripleChecker+Invalid, 72 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 4 IncrementalHoareTripleChecker+Valid, 68 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.0s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:12,876 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [9 Valid, 48 Invalid, 72 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [4 Valid, 68 Invalid, 0 Unknown, 0 Unchecked, 0.0s Time]
+[2026-11-23 21:41:12,876 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 26 states.
+[2026-11-23 21:41:12,879 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 26 to 24.
+[2026-11-23 21:41:12,879 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 24 states, 23 states have (on average 1.0434782608695652) internal successors, (24), 23 states have internal predecessors, (24), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,879 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 24 states to 24 states and 24 transitions.
+[2026-11-23 21:41:12,879 INFO  L78                 Accepts]: Start accepts. Automaton has 24 states and 24 transitions. Word has length 15
+[2026-11-23 21:41:12,880 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:12,880 INFO  L471      AbstractCegarLoop]: Abstraction has 24 states and 24 transitions.
+[2026-11-23 21:41:12,880 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 13 states, 13 states have (on average 2.769230769230769) internal successors, (36), 13 states have internal predecessors, (36), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:12,880 INFO  L276                IsEmpty]: Start isEmpty. Operand 24 states and 24 transitions.
+[2026-11-23 21:41:12,880 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 24
+[2026-11-23 21:41:12,880 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:12,881 INFO  L218           NwaCegarLoop]: trace histogram [5, 4, 4, 4, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:12,887 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (3)] Ended with exit code 0
+[2026-11-23 21:41:13,081 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable3,3 /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:13,082 INFO  L396      AbstractCegarLoop]: === Iteration 5 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:13,082 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:13,082 INFO  L85        PathProgramCache]: Analyzing trace with hash -125962885, now seen corresponding path program 3 times
+[2026-11-23 21:41:13,083 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:13,083 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [515001691]
+[2026-11-23 21:41:13,083 INFO  L95    rtionOrderModulation]: Changing assertion order to OUTSIDE_LOOP_FIRST2
+[2026-11-23 21:41:13,083 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:13,104 INFO  L229   tOrderPrioritization]: Assert order OUTSIDE_LOOP_FIRST2 issued 5 check-sat command(s)
+[2026-11-23 21:41:13,104 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:13,243 INFO  L134       CoverageAnalysis]: Checked inductivity of 32 backedges. 0 proven. 32 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:13,243 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:13,243 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [515001691]
+[2026-11-23 21:41:13,243 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [515001691] provided 0 perfect and 1 imperfect interpolant sequences
+[2026-11-23 21:41:13,243 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleZ3 [2054281593]
+[2026-11-23 21:41:13,243 INFO  L95    rtionOrderModulation]: Changing assertion order to OUTSIDE_LOOP_FIRST2
+[2026-11-23 21:41:13,243 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:13,243 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 21:41:13,245 INFO  L229       MonitoredProcess]: Starting monitored process 4 with /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (exit command is (exit), workingDir is null)
+[2026-11-23 21:41:13,246 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (4)] Waiting until timeout for monitored process
+[2026-11-23 21:41:13,281 INFO  L229   tOrderPrioritization]: Assert order OUTSIDE_LOOP_FIRST2 issued 5 check-sat command(s)
+[2026-11-23 21:41:13,281 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:13,282 INFO  L256         TraceCheckSpWp]: Trace formula consists of 85 conjuncts, 24 conjuncts are in the unsatisfiable core
+[2026-11-23 21:41:13,283 INFO  L279         TraceCheckSpWp]: Computing forward predicates...
+[2026-11-23 21:41:13,610 INFO  L134       CoverageAnalysis]: Checked inductivity of 32 backedges. 0 proven. 32 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:13,611 INFO  L312         TraceCheckSpWp]: Computing backward predicates...
+[2026-11-23 21:41:13,810 INFO  L134       CoverageAnalysis]: Checked inductivity of 32 backedges. 0 proven. 32 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:13,810 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleZ3 [2054281593] provided 0 perfect and 2 imperfect interpolant sequences
+[2026-11-23 21:41:13,810 INFO  L185   FreeRefinementEngine]: Found 0 perfect and 3 imperfect interpolant sequences.
+[2026-11-23 21:41:13,811 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [] imperfect sequences [8, 8, 8] total 19
+[2026-11-23 21:41:13,811 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [1293557977]
+[2026-11-23 21:41:13,811 INFO  L85    oduleStraightlineAll]: Using 3 imperfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:13,811 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 19 states
+[2026-11-23 21:41:13,811 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:13,812 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 19 interpolants.
+[2026-11-23 21:41:13,812 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=60, Invalid=282, Unknown=0, NotChecked=0, Total=342
+[2026-11-23 21:41:13,812 INFO  L87              Difference]: Start difference. First operand 24 states and 24 transitions. Second operand  has 19 states, 19 states have (on average 3.1578947368421053) internal successors, (60), 19 states have internal predecessors, (60), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:14,054 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:14,054 INFO  L93              Difference]: Finished difference Result 32 states and 32 transitions.
+[2026-11-23 21:41:14,055 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 12 states. 
+[2026-11-23 21:41:14,055 INFO  L78                 Accepts]: Start accepts. Automaton has  has 19 states, 19 states have (on average 3.1578947368421053) internal successors, (60), 19 states have internal predecessors, (60), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 23
+[2026-11-23 21:41:14,055 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:14,055 INFO  L225             Difference]: With dead ends: 32
+[2026-11-23 21:41:14,055 INFO  L226             Difference]: Without dead ends: 30
+[2026-11-23 21:41:14,056 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 58 GetRequests, 35 SyntacticMatches, 0 SemanticMatches, 23 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 84 ImplicationChecksByTransitivity, 0.3s TimeCoverageRelationStatistics Valid=115, Invalid=485, Unknown=0, NotChecked=0, Total=600
+[2026-11-23 21:41:14,057 INFO  L435           NwaCegarLoop]: 11 mSDtfsCounter, 9 mSDsluCounter, 76 mSDsCounter, 0 mSdLazyCounter, 160 mSolverCounterSat, 4 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.1s Time, 0 mProtectedPredicate, 0 mProtectedAction, 9 SdHoareTripleChecker+Valid, 87 SdHoareTripleChecker+Invalid, 164 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 4 IncrementalHoareTripleChecker+Valid, 160 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.1s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:14,057 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [9 Valid, 87 Invalid, 164 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [4 Valid, 160 Invalid, 0 Unknown, 0 Unchecked, 0.1s Time]
+[2026-11-23 21:41:14,057 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 30 states.
+[2026-11-23 21:41:14,062 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 30 to 28.
+[2026-11-23 21:41:14,062 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 28 states, 27 states have (on average 1.037037037037037) internal successors, (28), 27 states have internal predecessors, (28), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:14,063 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 28 states to 28 states and 28 transitions.
+[2026-11-23 21:41:14,063 INFO  L78                 Accepts]: Start accepts. Automaton has 28 states and 28 transitions. Word has length 23
+[2026-11-23 21:41:14,063 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:14,063 INFO  L471      AbstractCegarLoop]: Abstraction has 28 states and 28 transitions.
+[2026-11-23 21:41:14,063 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 19 states, 19 states have (on average 3.1578947368421053) internal successors, (60), 19 states have internal predecessors, (60), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:14,063 INFO  L276                IsEmpty]: Start isEmpty. Operand 28 states and 28 transitions.
+[2026-11-23 21:41:14,064 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 28
+[2026-11-23 21:41:14,064 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:14,064 INFO  L218           NwaCegarLoop]: trace histogram [6, 5, 5, 5, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:14,073 INFO  L540       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (4)] Forceful destruction successful, exit code 0
+[2026-11-23 21:41:14,264 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable4,4 /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:14,264 INFO  L396      AbstractCegarLoop]: === Iteration 6 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:14,265 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:14,265 INFO  L85        PathProgramCache]: Analyzing trace with hash -31541490, now seen corresponding path program 4 times
+[2026-11-23 21:41:14,265 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:14,265 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [197144417]
+[2026-11-23 21:41:14,265 INFO  L95    rtionOrderModulation]: Changing assertion order to TERMS_WITH_SMALL_CONSTANTS_FIRST
+[2026-11-23 21:41:14,265 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:14,276 INFO  L229   tOrderPrioritization]: Assert order TERMS_WITH_SMALL_CONSTANTS_FIRST issued 0 check-sat command(s)
+[2026-11-23 21:41:14,276 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:14,465 INFO  L134       CoverageAnalysis]: Checked inductivity of 50 backedges. 0 proven. 50 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:14,465 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 21:41:14,465 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [197144417]
+[2026-11-23 21:41:14,465 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [197144417] provided 0 perfect and 1 imperfect interpolant sequences
+[2026-11-23 21:41:14,465 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleZ3 [22871847]
+[2026-11-23 21:41:14,465 INFO  L95    rtionOrderModulation]: Changing assertion order to TERMS_WITH_SMALL_CONSTANTS_FIRST
+[2026-11-23 21:41:14,465 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:14,465 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 21:41:14,467 INFO  L229       MonitoredProcess]: Starting monitored process 5 with /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (exit command is (exit), workingDir is null)
+[2026-11-23 21:41:14,468 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (5)] Waiting until timeout for monitored process
+[2026-11-23 21:41:14,496 INFO  L229   tOrderPrioritization]: Assert order TERMS_WITH_SMALL_CONSTANTS_FIRST issued 0 check-sat command(s)
+[2026-11-23 21:41:14,496 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 21:41:14,497 INFO  L256         TraceCheckSpWp]: Trace formula consists of 94 conjuncts, 26 conjuncts are in the unsatisfiable core
+[2026-11-23 21:41:14,499 INFO  L279         TraceCheckSpWp]: Computing forward predicates...
+[2026-11-23 21:41:14,912 INFO  L134       CoverageAnalysis]: Checked inductivity of 50 backedges. 0 proven. 50 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:14,912 INFO  L312         TraceCheckSpWp]: Computing backward predicates...
+[2026-11-23 21:41:15,200 INFO  L134       CoverageAnalysis]: Checked inductivity of 50 backedges. 0 proven. 50 refuted. 0 times theorem prover too weak. 0 trivial. 0 not checked.
+[2026-11-23 21:41:15,200 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleZ3 [22871847] provided 0 perfect and 2 imperfect interpolant sequences
+[2026-11-23 21:41:15,200 INFO  L185   FreeRefinementEngine]: Found 0 perfect and 3 imperfect interpolant sequences.
+[2026-11-23 21:41:15,200 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [] imperfect sequences [9, 9, 9] total 22
+[2026-11-23 21:41:15,200 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [339210660]
+[2026-11-23 21:41:15,200 INFO  L85    oduleStraightlineAll]: Using 3 imperfect interpolants to construct interpolant automaton
+[2026-11-23 21:41:15,201 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 22 states
+[2026-11-23 21:41:15,201 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 21:41:15,201 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 22 interpolants.
+[2026-11-23 21:41:15,201 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=75, Invalid=387, Unknown=0, NotChecked=0, Total=462
+[2026-11-23 21:41:15,202 INFO  L87              Difference]: Start difference. First operand 28 states and 28 transitions. Second operand  has 22 states, 22 states have (on average 3.272727272727273) internal successors, (72), 22 states have internal predecessors, (72), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:15,428 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 21:41:15,429 INFO  L93              Difference]: Finished difference Result 36 states and 36 transitions.
+[2026-11-23 21:41:15,429 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 14 states. 
+[2026-11-23 21:41:15,429 INFO  L78                 Accepts]: Start accepts. Automaton has  has 22 states, 22 states have (on average 3.272727272727273) internal successors, (72), 22 states have internal predecessors, (72), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 27
+[2026-11-23 21:41:15,430 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 21:41:15,430 INFO  L225             Difference]: With dead ends: 36
+[2026-11-23 21:41:15,430 INFO  L226             Difference]: Without dead ends: 34
+[2026-11-23 21:41:15,431 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 67 GetRequests, 40 SyntacticMatches, 1 SemanticMatches, 26 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 135 ImplicationChecksByTransitivity, 0.4s TimeCoverageRelationStatistics Valid=132, Invalid=624, Unknown=0, NotChecked=0, Total=756
+[2026-11-23 21:41:15,432 INFO  L435           NwaCegarLoop]: 12 mSDtfsCounter, 3 mSDsluCounter, 102 mSDsCounter, 0 mSdLazyCounter, 204 mSolverCounterSat, 0 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.1s Time, 0 mProtectedPredicate, 0 mProtectedAction, 3 SdHoareTripleChecker+Valid, 114 SdHoareTripleChecker+Invalid, 204 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Valid, 204 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.1s IncrementalHoareTripleChecker+Time
+[2026-11-23 21:41:15,432 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [3 Valid, 114 Invalid, 204 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [0 Valid, 204 Invalid, 0 Unknown, 0 Unchecked, 0.1s Time]
+[2026-11-23 21:41:15,433 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 34 states.
+[2026-11-23 21:41:15,436 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 34 to 32.
+[2026-11-23 21:41:15,436 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 32 states, 31 states have (on average 1.032258064516129) internal successors, (32), 31 states have internal predecessors, (32), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:15,436 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 32 states to 32 states and 32 transitions.
+[2026-11-23 21:41:15,437 INFO  L78                 Accepts]: Start accepts. Automaton has 32 states and 32 transitions. Word has length 27
+[2026-11-23 21:41:15,437 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 21:41:15,437 INFO  L471      AbstractCegarLoop]: Abstraction has 32 states and 32 transitions.
+[2026-11-23 21:41:15,438 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 22 states, 22 states have (on average 3.272727272727273) internal successors, (72), 22 states have internal predecessors, (72), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 21:41:15,438 INFO  L276                IsEmpty]: Start isEmpty. Operand 32 states and 32 transitions.
+[2026-11-23 21:41:15,438 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 32
+[2026-11-23 21:41:15,438 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 21:41:15,438 INFO  L218           NwaCegarLoop]: trace histogram [7, 6, 6, 6, 1, 1, 1, 1, 1, 1]
+[2026-11-23 21:41:15,444 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (5)] Ended with exit code 0
+[2026-11-23 21:41:15,638 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable5,5 /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 21:41:15,639 INFO  L396      AbstractCegarLoop]: === Iteration 7 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 21:41:15,639 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 21:41:15,639 INFO  L85        PathProgramCache]: Analyzing trace with hash -611420383, now seen corresponding path program 5 times
+[2026-11-23 21:41:15,639 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 21:41:15,639 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1698044031]
+[2026-11-23 21:41:15,639 INFO  L95    rtionOrderModulation]: Changing assertion order to INSIDE_LOOP_FIRST1
+[2026-11-23 21:41:15,639 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 21:41:15,660 INFO  L229   tOrderPrioritization]: Assert order INSIDE_LOOP_FIRST1 issued 7 check-sat command(s)
+[2026-11-23 21:41:15,660 INFO  L230   tOrderPrioritization]: Conjunction of SSA is sat
+[2026-11-23 21:41:15,660 INFO  L357             TraceCheck]: Trace is feasible, we will do another trace check, this time with branch encoders.
+[2026-11-23 21:41:15,667 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is sat
+[2026-11-23 21:41:15,675 INFO  L130   FreeRefinementEngine]: Strategy CAMEL found a feasible trace
+[2026-11-23 21:41:15,675 INFO  L340         BasicCegarLoop]: Counterexample is feasible
+[2026-11-23 21:41:15,676 INFO  L782   garLoopResultBuilder]: Registering result UNSAFE for location ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION (0 of 1 remaining)
+[2026-11-23 21:41:15,677 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable6
+[2026-11-23 21:41:15,679 INFO  L422         BasicCegarLoop]: Path program histogram: [5, 1, 1]
+[2026-11-23 21:41:15,696 INFO  L170   ceAbstractionStarter]: Computing trace abstraction results
+[2026-11-23 21:41:15,698 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction CFG 23.11 09:41:15 BoogieIcfgContainer
+[2026-11-23 21:41:15,698 INFO  L131        PluginConnector]: ------------------------ END TraceAbstraction----------------------------
+[2026-11-23 21:41:15,699 INFO  L112        PluginConnector]: ------------------------Witness Printer----------------------------
+[2026-11-23 21:41:15,699 INFO  L270        PluginConnector]: Initializing Witness Printer...
+[2026-11-23 21:41:15,699 INFO  L274        PluginConnector]: Witness Printer initialized
+[2026-11-23 21:41:15,700 INFO  L184        PluginConnector]: Executing the observer RCFGCatcher from plugin Witness Printer for "de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 09:41:10" (3/4) ...
+[2026-11-23 21:41:15,700 INFO  L140         WitnessPrinter]: Generating witness for reachability counterexample
+[2026-11-23 21:41:15,735 INFO  L129   tionWitnessGenerator]: Generated YAML witness of length 30.
+[2026-11-23 21:41:15,788 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216_igg/audit/cohencu5_9/ua/w.graphml
+[2026-11-23 21:41:15,789 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216_igg/audit/cohencu5_9/ua/w.yml
+[2026-11-23 21:41:15,789 INFO  L131        PluginConnector]: ------------------------ END Witness Printer----------------------------
+[2026-11-23 21:41:15,790 INFO  L158              Benchmark]: Toolchain (without parser) took 5183.31ms. Allocated memory was 75.5MB in the beginning and 117.4MB in the end (delta: 41.9MB). Free memory was 50.4MB in the beginning and 91.3MB in the end (delta: -40.9MB). Peak memory consumption was 61.5MB. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,790 INFO  L158              Benchmark]: CDTParser took 0.17ms. Allocated memory is still 75.5MB. Free memory is still 46.4MB. There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,790 INFO  L158              Benchmark]: CACSL2BoogieTranslator took 129.56ms. Allocated memory is still 75.5MB. Free memory was 50.2MB in the beginning and 40.1MB in the end (delta: 10.2MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,791 INFO  L158              Benchmark]: Boogie Procedure Inliner took 16.07ms. Allocated memory is still 75.5MB. Free memory was 40.1MB in the beginning and 39.1MB in the end (delta: 980.6kB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,791 INFO  L158              Benchmark]: Boogie Preprocessor took 15.44ms. Allocated memory is still 75.5MB. Free memory was 39.1MB in the beginning and 38.1MB in the end (delta: 1.0MB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,791 INFO  L158              Benchmark]: RCFGBuilder took 158.65ms. Allocated memory is still 75.5MB. Free memory was 38.1MB in the beginning and 29.3MB in the end (delta: 8.7MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,791 INFO  L158              Benchmark]: TraceAbstraction took 4764.29ms. Allocated memory was 75.5MB in the beginning and 117.4MB in the end (delta: 41.9MB). Free memory was 28.8MB in the beginning and 38.7MB in the end (delta: -9.9MB). Peak memory consumption was 36.3MB. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,791 INFO  L158              Benchmark]: Witness Printer took 90.37ms. Allocated memory is still 117.4MB. Free memory was 38.7MB in the beginning and 91.3MB in the end (delta: -52.5MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 21:41:15,793 INFO  L338   ainManager$Toolchain]: #######################  End [Toolchain 1] #######################
+ --- Results ---
+ * Results from de.uni_freiburg.informatik.ultimate.core:
+  - StatisticsResult: Toolchain Benchmarks
+    Benchmark results are:
+ * CDTParser took 0.17ms. Allocated memory is still 75.5MB. Free memory is still 46.4MB. There was no memory consumed. Max. memory is 16.1GB.
+ * CACSL2BoogieTranslator took 129.56ms. Allocated memory is still 75.5MB. Free memory was 50.2MB in the beginning and 40.1MB in the end (delta: 10.2MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Boogie Procedure Inliner took 16.07ms. Allocated memory is still 75.5MB. Free memory was 40.1MB in the beginning and 39.1MB in the end (delta: 980.6kB). There was no memory consumed. Max. memory is 16.1GB.
+ * Boogie Preprocessor took 15.44ms. Allocated memory is still 75.5MB. Free memory was 39.1MB in the beginning and 38.1MB in the end (delta: 1.0MB). There was no memory consumed. Max. memory is 16.1GB.
+ * RCFGBuilder took 158.65ms. Allocated memory is still 75.5MB. Free memory was 38.1MB in the beginning and 29.3MB in the end (delta: 8.7MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * TraceAbstraction took 4764.29ms. Allocated memory was 75.5MB in the beginning and 117.4MB in the end (delta: 41.9MB). Free memory was 28.8MB in the beginning and 38.7MB in the end (delta: -9.9MB). Peak memory consumption was 36.3MB. Max. memory is 16.1GB.
+ * Witness Printer took 90.37ms. Allocated memory is still 117.4MB. Free memory was 38.7MB in the beginning and 91.3MB in the end (delta: -52.5MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Results from de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction:
+  - StatisticsResult: ErrorAutomatonStatistics
+    NumberErrorTraces: 0, NumberStatementsAllTraces: 0, NumberRelevantStatements: 0, 0.0s ErrorAutomatonConstructionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - CounterExampleResult [Line: 1]: a call to reach_error is reachable
+    a call to reach_error is reachable
+We found a FailurePath: 
+[L5]               short a;
+[L6]               long long n;
+[L7]               long long x;
+[L8]               long long y;
+[L9]               long long z;
+[L10]              a = __VERIFIER_nondet_ushort()
+[L11]  CALL        assume((a >= 0) && (a <= 5))
+[L2]   COND FALSE  !(!cond)
+[L11]  RET         assume((a >= 0) && (a <= 5))
+[L12]              n = 0
+[L13]              x = 0
+[L14]              y = 1
+[L15]              z = 6
+       VAL         [a=5, n=0, x=0, y=1, z=6]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=1, x=1, y=7, z=12]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=2, x=8, y=19, z=18]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=3, x=27, y=37, z=24]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=4, x=64, y=61, z=30]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=5, x=125, y=91, z=36]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND FALSE  !(!(cond))
+[L18]  RET         assert(((y >= 0) && (x <= y + z * 2)))
+[L19]  COND FALSE  !(!(n <= a))
+[L23]              n = n + 1
+[L24]              x = x + y
+[L25]              y = y + z
+[L26]              z = z + 6
+       VAL         [a=5, n=6, x=216, y=127, z=42]
+[L18]  CALL        assert(((y >= 0) && (x <= y + z * 2)))
+[L1]   COND TRUE   !(cond)
+[L1]               reach_error()
+
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 14 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 4.7s, OverallIterations: 7, TraceHistogramMax: 7, PathProgramHistogramMax: 5, EmptinessCheckTime: 0.0s, AutomataDifference: 0.8s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 30 SdHoareTripleChecker+Valid, 0.4s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 30 mSDsluCounter, 320 SdHoareTripleChecker+Invalid, 0.3s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 259 mSDsCounter, 8 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 480 IncrementalHoareTripleChecker+Invalid, 488 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 8 mSolverCounterUnsat, 61 mSDtfsCounter, 480 mSolverCounterSat, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 201 GetRequests, 118 SyntacticMatches, 2 SemanticMatches, 81 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 280 ImplicationChecksByTransitivity, 1.1s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=32occurred in iteration=6, InterpolantAutomatonStates: 48, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.0s AutomataMinimizationTime, 6 MinimizatonAttempts, 10 StatesRemovedByMinimization, 5 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.0s SsaConstructionTime, 0.1s SatisfiabilityAnalysisTime, 2.7s InterpolantComputationTime, 197 NumberOfCodeBlocks, 195 NumberOfCodeBlocksAsserted, 27 NumberOfCheckSat, 228 ConstructedInterpolants, 0 QuantifiedInterpolants, 2552 SizeOfPredicates, 12 NumberOfNonLiveVariables, 274 ConjunctsInSsa, 75 ConjunctsInUnsatCore, 14 InterpolantComputations, 2 PerfectInterpolantSequences, 0/276 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+RESULT: Ultimate proved your program to be incorrect!
+[2026-11-23 21:41:15,806 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216_igg/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Ended with exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Writing human readable error path to file UltimateCounterExample.errorpath
+Result:
+FALSE

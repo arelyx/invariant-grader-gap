@@ -1,0 +1,17 @@
+
+===== qwen3_17b_f16: 2896 answers, 2851 valid, loops 362
+  valid answers without all 6 ESBMC verdicts: 0 | without a UAutomizer verdict: 0
+  UAutomizer (per answer): {'FALSE': 1935, 'TRUE': 615, 'UNKNOWN': 142, 'TIMEOUT': 159} | distinct pairs: 984
+  ESBMC verdict mix at 10 (per valid answer): {'REJECT': 1978, 'ACCEPT': 621, 'ERROR': 142, 'TIMEOUT': 110}
+  wrong accepted at k: {1: 396, 2: 53, 5: 10, 10: 5, 20: 5, 50: 0} of 1935
+  wrong with ESBMC no answer at k: {1: 0, 2: 0, 5: 0, 10: 0, 20: 0, 50: 0}
+  proved but rejected at some k: 9 of 615
+  wrong and accepted at 10: 5 answers, 2 distinct, on 2 loops in 2 programs
+     x1 AAAAAR egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1 | (counter >= 0 && counter < 50)
+     x4 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_1 | (st == 1) || (c < last)
+  timeouts in main pass (per answer): 159 | distinct: 53 | 2x verdicts per answer: {'TIMEOUT': 114, 'TRUE': 31, 'FALSE': 14}
+  refuted at 2x and accepted at 10: 5 answers, 2 distinct, on 1 loops in 1 programs
+     x4 AAAAAA bh2017-ex-add_2.c::INVARIANT_MARKER_1 | (n <= 60) && (m < 60)
+     x1 AAAAAA bh2017-ex-add_2.c::INVARIANT_MARKER_1 | n <= 60 && m < 60
+  proved at 2x but rejected at some k: 0 of 31
+  combined wrong accepted at k: {1: 410, 2: 65, 5: 15, 10: 10, 20: 10, 50: 5} of 1949

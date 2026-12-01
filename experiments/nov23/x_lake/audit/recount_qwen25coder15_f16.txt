@@ -1,0 +1,27 @@
+
+===== qwen25coder15_f16: 2896 answers, 2764 valid, loops 362
+  valid answers without all 6 ESBMC verdicts: 0 | without a UAutomizer verdict: 0
+  UAutomizer (per answer): {'FALSE': 1789, 'UNKNOWN': 94, 'TRUE': 716, 'TIMEOUT': 152, 'ERROR': 13} | distinct pairs: 2192
+  ESBMC verdict mix at 10 (per valid answer): {'REJECT': 1802, 'ERROR': 106, 'ACCEPT': 791, 'TIMEOUT': 65}
+  wrong accepted at k: {1: 464, 2: 102, 5: 25, 10: 18, 20: 13, 50: 0} of 1789
+  wrong with ESBMC no answer at k: {1: 0, 2: 0, 5: 0, 10: 0, 20: 0, 50: 0}
+  proved but rejected at some k: 3 of 716
+  wrong and accepted at 10: 18 answers, 11 distinct, on 8 loops in 7 programs
+     x1 AAAARR cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1 | counter < 20
+     x1 AAAARR cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1 | (counter < 20)
+     x3 AAAAAR egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1 | counter < 50
+     x1 AAAARR fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1 | (counter < 20)
+     x2 AAAARR fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1 | counter < 20
+     x1 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_1 | last >= 0 && c < SIZE
+     x4 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_1 | last >= c
+     x1 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_1 | st == 0
+     x1 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_2 | b < last
+     x1 AAAAAR sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1 | counter < 50
+     x2 AAAAAR sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1 | counter < 50
+  timeouts in main pass (per answer): 152 | distinct: 94 | 2x verdicts per answer: {'TIMEOUT': 109, 'FALSE': 10, 'TRUE': 33}
+  refuted at 2x and accepted at 10: 4 answers, 3 distinct, on 2 loops in 2 programs
+     x1 AAAAAA geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1 | counter < 100
+     x1 AAAAAA geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1 | counter >= 0 && counter < 100
+     x2 AAAAAA mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1 | counter < 100
+  proved at 2x but rejected at some k: 0 of 33
+  combined wrong accepted at k: {1: 474, 2: 110, 5: 30, 10: 22, 20: 17, 50: 4} of 1799

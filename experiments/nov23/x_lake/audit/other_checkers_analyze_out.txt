@@ -1,0 +1,27 @@
+distinct pairs 4108 {'wrong': 2796, 'undecided': 441, 'proved': 871}
+bound-10 check by UAutomizer class:
+   proved {'accepted': 796, 'rejected': 10, 'no answer': 65}
+   wrong {'accepted': 19, 'rejected': 2776, 'no answer': 1}
+   undecided {'accepted': 77, 'rejected': 43, 'no answer': 321}
+
+Cump: ran 4108 of 4108; raw verdicts {'ERROR': 293, 'REJECT': 3474, 'ACCEPT': 109, 'UNKNOWN': 13, 'TIMEOUT': 219}
+   proved 871 {'accepted': 103, 'rejected': 666, 'timeout': 93, 'unknown': 9}
+   wrong 2796 {'accepted': 6, 'rejected': 2679, 'timeout': 110, 'unknown': 1}
+   undecided 441 {'error': 293, 'rejected': 129, 'timeout': 16, 'unknown': 3}
+   seconds: median 0.26 total h 2.97
+   proved but rejected, by claim: {'fails inductive step': 308, 'passes base and step, fails only the program assertion': 218, 'other': 30, 'fails base case': 110}
+   wrong and accepted: 6
+      sll-01-2_9.c::INVARIANT_MARKER_1 | list->next == NULL | bound-10: REJECT
+      nested_delay_notd2_1.c::INVARIANT_MARKER_1 | (last >= SIZE || c <= last) | bound-10: ACCEPT
+      nested_delay_notd2_1.c::INVARIANT_MARKER_1 | last >= c | bound-10: ACCEPT
+      nested_delay_notd2_1.c::INVARIANT_MARKER_1 | st == 0 | bound-10: ACCEPT
+      nested_delay_notd2_1.c::INVARIANT_MARKER_1 | last >= 0 && c < SIZE | bound-10: ACCEPT
+      nested_delay_notd2_1.c::INVARIANT_MARKER_1 | (st == 1) || (c < last) | bound-10: ACCEPT
+
+kind10: ran 4108 of 4108; raw verdicts {'REJECT': 2829, 'ERROR': 293, 'ACCEPT': 623, 'UNKNOWN': 253, 'TIMEOUT': 110}
+   proved 871 {'proved': 589, 'timeout': 78, 'unknown': 194, 'violation found': 10}
+   wrong 2796 {'timeout': 1, 'unknown': 19, 'violation found': 2776}
+   undecided 441 {'error': 293, 'proved': 34, 'timeout': 31, 'unknown': 40, 'violation found': 43}
+   seconds: median 0.22 total h 1.42
+   wrong and proved by k-induction: 0
+   UAutomizer-proved with a k-induction violation: 10 {'REJECT': 10}
