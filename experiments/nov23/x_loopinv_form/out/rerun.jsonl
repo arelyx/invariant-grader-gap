@@ -1,0 +1,17 @@
+{"mode": "Cump", "instance": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2", "invariant": "b == ((x * q) + (y * s))", "first": "TIMEOUT", "again": "UNKNOWN", "s1": 30.05, "s2": 13.71, "claims_same": false}
+{"mode": "Cump", "instance": "rewnifrev_1.c::INVARIANT_MARKER_2", "invariant": "i <= SIZE", "first": "REJECT", "again": "REJECT", "s1": 0.21, "s2": 0.12, "claims_same": true}
+{"mode": "Cump", "instance": "prodbin-ll_valuebound5_1.c::INVARIANT_MARKER_1", "invariant": "z + x * y == a * b", "first": "REJECT", "again": "REJECT", "s1": 0.25, "s2": 0.14, "claims_same": true}
+{"mode": "Cump", "instance": "dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_1", "invariant": "(p * p + r) == n", "first": "REJECT", "again": "REJECT", "s1": 0.25, "s2": 0.1, "claims_same": true}
+{"mode": "Cump", "instance": "fermat1_3.c::INVARIANT_MARKER_1", "invariant": "4 * (A + r) == u * u + 2 * v - 1", "first": "REJECT", "again": "REJECT", "s1": 0.23, "s2": 0.16, "claims_same": true}
+{"mode": "Cump", "instance": "sll-01-1_8.c::INVARIANT_MARKER_3", "invariant": "len < 2", "first": "REJECT", "again": "REJECT", "s1": 0.83, "s2": 0.39, "claims_same": true}
+{"mode": "Cump", "instance": "hard2_valuebound20_5.c::INVARIANT_MARKER_2", "invariant": "(d == (B * p))", "first": "ACCEPT", "again": "ACCEPT", "s1": 0.14, "s2": 0.09, "claims_same": true}
+{"mode": "Cump", "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_3", "invariant": "bcki->list != NULL", "first": "REJECT", "again": "REJECT", "s1": 1.54, "s2": 1.13, "claims_same": true}
+{"mode": "Cump", "instance": "ps6-ll_3.c::INVARIANT_MARKER_1", "invariant": "c >= 0 && c <= k && y == 0 || (c > 0 && y == c)", "first": "REJECT", "again": "REJECT", "s1": 0.22, "s2": 0.09, "claims_same": true}
+{"mode": "Cump", "instance": "cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1", "invariant": "z == 6 * n + 6 && 6 * y == z * z && 2 * x == y + z", "first": "REJECT", "again": "REJECT", "s1": 0.56, "s2": 0.23, "claims_same": true}
+{"mode": "Cump", "instance": "sll-01-1_8.c::INVARIANT_MARKER_4", "invariant": "list == NULL || (list->inner == NULL && list->next == NULL)", "first": "REJECT", "again": "REJECT", "s1": 0.44, "s2": 0.21, "claims_same": true}
+{"mode": "Cump", "instance": "brs2f_1.c::INVARIANT_MARKER_2", "invariant": "sum[0] <= 2 * i", "first": "REJECT", "again": "REJECT", "s1": 0.22, "s2": 0.1, "claims_same": true}
+{"mode": "C2", "instance": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_1", "invariant": "0 < b", "first": "REJECT", "again": "REJECT", "s1": 0.26, "s2": 0.08, "claims_same": true}
+{"mode": "C2", "instance": "cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1", "invariant": "(2*y*y - 3*x*z - 18*x - 10*y + 3*z - 10) == 0", "first": "REJECT", "again": "REJECT", "s1": 1.23, "s2": 0.27, "claims_same": true}
+{"mode": "C2", "instance": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1", "invariant": "end == list", "first": "REJECT", "again": "REJECT", "s1": 0.22, "s2": 0.09, "claims_same": true}
+{"mode": "C2", "instance": "ps2-ll_unwindbound1_2.c::INVARIANT_MARKER_1", "invariant": "x == y*(y+1)/2 && y*y - 2*x + y == 0", "first": "REJECT", "again": "REJECT", "s1": 0.28, "s2": 0.13, "claims_same": true}
+{"mode": "C2", "instance": "prod4br-ll_unwindbound5_2.c::INVARIANT_MARKER_1", "invariant": "q == (long long)x * y", "first": "REJECT", "again": "REJECT", "s1": 0.25, "s2": 0.1, "claims_same": true}

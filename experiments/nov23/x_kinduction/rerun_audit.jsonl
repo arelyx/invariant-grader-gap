@@ -1,0 +1,10 @@
+{"n": 1285, "first": ["proved", "forward condition", 2, 1.03], "rerun": ["proved", "forward condition", 2, 1.16]}
+{"n": 2844, "first": ["proved", "forward condition", 7, 0.66], "rerun": ["proved", "forward condition", 7, 1.39]}
+{"n": 343, "first": ["violation", "base case", 1, 0.22], "rerun": ["violation", "base case", 1, 1.59]}
+{"n": 1154, "first": ["violation", "base case", 1, 0.82], "rerun": ["violation", "base case", 1, 1.25]}
+{"n": 2683, "first": ["unknown", "inductive step", 10, 2.01], "rerun": ["unknown", "inductive step", 10, 1.33]}
+{"n": 252, "first": ["unknown", "inductive step", 10, 0.4], "rerun": ["unknown", "inductive step", 10, 1.75]}
+{"n": 1751, "first": ["timeout", null, null, 30.06], "rerun": ["timeout", "base case", 1, 30.07]}
+{"n": 413, "first": ["timeout", null, null, 30.02], "rerun": ["timeout", "base case", 5, 30.06]}
+{"n": 2728, "first": ["error", null, null, 0.06], "rerun": ["error", null, null, 0.06]}
+{"n": 2614, "first": ["error", null, null, 0.27], "rerun": ["error", null, null, 0.05]}
