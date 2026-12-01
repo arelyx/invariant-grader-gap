@@ -104,3 +104,58 @@ first figure are drawn at 0.03 and labelled 0.
 
 `fig_pick_of_8.png/.pdf` (script `fig_pick_of_8.py`, from `loopsets.json`) draws the table of
 section 2 as bars, all 362 loops.
+
+## 7. The bounded check's own timeouts, rerun on a quiet machine
+
+`esbmc_timeouts_rerun.py` (12 workers on 16 pinned threads, 30 s limit, memory guard),
+`esbmc_timeouts_analyze.py`, output `esbmc_timeouts_analyze_out.txt`. In the 11 November data
+261 answers (149 distinct pairs) have TIMEOUT at bound 10. All 149 were run again at bound 10:
+141 time out again, 7 are accepted, 1 is rejected. The one UAutomizer-wrong answer among them is
+rejected, so no wrong answer becomes an accept and the headline count does not move.
+
+The table of the report page's section 4.1, correct invariants (main UAutomizer pass, 1,628):
+
+| correct invariants | number | no answer at bound 10 on 11 Nov | still no answer on the quiet machine |
+|---|---|---|---|
+| with a product of variables, `%` or `/` | 897 | 206 (23.0%) | 193 (21.5%) |
+| without | 731 | 3 (0.4%) | 2 (0.3%) |
+
+So the timeouts on multiplication invariants are a property of the check and not of machine load.
+Bound 50 was not rerun.
+
+## 8. The 30 reading-C rejections that fit none of the three checks
+
+`readingC_other30_out.txt`. Of the 30 UAutomizer-proved base-model invariants in question: 18
+pass the base case and the first inductive-step claim and fail a second inductive-step claim,
+which is the ESBMC 8.6 behaviour described in the report page's section 5.3 (the candidate is
+also applied to a later loop of the same function). The other 12 have the base case UNKNOWN
+(the solver gave no answer on it), the inductive step passed and the program assertion failed.
+
+## 9. Independent recount of the README numbers
+
+A separate agent recomputed, with its own code and without the existing scripts, every number
+of the loop-set table and the per-model counts in `experiments/README.md` from the raw result
+files. All matched. Its script is `audit_readme/audit.py`.
+
+Addendum to 7: the same split on the three base models, from existing files with no new run
+(`timeouts_base_models_out.txt`; their bounded check ran on the second machine). Correct
+invariants that time out at bound 10: 150 of 733 with a product of variables, `%` or `/` (20.5%),
+17 of 897 without (1.9%).
+
+## 10. Intervals that respect clustering, for the new rates
+
+`cluster_ci_base.py`, output `cluster_ci_base_out.txt`. Whole programs are resampled with
+replacement 5,000 times (seed 0), the method of `nov23/x_main_analysis/cluster_ci.py`.
+Wrong answers accepted at bound 10, all loops:
+
+| data | accepted | programs holding the accepted ones | 95% interval |
+|---|---|---|---|
+| four Qwen3 models, 11 Nov data | 8 of 2,009 (0.40%) | 1 of 212 | 0.00% to 1.24% |
+| three base models | 33 of 4,473 (0.74%) | 10 of 219 | 0.23% to 1.48% |
+| Qwen2.5-Coder-1.5B | 22 of 1,799 (1.22%) | 9 of 214 | 0.39% to 2.36% |
+| Qwen3-1.7B (lake) | 10 of 1,949 (0.51%) | 3 of 198 | 0.00% to 1.27% |
+| Llama-3.2-1B | 1 of 725 (0.14%) | 1 of 202 | 0.00% to 0.44% |
+
+The intervals overlap, so the data do not show that the rates differ between models. What does
+differ is the spread: one program in the 11 November data, nine for the Coder model. The same
+table on the 155 loops that can pass 10 trips is in the output file.

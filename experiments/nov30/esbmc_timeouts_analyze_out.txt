@@ -1,0 +1,11 @@
+reran 149 distinct pairs: {'TIMEOUT': 141, 'ACCEPT': 7, 'REJECT': 1}
+seconds of answered reruns:  [0.28]
+answers with a bound-10 timeout on 11 Nov: 261 | missing from rerun: 0
+  UAutomizer proved: before 240 timeouts | after: {'ACCEPT': 15, 'TIMEOUT': 225}
+  UAutomizer wrong: before 1 timeouts | after: {'REJECT': 1}
+  UAutomizer undecided: before 20 timeouts | after: {'TIMEOUT': 20}
+wrong answers that timed out at 10 before and are ACCEPTED now: 0 []
+
+proved (main pass): 1628
+  with a product of variables, % or /: 897 | no answer at bound 10 on 11 Nov: 206 (23.0%) | still no answer on the quiet machine: 193 (21.5%)
+  without: 731 | no answer at bound 10 on 11 Nov: 3 (0.4%) | still no answer on the quiet machine: 2 (0.3%)

@@ -66,6 +66,18 @@ models' 10 proved-but-rejected invariants are overflow cases too; the reading-B 
 rerun and the conclusion did not change; ESBMC's `--loop-invariant-check` wrongly accepts an
 invariant when the loop assigns a pointer and also writes through it (`nov30/probe/p5.c`).
 
+Later the same evening (`nov30/notes.md`, items 7 to 10):
+
+- The bound-10 timeouts of the bounded check were rerun on a quiet machine: 141 of 149 distinct
+  invariants time out again. Correct invariants with a product of variables, `%` or `/` get no
+  answer in 193 of 897 cases (21.5%), the rest in 2 of 731. The base models show the same split
+  (150 of 733 against 17 of 897).
+- Intervals that resample whole programs: 0.0% to 1.2% for the 11 November data (8 of 2,009, one
+  program) and 0.4% to 2.4% for the Coder model (22 of 1,799, nine programs). They overlap, so the
+  difference to report is in spread and kind, not in the rate.
+- A separate recount of the tables in this file, with independent code, matched every number
+  (`nov30/audit_readme/audit.py`).
+
 ## Open
 
 - How to state the headline: 0.4% for the 11 November models against 1.2% for the Coder base
