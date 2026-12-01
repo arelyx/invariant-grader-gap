@@ -1,0 +1,365 @@
+# cmd: /home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c --unwind 10 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+# verdict REJECT seconds 0.61
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.373s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 3 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Not unwinding loop 3 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 19 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 5 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Unwinding loop 4 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 4 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 36 column 5 function main
+Not unwinding loop 5 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 30 column 3 function main
+Unwinding loop 6 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Unwinding loop 6 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Not unwinding loop 6 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 62 column 3 function main
+Symex completed in: 0.033s (1567 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.003s (removed 1209 assignments)
+Generated 70 VCC(s), 70 remaining after simplification (358 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.056s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_1_value.inner
+
+State 2 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 3 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 4 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 5 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_1_value.next
+
+State 6 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_2_value.inner
+
+State 7 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 8 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 9 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 10 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_2_value.next
+
+State 11 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_3_value.inner
+
+State 12 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 13 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 14 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 15 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_3_value.next
+
+State 16 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_4_value.inner
+
+State 17 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 18 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 19 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 20 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_4_value.next
+
+State 21 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_5_value.inner
+
+State 22 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 23 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 24 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 25 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_5_value.next
+
+State 26 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_6_value.inner
+
+State 27 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 28 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 29 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 30 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_6_value.next
+
+State 31 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_7_value.inner
+
+State 32 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 33 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 34 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 35 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_7_value.next
+
+State 36 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_8_value.inner
+
+State 37 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 38 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 39 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 40 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_8_value.next
+
+State 41 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_9_value.inner
+
+State 42 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 43 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 44 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 45 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 59 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_9_value.next
+
+State 46 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 34 column 5 function main thread 0
+----------------------------------------------------
+  inner = dynamic_10_value.inner
+
+State 47 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 55 column 9 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 48 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 49 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 52 column 7 function main thread 0
+----------------------------------------------------
+  inner = 0
+
+State 50 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+/home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxhiaad7f.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

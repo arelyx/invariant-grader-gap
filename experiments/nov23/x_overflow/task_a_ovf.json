@@ -1,0 +1,518 @@
+[
+ {
+  "n": 0,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.1",
+    "query_line": 14,
+    "what": "arithmetic overflow on add",
+    "code": "assert((k + 1) >= (n - i) || (i >= n));"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"+\", k, 1)"
+  ]
+ },
+ {
+  "n": 1,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.2",
+    "query_line": 14,
+    "what": "arithmetic overflow on mul",
+    "code": "assert(2*k + i >= n);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", 2, k)"
+  ]
+ },
+ {
+  "n": 2,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.1",
+    "query_line": 17,
+    "what": "arithmetic overflow on add",
+    "code": "x++;"
+   },
+   {
+    "claim": "main.arithmetic-overflow.2",
+    "query_line": 21,
+    "what": "arithmetic overflow on add",
+    "code": "y++;"
+   },
+   {
+    "claim": "main.arithmetic-overflow.3",
+    "query_line": 25,
+    "what": "arithmetic overflow on add",
+    "code": "z++;"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"+\", x, 1)",
+   "!overflow(\"+\", y, 1)",
+   "!overflow(\"+\", z, 1)"
+  ]
+ },
+ {
+  "n": 3,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 31,
+    "what": "arithmetic overflow on mul [b == (signed long long int)y * a => !overflow(\"*\", 2, y)]",
+    "code": "assert(b == y * a && 2 * b == 2 * y * a);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", (signed long long int)(2 * y), a)",
+   "!overflow(\"*\", (signed long long int)y, a)",
+   "!overflow(\"*\", 2, b)",
+   "!overflow(\"*\", 2, y)"
+  ]
+ },
+ {
+  "n": 4,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.9",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", 4, A)]",
+    "code": "assert(4 * A + 4 * r == u * u - v * v - 2 * u + 2 * v);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", 2, u)",
+   "!overflow(\"*\", 2, v)",
+   "!overflow(\"*\", 4, A)",
+   "!overflow(\"*\", 4, r)",
+   "!overflow(\"*\", u, u)",
+   "!overflow(\"*\", v, v)",
+   "!overflow(\"+\", (signed long long int)(4 * A), 4 * r)",
+   "!overflow(\"+\", (u * u - v * v) - 2 * u, 2 * v)",
+   "!overflow(\"-\", u * u - v * v, 2 * u)",
+   "!overflow(\"-\", u * u, v * v)"
+  ]
+ },
+ {
+  "n": 5,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.9",
+    "query_line": 26,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", 4, A)]",
+    "code": "assert((4 * A + 4 * r) == (u * u - v * v - 2 * u + 2 * v));"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", 2, u)",
+   "!overflow(\"*\", 2, v)",
+   "!overflow(\"*\", 4, A)",
+   "!overflow(\"*\", 4, r)",
+   "!overflow(\"*\", u, u)",
+   "!overflow(\"*\", v, v)",
+   "!overflow(\"+\", (signed long long int)(4 * A), 4 * r)",
+   "!overflow(\"+\", (u * u - v * v) - 2 * u, 2 * v)",
+   "!overflow(\"-\", u * u - v * v, 2 * u)",
+   "!overflow(\"-\", u * u, v * v)"
+  ]
+ },
+ {
+  "n": 6,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.2",
+    "query_line": 22,
+    "what": "arithmetic overflow on add",
+    "code": "assert((x * (z - 1)) + a == az * y);"
+   },
+   {
+    "claim": "main.arithmetic-overflow.3",
+    "query_line": 22,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, (unsigned long long int)(z - 1))]",
+    "code": "assert((x * (z - 1)) + a == az * y);"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 22,
+    "what": "arithmetic overflow on sub",
+    "code": "assert((x * (z - 1)) + a == az * y);"
+   },
+   {
+    "claim": "main.arithmetic-overflow.7",
+    "query_line": 29,
+    "what": "arithmetic overflow on add",
+    "code": "x = (x * z) + a;"
+   },
+   {
+    "claim": "main.arithmetic-overflow.8",
+    "query_line": 29,
+    "what": "arithmetic overflow on mul",
+    "code": "x = (x * z) + a;"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", (unsigned long long int)az, y)",
+   "!overflow(\"*\", x, (unsigned long long int)(z - 1))",
+   "!overflow(\"*\", x, (unsigned long long int)z)",
+   "!overflow(\"+\", x * ((unsigned long long int)(z - 1)), (unsigned long long int)a)",
+   "!overflow(\"+\", x * (unsigned long long int)z, (unsigned long long int)a)",
+   "!overflow(\"-\", z, 1)"
+  ]
+ },
+ {
+  "n": 7,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert((a * b + q) == x * y);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 8,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert((a * b) * p + q == x * y);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a * b, p)",
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 9,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert(q + a * b * p == x * y);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a * b, p)",
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 10,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.3",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert(x * y == a * b + q);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 11,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.3",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert(x*y == a*b + q);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 12,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert((a * b * p) + q == x * y);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a * b, p)",
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 13,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.5",
+    "query_line": 21,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", x, y)]",
+    "code": "assert((a * b) * p + q == x * y);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a * b, p)",
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)",
+   "!overflow(\"+\", a + b, 1)",
+   "!overflow(\"+\", a, b)",
+   "!overflow(\"+\", q, (a + b + 1) * p)",
+   "!overflow(\"mod\", a, 2)",
+   "!overflow(\"mod\", b, 2)"
+  ]
+ },
+ {
+  "n": 14,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.3",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(a * b == x * y + z);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ },
+ {
+  "n": 15,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(x*y + z == a*b);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ },
+ {
+  "n": 16,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(z + x*y == a*b);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ },
+ {
+  "n": 17,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(z + x*y == a*b && y >= 0);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ },
+ {
+  "n": 18,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(z + x*y == a*b && 1 <= b);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ },
+ {
+  "n": 19,
+  "failed": [
+   {
+    "claim": "assert.assertion.1",
+    "query_line": 1,
+    "what": "reach_error",
+    "code": "void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }"
+   },
+   {
+    "claim": "main.arithmetic-overflow.4",
+    "query_line": 19,
+    "what": "arithmetic overflow on mul [!overflow(\"*\", a, b)]",
+    "code": "assert(z + x*y == a*b && y >= 0);"
+   }
+  ],
+  "overflow_exprs": [
+   "!overflow(\"*\", a, b)",
+   "!overflow(\"*\", x, y)"
+  ]
+ }
+]

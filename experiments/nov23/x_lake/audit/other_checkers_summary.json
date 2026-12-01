@@ -1,0 +1,82 @@
+{
+ "pairs": 4108,
+ "ua": {
+  "wrong": 2796,
+  "undecided": 441,
+  "proved": 871
+ },
+ "bound10": {
+  "wrong|rejected": 2776,
+  "undecided|no answer": 321,
+  "proved|accepted": 796,
+  "proved|no answer": 65,
+  "undecided|rejected": 43,
+  "undecided|accepted": 77,
+  "proved|rejected": 10,
+  "wrong|accepted": 19,
+  "wrong|no answer": 1
+ },
+ "Cump": {
+  "undecided|error": 293,
+  "wrong|rejected": 2679,
+  "proved|rejected": 666,
+  "undecided|rejected": 129,
+  "proved|accepted": 103,
+  "proved|unknown": 9,
+  "wrong|timeout": 110,
+  "undecided|timeout": 16,
+  "proved|timeout": 93,
+  "wrong|accepted": 6,
+  "wrong|unknown": 1,
+  "undecided|unknown": 3
+ },
+ "Cump_ran": 4108,
+ "Cump_proved_rejected": {
+  "fails inductive step": 308,
+  "passes base and step, fails only the program assertion": 218,
+  "other": 30,
+  "fails base case": 110
+ },
+ "Cump_wrong_accepted": [
+  [
+   "sll-01-2_9.c::INVARIANT_MARKER_1",
+   "list->next == NULL"
+  ],
+  [
+   "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+   "(last >= SIZE || c <= last)"
+  ],
+  [
+   "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+   "last >= c"
+  ],
+  [
+   "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+   "st == 0"
+  ],
+  [
+   "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+   "last >= 0 && c < SIZE"
+  ],
+  [
+   "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+   "(st == 1) || (c < last)"
+  ]
+ ],
+ "kind10": {
+  "wrong|violation found": 2776,
+  "undecided|error": 293,
+  "proved|proved": 589,
+  "proved|unknown": 194,
+  "undecided|violation found": 43,
+  "undecided|proved": 34,
+  "proved|timeout": 78,
+  "undecided|timeout": 31,
+  "proved|violation found": 10,
+  "undecided|unknown": 40,
+  "wrong|unknown": 19,
+  "wrong|timeout": 1
+ },
+ "kind10_ran": 4108,
+ "kind_wrong_proved": []
+}

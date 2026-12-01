@@ -1,0 +1,47 @@
+[
+ {
+  "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+  "invariant": "(e >= -128 && e <= 127 && m < (1U << 24U))",
+  "k": 1,
+  "32": "ACCEPT",
+  "32_s": 0.37,
+  "ir": "REJECT",
+  "ir_s": 0.51
+ },
+ {
+  "instance": "hard-u_5.c::INVARIANT_MARKER_1",
+  "invariant": "d == B * p",
+  "k": 50,
+  "32": "ACCEPT",
+  "32_s": 0.75,
+  "ir": "REJECT",
+  "ir_s": 0.48
+ },
+ {
+  "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+  "invariant": "(a * b * p) == (x * y)",
+  "k": 1,
+  "32": "REJECT",
+  "32_s": 0.48,
+  "ir": "ACCEPT",
+  "ir_s": 0.35
+ },
+ {
+  "instance": "freire2_unwindbound10_3.c::INVARIANT_MARKER_1",
+  "invariant": "a == x && s == 3.25 && r == 1",
+  "k": 1,
+  "32": "REJECT",
+  "32_s": 0.91,
+  "ir": "ACCEPT",
+  "ir_s": 0.48
+ },
+ {
+  "instance": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_2",
+  "invariant": "(r == q * B + (r % B))",
+  "k": 1,
+  "32": "ACCEPT",
+  "32_s": 0.46,
+  "ir": "REJECT",
+  "ir_s": 0.91
+ }
+]

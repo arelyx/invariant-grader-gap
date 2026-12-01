@@ -1,0 +1,54 @@
+void assert(int cond) { if (!(cond)) { ERROR : { reach_error(); abort(); } } }
+void assume(int cond) { if (!cond) { abort(); } }
+long long __r_prev;
+int __r_seen = 0;
+int main()
+{
+  int A;
+  int B;
+  int r;
+  int d;
+  int p;
+  int q;
+  A = __VERIFIER_nondet_int();
+  B = 1;
+  r = A;
+  d = B;
+  p = 1;
+  q = 0;
+  __r_seen = 0;
+  while (1)
+  {
+    {
+      long long __r = ((r >= d) ? (r - d + 1) : 0);
+      assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)));
+      __r_prev = __r;
+      __r_seen = 1;
+    }
+    if (!(r >= d))
+    {
+      break;
+    }
+    d = 2 * d;
+    p = 2 * p;
+  }
+
+  while (1)
+  {
+    ;
+    ;
+    if (!(p != 1))
+    {
+      break;
+    }
+    d = d / 2;
+    p = p / 2;
+    if (r >= d)
+    {
+      r = r - d;
+      q = q + p;
+    }
+  }
+
+  return 0;
+}

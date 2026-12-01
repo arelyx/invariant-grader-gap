@@ -1,0 +1,338 @@
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "((m >= 0) && (m >= 0)) && (n <= 60)", "split": "easy", "cid": "mut:25", "full_correct": "TRUE", "t_correct": 13.27}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "n < 62", "split": "easy", "cid": "mut:27", "full_correct": "TRUE", "t_correct": 15.31}
+{"instance": "cohencu-ll_valuebound5_7.c::INVARIANT_MARKER_1", "invariant": "z >= ((6 * n) + 6)", "split": "easy", "cid": "mut:215", "full_correct": "TRUE", "t_correct": 15.57}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "n < 60", "split": "easy", "cid": "mut:29", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2", "invariant": "(b <= (y * a)) && (a >= 1)", "split": "easy", "cid": "mut:258", "full_correct": "TRUE", "t_correct": 15.38}
+{"instance": "benchmark24_conjunctive_1.c::INVARIANT_MARKER_1", "invariant": "k > (-1)", "split": "easy", "cid": "mut:13", "full_correct": "TRUE", "t_correct": 20.0}
+{"instance": "cohencu-ll_unwindbound5_4.c::INVARIANT_MARKER_1", "invariant": "(((((y * z) - (18 * x)) - (12 * y)) + (2 * z)) - 6) >= 0", "split": "easy", "cid": "mut:88", "full_correct": "TIMEOUT", "t_correct": 30.06}
+{"instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2", "invariant": "(b >= (y * a)) && (a >= 1)", "split": "easy", "cid": "mut:261", "full_correct": "TRUE", "t_correct": 18.6}
+{"instance": "cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1", "invariant": "y != (-1)", "split": "easy", "cid": "mut:274", "full_correct": "TRUE", "t_correct": 14.45}
+{"instance": "cohencu-ll_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "y >= ((((3 * n) * n) + (3 * n)) + 1)", "split": "easy", "cid": "mut:135", "full_correct": "TRUE", "t_correct": 17.38}
+{"instance": "cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1", "invariant": "y != 5", "split": "hard", "cid": "mut:129", "full_correct": "TRUE", "t_correct": 23.25}
+{"instance": "cohencu-ll_unwindbound5_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) >= 0", "split": "hard", "cid": "mut:100", "full_correct": "TRUE", "t_correct": 119.81}
+{"instance": "cohencu-ll_valuebound2_4.c::INVARIANT_MARKER_1", "invariant": "(((((y * z) - (18 * x)) - (12 * y)) + (2 * z)) - 6) >= 0", "split": "easy", "cid": "mut:173", "full_correct": "TRUE", "t_correct": 28.71}
+{"instance": "cohencu-ll_unwindbound5_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) <= 0", "split": "hard", "cid": "mut:96", "full_correct": "TIMEOUT", "t_correct": 120.09}
+{"instance": "cohencu-ll_valuebound5_7.c::INVARIANT_MARKER_1", "invariant": "(n <= a) || (((((6 * a) * x) - (x * z)) + (12 * x)) >= 0)", "split": "easy", "cid": "mut:210", "full_correct": "TIMEOUT", "t_correct": 31.37}
+{"instance": "cohencu_4.c::INVARIANT_MARKER_1", "invariant": "((y * z) - (18 * x)) >= (((12 * y) - (2 * z)) + 6)", "split": "easy", "cid": "mut:239", "full_correct": "TIMEOUT", "t_correct": 30.04}
+{"instance": "cohencu-ll_unwindbound5_1.c::INVARIANT_MARKER_1", "invariant": "(z >= ((6 * n) + 6)) && (counter <= 5)", "split": "easy", "cid": "mut:66", "full_correct": "TRUE", "t_correct": 22.82}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "((m >= 0) && (n >= 0)) && (n < 60)", "split": "easy", "cid": "mut:24", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1", "invariant": "y >= 0", "split": "hard", "cid": "mut:198", "full_correct": "TRUE", "t_correct": 30.51}
+{"instance": "cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1", "invariant": "z >= ((6 * n) + 6)", "split": "easy", "cid": "mut:104", "full_correct": "TRUE", "t_correct": 25.3}
+{"instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2", "invariant": "(b <= (y * a)) && (1 <= y)", "split": "easy", "cid": "mut:254", "full_correct": "TRUE", "t_correct": 28.95}
+{"instance": "cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1", "invariant": "y > (-1)", "split": "hard", "cid": "mut:197", "full_correct": "TRUE", "t_correct": 28.03}
+{"instance": "cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1", "invariant": "((((z * z) - (12 * y)) - (6 * z)) + 12) <= 0", "split": "easy", "cid": "mut:115", "full_correct": "TRUE", "t_correct": 29.34}
+{"instance": "cohencu-ll_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((((z * z) - (12 * y)) - (6 * z)) + 12) <= 0", "split": "easy", "cid": "mut:184", "full_correct": "TRUE", "t_correct": 26.47}
+{"instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2", "invariant": "b <= (y * a)", "split": "easy", "cid": "mut:251", "full_correct": "TRUE", "t_correct": 25.86}
+{"instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2", "invariant": "b >= (y * a)", "split": "easy", "cid": "mut:249", "full_correct": "TRUE", "t_correct": 17.05}
+{"instance": "cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1", "invariant": "((((z * z) - (12 * y)) - (6 * z)) + 12) >= 0", "split": "easy", "cid": "mut:145", "full_correct": "TRUE", "t_correct": 19.44}
+{"instance": "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) <= 0", "split": "hard", "cid": "mut:64", "full_correct": "TIMEOUT", "t_correct": 120.23}
+{"instance": "cohencu-ll_valuebound2_4.c::INVARIANT_MARKER_1", "invariant": "(((((y * z) - (18 * x)) - (12 * y)) + (2 * z)) - 6) <= 0", "split": "easy", "cid": "mut:171", "full_correct": "TRUE", "t_correct": 23.9}
+{"instance": "cohencu-ll_unwindbound5_4.c::INVARIANT_MARKER_1", "invariant": "(((((y * z) - (18 * x)) - (12 * y)) + (2 * z)) - 6) <= 0", "split": "easy", "cid": "mut:91", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "cohencu-ll_unwindbound5_1.c::INVARIANT_MARKER_1", "invariant": "z >= ((6 * n) + 6)", "split": "easy", "cid": "mut:69", "full_correct": "TRUE", "t_correct": 24.66}
+{"instance": "bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1", "invariant": "(y * x) >= (y * x)", "split": "easy", "cid": "mut:34", "full_correct": "TRUE", "t_correct": 19.87}
+{"instance": "cohencu_1.c::INVARIANT_MARKER_1", "invariant": "z <= ((6 * n) + 6)", "split": "easy", "cid": "mut:227", "full_correct": "TRUE", "t_correct": 15.39}
+{"instance": "cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1", "invariant": "z <= ((6 * n) + 6)", "split": "easy", "cid": "mut:164", "full_correct": "TRUE", "t_correct": 17.2}
+{"instance": "cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1", "invariant": "z <= ((6 * n) + 6)", "split": "easy", "cid": "mut:188", "full_correct": "TRUE", "t_correct": 19.89}
+{"instance": "cohencu-ll_unwindbound5_2.c::INVARIANT_MARKER_1", "invariant": "y <= ((((3 * n) * n) + (3 * n)) + 1)", "split": "easy", "cid": "mut:76", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1", "invariant": "((n >= 0) && (y >= 1)) && (z >= 5)", "split": "easy", "cid": "mut:39", "full_correct": "TRUE", "t_correct": 21.09}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "(n <= 61) && (m <= 60)", "split": "easy", "cid": "mut:16", "full_correct": "TRUE", "t_correct": 19.83}
+{"instance": "cohencu-ll_unwindbound5_2.c::INVARIANT_MARKER_1", "invariant": "(y == ((((3 * n) * n) + (3 * n)) + 1)) && (z <= ((6 * n) + 6))", "split": "easy", "cid": "mut:86", "full_correct": "TRUE", "t_correct": 20.9}
+{"instance": "cohencu-ll_unwindbound5_1.c::INVARIANT_MARKER_1", "invariant": "(z == ((6 * n) + 6)) && (counter <= 6)", "split": "easy", "cid": "mut:67", "full_correct": "TRUE", "t_correct": 16.08}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "n <= 59", "split": "easy", "cid": "mut:30", "full_correct": "TIMEOUT", "t_correct": 30.0}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_1", "invariant": "y >= 0", "split": "easy", "cid": "mut:308", "full_correct": "TRUE", "t_correct": 15.73}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "(b > 0) && (r >= (-1))", "split": "easy", "cid": "mut:316", "full_correct": "TRUE", "t_correct": 16.62}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "(0 <= b) && (0 < r)", "split": "easy", "cid": "mut:311", "full_correct": "TRUE", "t_correct": 22.14}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "(r > 0) && (r >= 0)", "split": "easy", "cid": "mut:317", "full_correct": "TRUE", "t_correct": 20.54}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "(b >= 1) && (b >= 0)", "split": "easy", "cid": "mut:322", "full_correct": "TRUE", "t_correct": 26.27}
+{"instance": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_1", "invariant": "y >= 0", "split": "easy", "cid": "mut:335", "full_correct": "TRUE", "t_correct": 28.2}
+{"instance": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "b >= 0", "split": "easy", "cid": "mut:318", "full_correct": "TRUE", "t_correct": 20.53}
+{"instance": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(x <= (r + (q * y))) && ((a * y) == b)", "split": "easy", "cid": "mut:344", "full_correct": "TIMEOUT", "t_correct": 30.08}
+{"instance": "cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) <= 0", "split": "hard", "cid": "mut:106", "full_correct": "TIMEOUT", "t_correct": 120.15}
+{"instance": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(x >= (r + (q * y))) && ((a * y) == b)", "split": "easy", "cid": "mut:342", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_1", "invariant": "((q * y) + r) >= x", "split": "easy", "cid": "mut:348", "full_correct": "TIMEOUT", "t_correct": 30.11}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2", "invariant": "((q * y) + r) >= x", "split": "easy", "cid": "mut:362", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_1", "invariant": "x <= ((q * y) + r)", "split": "easy", "cid": "mut:350", "full_correct": "TIMEOUT", "t_correct": 30.16}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2", "invariant": "b > (-1)", "split": "easy", "cid": "mut:366", "full_correct": "TRUE", "t_correct": 23.19}
+{"instance": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_1", "invariant": "((((-1) <= x) && (x <= 50)) && (1 <= y)) && (y <= 50)", "split": "hard", "cid": "mut:381", "full_correct": "TRUE", "t_correct": 32.24}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2", "invariant": "b >= 0", "split": "easy", "cid": "mut:367", "full_correct": "TRUE", "t_correct": 26.62}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((((p * q) * q) - ((h * h) * p)) + ((((4 * n) * p) * q) - ((4 * h) * q))) >= 0", "split": "hard", "cid": "mut:562", "full_correct": "TRUE", "t_correct": 16.99}
+{"instance": "dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_1", "invariant": "n == n", "split": "hard", "cid": "mut:459", "full_correct": "TRUE", "t_correct": 17.82}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((((p * q) * q) - (((4 * p) * n) * q)) + (((4 * n) * p) * n)) >= 0", "split": "hard", "cid": "mut:558", "full_correct": "TRUE", "t_correct": 18.94}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "(((p * n) * q) - ((4 * h) * n)) == 0", "split": "hard", "cid": "mut:554", "full_correct": "TRUE", "t_correct": 18.38}
+{"instance": "divbin2_valuebound2_2.c::INVARIANT_MARKER_1", "invariant": "A <= r", "split": "hard", "cid": "mut:670", "full_correct": "TRUE", "t_correct": 25.65}
+{"instance": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1", "invariant": "end->colour >= BLACK", "split": "easy", "cid": "mut:688", "full_correct": "TRUE", "t_correct": 8.46}
+{"instance": "pcompf_1.c::INVARIANT_MARKER_3", "invariant": "(i <= 1) || (2 <= N)", "split": "easy", "cid": "mut:2199", "full_correct": "TRUE", "t_correct": 8.17}
+{"instance": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_2", "invariant": "(d >= (B * p)) && (p <= 1)", "split": "easy", "cid": "mut:1747", "full_correct": "TRUE", "t_correct": 6.89}
+{"instance": "hard2_4.c::INVARIANT_MARKER_1", "invariant": "A >= ((q * B) + r)", "split": "hard", "cid": "mut:1813", "full_correct": "TRUE", "t_correct": 6.73}
+{"instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "A <= ((d * q) + r)", "split": "hard", "cid": "mut:1798", "full_correct": "TRUE", "t_correct": 8.14}
+{"instance": "ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1", "invariant": "(y * y) >= (y * c)", "split": "easy", "cid": "mut:2412", "full_correct": "TRUE", "t_correct": 15.27}
+{"instance": "mono-crafted_11_1.c::INVARIANT_MARKER_1", "invariant": "(x < 10000000) || ((x >= 10000000) && ((x % 2) <= 0))", "split": "easy", "cid": "mut:2155", "full_correct": "TRUE", "t_correct": 8.48}
+{"instance": "fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_2", "invariant": "(4 * (A + r)) >= ((((u * u) - (v * v)) - (2 * u)) + (2 * v))", "split": "easy", "cid": "mut:1457", "full_correct": "TRUE", "t_correct": 10.29}
+{"instance": "eureka_01-1_1.c::INVARIANT_MARKER_3", "invariant": "(0 <= i) && (0 <= nodecount)", "split": "hard", "cid": "mut:1378", "full_correct": "TRUE", "t_correct": 7.76}
+{"instance": "egcd2-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(((q * x) + (s * y)) - b) >= 0", "split": "easy", "cid": "mut:948", "full_correct": "TRUE", "t_correct": 16.4}
+{"instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "((e >= (-128)) && (m < (1U << 24U))) && ((m != 0) || (e > (-127)))", "split": "hard", "cid": "mut:2749", "full_correct": "TRUE", "t_correct": 9.18}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "A >= ((B * q) + r)", "split": "hard", "cid": "mut:1783", "full_correct": "TRUE", "t_correct": 96.15}
+{"instance": "eureka_01-1_1.c::INVARIANT_MARKER_4", "invariant": "((-1) <= i) && (i < edgecount)", "split": "hard", "cid": "mut:1389", "full_correct": "TRUE", "t_correct": 11.39}
+{"instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "((e >= (-128)) && (e <= 127)) && (m < (1U << 25U))", "split": "hard", "cid": "mut:2736", "full_correct": "TRUE", "t_correct": 11.1}
+{"instance": "sqmf_1.c::INVARIANT_MARKER_3", "invariant": "(i >= (-1)) && (N >= 1)", "split": "easy", "cid": "mut:2796", "full_correct": "TRUE", "t_correct": 10.37}
+{"instance": "underapprox_1-2_1.c::INVARIANT_MARKER_1", "invariant": "(y <= (1u << x)) && (x < 6)", "split": "easy", "cid": "mut:2942", "full_correct": "TRUE", "t_correct": 22.59}
+{"instance": "hard2_unwindbound1_1.c::INVARIANT_MARKER_2", "invariant": "q <= 0", "split": "easy", "cid": "mut:1842", "full_correct": "TRUE", "t_correct": 13.42}
+{"instance": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2", "invariant": "(b >= ((x * q) + (y * s))) && (a == ((x * p) + (y * r)))", "split": "easy", "cid": "mut:938", "full_correct": "TRUE", "t_correct": 27.66}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "B <= 1", "split": "easy", "cid": "mut:1984", "full_correct": "TRUE", "t_correct": 8.03}
+{"instance": "sum04-2_1.c::INVARIANT_MARKER_1", "invariant": "((sn >= (2 * (i - 1))) && (1 <= i)) && (i <= 8)", "split": "easy", "cid": "mut:2850", "full_correct": "TRUE", "t_correct": 13.0}
+{"instance": "egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "((p * x) + (r * a)) == a", "split": "easy", "cid": "mut:1015", "full_correct": "TRUE", "t_correct": 22.18}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(x <= y) || (counter == 1)", "split": "easy", "cid": "mut:2073", "full_correct": "TRUE", "t_correct": 10.85}
+{"instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1", "invariant": "((e >= (-128)) && (m < (1U << 24U))) && (m != 0)", "split": "easy", "cid": "mut:2710", "full_correct": "TRUE", "t_correct": 8.99}
+{"instance": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_2", "invariant": "d >= (B * p)", "split": "easy", "cid": "mut:1681", "full_correct": "TRUE", "t_correct": 17.69}
+{"instance": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_1", "invariant": "(B * p) == B", "split": "easy", "cid": "mut:1720", "full_correct": "TRUE", "t_correct": 8.01}
+{"instance": "sll-01-1_9.c::INVARIANT_MARKER_3", "invariant": "0 < (len + 2)", "split": "easy", "cid": "mut:2577", "full_correct": "TRUE", "t_correct": 6.46}
+{"instance": "rewnifrev2_1.c::INVARIANT_MARKER_1", "invariant": "i >= (-1)", "split": "hard", "cid": "mut:2495", "full_correct": "TRUE", "t_correct": 6.59}
+{"instance": "ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1", "invariant": "(((((y * y) * y) * y) + ((2 * y) * y)) + y) <= (4 * x)", "split": "easy", "cid": "mut:2399", "full_correct": "TRUE", "t_correct": 8.88}
+{"instance": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_2", "invariant": "(d == (B * p)) && (1 < B)", "split": "easy", "cid": "mut:1743", "full_correct": "TRUE", "t_correct": 9.11}
+{"instance": "hard2_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "d >= 0", "split": "easy", "cid": "mut:1876", "full_correct": "TRUE", "t_correct": 6.46}
+{"instance": "geo1-ll_unwindbound2_1.c::INVARIANT_MARKER_1", "invariant": "(x == 0) || (((x - 1) % z) == 0)", "split": "hard", "cid": "mut:1590", "full_correct": "TRUE", "t_correct": 8.38}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "n < 60", "split": "easy", "cid": "mut:29", "full_correct": "FALSE", "t_correct": 17.93}
+{"instance": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(c < y) || ((((z * x) - x) + a) == (az * y))", "split": "easy", "cid": "mut:1644", "full_correct": "TRUE", "t_correct": 5.11}
+{"instance": "soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1", "invariant": "m <= (1U << 24U)", "split": "hard", "cid": "mut:2664", "full_correct": "TRUE", "t_correct": 4.67}
+{"instance": "hard2_valuebound20_7.c::INVARIANT_MARKER_2", "invariant": "d <= p", "split": "easy", "cid": "mut:1966", "full_correct": "TRUE", "t_correct": 3.35}
+{"instance": "hard2_4.c::INVARIANT_MARKER_1", "invariant": "A <= ((q * B) + r)", "split": "hard", "cid": "mut:1815", "full_correct": "TRUE", "t_correct": 3.87}
+{"instance": "ps4-ll_valuebound5_2.c::INVARIANT_MARKER_1", "invariant": "(c * y) >= (y * y)", "split": "easy", "cid": "mut:2427", "full_correct": "TRUE", "t_correct": 6.24}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(x == y) || ((counter == 1) && ((x + y) == 65535))", "split": "easy", "cid": "mut:2070", "full_correct": "TRUE", "t_correct": 4.05}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "((q * A) + r) == A", "split": "hard", "cid": "mut:1779", "full_correct": "TIMEOUT", "t_correct": 120.07}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i + j) < (2 * SIZE)", "split": "hard", "cid": "mut:2857", "full_correct": "TRUE", "t_correct": 4.72}
+{"instance": "hard-ll_valuebound1_6.c::INVARIANT_MARKER_2", "invariant": "A >= ((d * q) + r)", "split": "easy", "cid": "mut:1668", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "sqmf_1.c::INVARIANT_MARKER_3", "invariant": "(N >= 0) && (N >= 1)", "split": "easy", "cid": "mut:2794", "full_correct": "TRUE", "t_correct": 3.35}
+{"instance": "egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_2", "invariant": "((a == x) && (b == x)) || ((1 <= x) && (1 <= y))", "split": "hard", "cid": "mut:1123", "full_correct": "TRUE", "t_correct": 3.76}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i >= 0) && (1 <= n)", "split": "hard", "cid": "mut:2871", "full_correct": "TRUE", "t_correct": 3.93}
+{"instance": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_1", "invariant": "B < 4", "split": "easy", "cid": "mut:1690", "full_correct": "TRUE", "t_correct": 3.97}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_3", "invariant": "a == ((k * c) + c)", "split": "easy", "cid": "mut:1217", "full_correct": "TRUE", "t_correct": 8.22}
+{"instance": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_2", "invariant": "(d <= (B * p)) && (1 <= B)", "split": "easy", "cid": "mut:1746", "full_correct": "TRUE", "t_correct": 3.96}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(a <= ((p * x) + (q * y))) && (b == ((r * x) + (s * y)))", "split": "easy", "cid": "mut:1188", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_2", "invariant": "(a == a) && (b >= 0)", "split": "easy", "cid": "mut:1197", "full_correct": "TRUE", "t_correct": 7.59}
+{"instance": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_2", "invariant": "((4 * A) + (4 * r)) >= ((((u * u) - (v * v)) - (2 * u)) + (2 * v))", "split": "easy", "cid": "mut:1484", "full_correct": "TRUE", "t_correct": 7.21}
+{"instance": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_3", "invariant": "a <= ((k * b) + c)", "split": "easy", "cid": "mut:1152", "full_correct": "TRUE", "t_correct": 7.21}
+{"instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "m >= 1", "split": "hard", "cid": "mut:2756", "full_correct": "TRUE", "t_correct": 5.34}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_1", "invariant": "n <= n", "split": "hard", "cid": "mut:2856", "full_correct": "TRUE", "t_correct": 4.27}
+{"instance": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_3", "invariant": "(a <= ((p * x) + (q * y))) && (b == ((r * x) + (s * y)))", "split": "hard", "cid": "mut:1330", "full_correct": "TRUE", "t_correct": 10.96}
+{"instance": "hard2_unwindbound5_5.c::INVARIANT_MARKER_2", "invariant": "(d == (B * p)) && (p >= 0)", "split": "easy", "cid": "mut:1869", "full_correct": "TRUE", "t_correct": 7.48}
+{"instance": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(c <= k) || ((((z * x) - x) + a) == (az * y))", "split": "easy", "cid": "mut:1646", "full_correct": "TRUE", "t_correct": 3.58}
+{"instance": "divbin2_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "A <= 2", "split": "easy", "cid": "mut:648", "full_correct": "TRUE", "t_correct": 3.4}
+{"instance": "divbin2_valuebound2_2.c::INVARIANT_MARKER_1", "invariant": "A == A", "split": "hard", "cid": "mut:671", "full_correct": "TRUE", "t_correct": 3.34}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_1", "invariant": "B >= 0", "split": "hard", "cid": "mut:1774", "full_correct": "TRUE", "t_correct": 4.09}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(x < y) && (y <= x)", "split": "easy", "cid": "mut:2067", "full_correct": "TRUE", "t_correct": 3.79}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(counter == 2) && ((x + y) == 65535)", "split": "easy", "cid": "mut:2072", "full_correct": "TRUE", "t_correct": 4.17}
+{"instance": "ps5-ll_unwindbound1_3.c::INVARIANT_MARKER_1", "invariant": "(k * y) >= (y * y)", "split": "easy", "cid": "mut:2452", "full_correct": "TRUE", "t_correct": 4.88}
+{"instance": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_1", "invariant": "h <= 0", "split": "easy", "cid": "mut:420", "full_correct": "TRUE", "t_correct": 4.67}
+{"instance": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1", "invariant": "(list == list) || (list->next != NULL)", "split": "easy", "cid": "mut:693", "full_correct": "TRUE", "t_correct": 4.62}
+{"instance": "cohencu-ll_unwindbound5_4.c::INVARIANT_MARKER_1", "invariant": "(((((y * z) - (18 * x)) - (12 * y)) + (2 * z)) - 6) >= 0", "split": "easy", "cid": "mut:88", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2", "invariant": "(b == ((x * q) + (y * s))) && (a >= ((x * p) + (y * r)))", "split": "easy", "cid": "mut:940", "full_correct": "TRUE", "t_correct": 8.95}
+{"instance": "dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_1", "invariant": "(((p * p) - n) + r) >= 0", "split": "hard", "cid": "mut:440", "full_correct": "TRUE", "t_correct": 8.0}
+{"instance": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(a >= 1) && (a >= 0)", "split": "easy", "cid": "mut:1169", "full_correct": "TRUE", "t_correct": 17.17}
+{"instance": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(x <= (r + (q * y))) && ((a * y) == b)", "split": "easy", "cid": "mut:344", "full_correct": "TRUE", "t_correct": 7.66}
+{"instance": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_3", "invariant": "(a == ((x * s) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "hard", "cid": "mut:1341", "full_correct": "TRUE", "t_correct": 12.61}
+{"instance": "soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "m < (2U << 24U)", "split": "hard", "cid": "mut:2640", "full_correct": "TRUE", "t_correct": 6.33}
+{"instance": "underapprox_1-2_1.c::INVARIANT_MARKER_1", "invariant": "((y == (1u << x)) && (0 <= y)) && (x < 6)", "split": "easy", "cid": "mut:2937", "full_correct": "TRUE", "t_correct": 12.13}
+{"instance": "pcompf_1.c::INVARIANT_MARKER_3", "invariant": "(1 <= i) && (i <= N)", "split": "easy", "cid": "mut:2193", "full_correct": "TRUE", "t_correct": 6.25}
+{"instance": "hard2_valuebound2_6.c::INVARIANT_MARKER_1", "invariant": "(B == 1) && (A <= 3)", "split": "easy", "cid": "mut:1996", "full_correct": "TRUE", "t_correct": 4.32}
+{"instance": "dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_2", "invariant": "((p + (4 * p)) + q) <= ((5 * p) + q)", "split": "hard", "cid": "mut:621", "full_correct": "TRUE", "t_correct": 4.44}
+{"instance": "ps6-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(k * y) <= (y * y)", "split": "easy", "cid": "mut:2469", "full_correct": "TRUE", "t_correct": 4.81}
+{"instance": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "(a >= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "hard", "cid": "mut:1323", "full_correct": "TRUE", "t_correct": 31.11}
+{"instance": "underapprox_1-2_1.c::INVARIANT_MARKER_1", "invariant": "(y & (y - 1)) <= 0", "split": "easy", "cid": "mut:2935", "full_correct": "TRUE", "t_correct": 9.05}
+{"instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_2", "invariant": "1U < m", "split": "hard", "cid": "mut:2733", "full_correct": "TRUE", "t_correct": 7.46}
+{"instance": "sqrt1-ll_valuebound50_4.c::INVARIANT_MARKER_1", "invariant": "t <= ((2 * a) + 1)", "split": "easy", "cid": "mut:2812", "full_correct": "TRUE", "t_correct": 6.32}
+{"instance": "trex01-1_1.c::INVARIANT_MARKER_1", "invariant": "(z == 1) || (z >= 1)", "split": "easy", "cid": "mut:2928", "full_correct": "TRUE", "t_correct": 7.58}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "A <= ((B * q) + r)", "split": "hard", "cid": "mut:1785", "full_correct": "TRUE", "t_correct": 34.33}
+{"instance": "eureka_01-1_1.c::INVARIANT_MARKER_5", "invariant": "(-1) <= i", "split": "hard", "cid": "mut:1394", "full_correct": "TRUE", "t_correct": 4.27}
+{"instance": "soft_float_1-3a_cil_1.c::INVARIANT_MARKER_2", "invariant": "1 < m", "split": "easy", "cid": "mut:2626", "full_correct": "TRUE", "t_correct": 4.18}
+{"instance": "ps4-ll_valuebound5_2.c::INVARIANT_MARKER_1", "invariant": "(c * c) == (y * y)", "split": "easy", "cid": "mut:2426", "full_correct": "TRUE", "t_correct": 4.65}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "a == ((a * r) + (x * p))", "split": "easy", "cid": "mut:1280", "full_correct": "TRUE", "t_correct": 7.31}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1", "invariant": "1 <= m", "split": "hard", "cid": "mut:2672", "full_correct": "TRUE", "t_correct": 4.64}
+{"instance": "egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_2", "invariant": "(a == ((p * x) + (r * y))) && (b == ((q * y) + (s * y)))", "split": "easy", "cid": "mut:1031", "full_correct": "TRUE", "t_correct": 4.64}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_3", "invariant": "(i == (-1)) && (j <= n)", "split": "hard", "cid": "mut:2899", "full_correct": "TRUE", "t_correct": 4.42}
+{"instance": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_2", "invariant": "b >= (a * y)", "split": "hard", "cid": "mut:387", "full_correct": "TRUE", "t_correct": 4.22}
+{"instance": "functions_1-1_1.c::INVARIANT_MARKER_1", "invariant": "(x & 1) >= 0", "split": "easy", "cid": "mut:1572", "full_correct": "TRUE", "t_correct": 3.19}
+{"instance": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_3", "invariant": "a <= ((y * r) + (x * p))", "split": "easy", "cid": "mut:1087", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "hard2_unwindbound5_5.c::INVARIANT_MARKER_2", "invariant": "d == (B * d)", "split": "easy", "cid": "mut:1865", "full_correct": "TRUE", "t_correct": 7.08}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1", "invariant": "m < (1U << 25U)", "split": "hard", "cid": "mut:2685", "full_correct": "TRUE", "t_correct": 7.1}
+{"instance": "condmf_1.c::INVARIANT_MARKER_1", "invariant": "((-1) <= i) && (i < N)", "split": "easy", "cid": "mut:396", "full_correct": "TRUE", "t_correct": 6.81}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i <= 0) && (1 <= n)", "split": "hard", "cid": "mut:2869", "full_correct": "TRUE", "t_correct": 6.23}
+{"instance": "ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1", "invariant": "(((((y * y) * y) * y) + ((2 * y) * x)) + y) == (4 * x)", "split": "easy", "cid": "mut:2401", "full_correct": "TRUE", "t_correct": 7.56}
+{"instance": "ps4-ll_unwindbound2_3.c::INVARIANT_MARKER_1", "invariant": "(4 * x) == ((((((y * y) * y) * (y * y)) * y) + (((2 * y) * y) * x)) + y)", "split": "easy", "cid": "mut:2375", "full_correct": "TRUE", "t_correct": 11.17}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "B >= 1", "split": "easy", "cid": "mut:1982", "full_correct": "TRUE", "t_correct": 6.1}
+{"instance": "hard2_unwindbound5_5.c::INVARIANT_MARKER_1", "invariant": "(B == 1) && (d >= p)", "split": "easy", "cid": "mut:1853", "full_correct": "TRUE", "t_correct": 6.34}
+{"instance": "prod4br-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "((a * b) <= 0) || (b != 0)", "split": "easy", "cid": "mut:2277", "full_correct": "TRUE", "t_correct": 6.99}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_2", "invariant": "a >= ((y * r) + (x * p))", "split": "easy", "cid": "mut:998", "full_correct": "TRUE", "t_correct": 8.33}
+{"instance": "fermat1_3.c::INVARIANT_MARKER_1", "invariant": "((A % 2) >= 1) && (((R - 1) * (R - 1)) < A)", "split": "easy", "cid": "mut:1511", "full_correct": "TRUE", "t_correct": 5.81}
+{"instance": "egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1", "invariant": "(((p * s) - (q * r)) - 1) <= 0", "split": "easy", "cid": "mut:818", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "prod4br-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(p == 1) || ((a == 0) || (b >= 0))", "split": "easy", "cid": "mut:2280", "full_correct": "TRUE", "t_correct": 6.73}
+{"instance": "ps2-ll_unwindbound1_2.c::INVARIANT_MARKER_1", "invariant": "x == (x + x)", "split": "easy", "cid": "mut:2335", "full_correct": "TRUE", "t_correct": 5.47}
+{"instance": "prodbin-ll_valuebound5_1.c::INVARIANT_MARKER_1", "invariant": "(z + (x * y)) >= (((long long) a) * b)", "split": "easy", "cid": "mut:2312", "full_correct": "TRUE", "t_correct": 14.3}
+{"instance": "ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1", "invariant": "(y * c) == (y * c)", "split": "easy", "cid": "mut:2391", "full_correct": "TRUE", "t_correct": 4.92}
+{"instance": "hard2_valuebound10_5.c::INVARIANT_MARKER_1", "invariant": "B <= 1", "split": "hard", "cid": "mut:1884", "full_correct": "TRUE", "t_correct": 5.16}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "counter >= 4", "split": "easy", "cid": "mut:2095", "full_correct": "TRUE", "t_correct": 5.67}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "d <= (B * p)", "split": "easy", "cid": "mut:1979", "full_correct": "TIMEOUT", "t_correct": 30.02}
+{"instance": "cohencu-ll_unwindbound5_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) <= 0", "split": "hard", "cid": "mut:96", "full_correct": "TIMEOUT", "t_correct": 120.05}
+{"instance": "dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_1", "invariant": "p <= 0", "split": "hard", "cid": "mut:610", "full_correct": "TRUE", "t_correct": 5.82}
+{"instance": "sll-01-2_9.c::INVARIANT_MARKER_1", "invariant": "((int) rand()) >= (-1)", "split": "easy", "cid": "mut:2591", "full_correct": "TRUE", "t_correct": 4.59}
+{"instance": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_3", "invariant": "((x >= 0) && (y > 0)) && (v >= 0)", "split": "hard", "cid": "mut:2030", "full_correct": "TRUE", "t_correct": 6.8}
+{"instance": "mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1", "invariant": "x1 <= (((y1 * x2) + y2) + y3)", "split": "easy", "cid": "mut:2112", "full_correct": "TRUE", "t_correct": 6.19}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2", "invariant": "(a <= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1238", "full_correct": "TRUE", "t_correct": 7.75}
+{"instance": "egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_2", "invariant": "(a <= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:915", "full_correct": "TRUE", "t_correct": 11.7}
+{"instance": "egcd-ll_valuebound5_7.c::INVARIANT_MARKER_1", "invariant": "((((p * x) + (r * y)) - a) + (((q * x) + (s * y)) - b)) <= 0", "split": "hard", "cid": "mut:834", "full_correct": "TRUE", "t_correct": 101.26}
+{"instance": "divbin2_valuebound1_2.c::INVARIANT_MARKER_2", "invariant": "(b & (b - 1)) >= 0", "split": "easy", "cid": "mut:658", "full_correct": "TRUE", "t_correct": 4.99}
+{"instance": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_1", "invariant": "(((p * p) - (n * q)) + (q * r)) >= 0", "split": "hard", "cid": "mut:587", "full_correct": "TRUE", "t_correct": 5.63}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "(a == ((p * x) + (r * y))) && (b >= ((q * x) + (s * y)))", "split": "easy", "cid": "mut:1281", "full_correct": "TRUE", "t_correct": 15.84}
+{"instance": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_2", "invariant": "d <= (B * p)", "split": "easy", "cid": "mut:1679", "full_correct": "TRUE", "t_correct": 10.66}
+{"instance": "pcompf_1.c::INVARIANT_MARKER_3", "invariant": "2 <= N", "split": "easy", "cid": "mut:2200", "full_correct": "TRUE", "t_correct": 6.01}
+{"instance": "fermat1-ll_2.c::INVARIANT_MARKER_1", "invariant": "(((R - 1) * (R - 1)) < A) && ((A % 2) <= 1)", "split": "easy", "cid": "mut:1403", "full_correct": "TRUE", "t_correct": 4.57}
+{"instance": "hard2_valuebound10_5.c::INVARIANT_MARKER_1", "invariant": "(B >= 1) && (d == p)", "split": "hard", "cid": "mut:1887", "full_correct": "TRUE", "t_correct": 3.77}
+{"instance": "geo1-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "((((x * z) - x) - y) + 1) >= 0", "split": "easy", "cid": "mut:1595", "full_correct": "TRUE", "t_correct": 4.66}
+{"instance": "rewnifrev_1.c::INVARIANT_MARKER_2", "invariant": "i <= i", "split": "hard", "cid": "mut:2536", "full_correct": "TRUE", "t_correct": 3.37}
+{"instance": "soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1", "invariant": "((e >= (-128)) && (m <= (1U << 24U))) && ((m != 0) || (e > (-128)))", "split": "hard", "cid": "mut:2661", "full_correct": "TRUE", "t_correct": 3.58}
+{"instance": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_1", "invariant": "((p * r) + (q * r)) == (n * q)", "split": "hard", "cid": "mut:591", "full_correct": "TRUE", "t_correct": 10.76}
+{"instance": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(x >= (r + (q * y))) && ((a * y) == b)", "split": "easy", "cid": "mut:342", "full_correct": "TRUE", "t_correct": 10.79}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i >= 0) && (1 <= j)", "split": "hard", "cid": "mut:2867", "full_correct": "TRUE", "t_correct": 4.47}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "a <= ((y * r) + (x * p))", "split": "easy", "cid": "mut:1277", "full_correct": "TRUE", "t_correct": 8.59}
+{"instance": "hard2_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "(B <= 1) && (A == (q + r))", "split": "hard", "cid": "mut:1931", "full_correct": "TRUE", "t_correct": 5.38}
+{"instance": "dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_1", "invariant": "((p + q) * (p + q)) == ((((3 * p) * p) + ((4 * p) * q)) + (q * q))", "split": "hard", "cid": "mut:503", "full_correct": "TRUE", "t_correct": 6.75}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "(p >= 0) || (q <= n)", "split": "easy", "cid": "mut:479", "full_correct": "TRUE", "t_correct": 4.08}
+{"instance": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_2", "invariant": "((4 * A) + (4 * r)) <= ((((u * u) - (v * v)) - (2 * u)) + (2 * v))", "split": "easy", "cid": "mut:1487", "full_correct": "TRUE", "t_correct": 5.09}
+{"instance": "egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_2", "invariant": "a <= ((y * r) + (x * p))", "split": "easy", "cid": "mut:909", "full_correct": "TRUE", "t_correct": 5.37}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "(a == ((p * x) + (q * y))) && (b >= ((r * x) + (s * y)))", "split": "easy", "cid": "mut:989", "full_correct": "TRUE", "t_correct": 9.39}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1", "invariant": "(e <= 127) && (1 <= m)", "split": "hard", "cid": "mut:2679", "full_correct": "TRUE", "t_correct": 4.59}
+{"instance": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_3", "invariant": "a == ((k * b) + a)", "split": "easy", "cid": "mut:1158", "full_correct": "TRUE", "t_correct": 4.24}
+{"instance": "hard2_valuebound10_5.c::INVARIANT_MARKER_2", "invariant": "d <= (B * p)", "split": "hard", "cid": "mut:1895", "full_correct": "TIMEOUT", "t_correct": 120.01}
+{"instance": "cohencu-ll_valuebound5_7.c::INVARIANT_MARKER_1", "invariant": "(n <= a) || (((((6 * a) * x) - (x * z)) + (12 * x)) >= 0)", "split": "easy", "cid": "mut:210", "full_correct": "TIMEOUT", "t_correct": 30.0}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((((4 * h) * p) - ((p * q) * q)) - (p * q)) == 0", "split": "hard", "cid": "mut:544", "full_correct": "TRUE", "t_correct": 3.26}
+{"instance": "ps2-ll_unwindbound1_2.c::INVARIANT_MARKER_1", "invariant": "(x == ((x * (y + 1)) / 2)) && ((((y * y) - (2 * x)) + y) == 0)", "split": "easy", "cid": "mut:2346", "full_correct": "TRUE", "t_correct": 3.39}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_3", "invariant": "(((p * x) + (r * y)) <= a) && (((q * x) + (s * y)) == b)", "split": "easy", "cid": "mut:1247", "full_correct": "TRUE", "t_correct": 4.76}
+{"instance": "cohencu_4.c::INVARIANT_MARKER_1", "invariant": "((y * z) - (18 * x)) >= (((12 * y) - (2 * z)) + 6)", "split": "easy", "cid": "mut:239", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2", "invariant": "(a == ((s * x) + (r * y))) && (b == ((q * x) + (s * y)))", "split": "easy", "cid": "mut:1233", "full_correct": "TRUE", "t_correct": 4.55}
+{"instance": "ps4-ll_valuebound5_2.c::INVARIANT_MARKER_1", "invariant": "y == y", "split": "easy", "cid": "mut:2432", "full_correct": "TRUE", "t_correct": 2.8}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(a == ((p * x) + (q * y))) && (b == ((r * a) + (s * y)))", "split": "easy", "cid": "mut:1190", "full_correct": "TRUE", "t_correct": 5.83}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_2", "invariant": "1 <= m", "split": "hard", "cid": "mut:2697", "full_correct": "TRUE", "t_correct": 3.07}
+{"instance": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_1", "invariant": "(x == b) || (1 <= x)", "split": "easy", "cid": "mut:1137", "full_correct": "TRUE", "t_correct": 3.37}
+{"instance": "egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_2", "invariant": "(a == ((x * p) + (y * r))) && (b == ((x * r) + (y * s)))", "split": "easy", "cid": "mut:977", "full_correct": "TRUE", "t_correct": 5.34}
+{"instance": "hard2_valuebound2_6.c::INVARIANT_MARKER_1", "invariant": "A == ((q * q) + r)", "split": "easy", "cid": "mut:1995", "full_correct": "TRUE", "t_correct": 3.15}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(a >= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1269", "full_correct": "TIMEOUT", "t_correct": 30.03}
+{"instance": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_2", "invariant": "((a * y) == b) && (b >= a)", "split": "hard", "cid": "mut:385", "full_correct": "TRUE", "t_correct": 3.8}
+{"instance": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_1", "invariant": "d >= 0", "split": "easy", "cid": "mut:1695", "full_correct": "TRUE", "t_correct": 2.85}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1", "invariant": "(e <= 127) && (0 < m)", "split": "hard", "cid": "mut:2681", "full_correct": "TRUE", "t_correct": 4.56}
+{"instance": "egcd-ll_valuebound10_3.c::INVARIANT_MARKER_1", "invariant": "(b <= ((x * q) + (y * s))) && (a == ((x * p) + (y * r)))", "split": "easy", "cid": "mut:804", "full_correct": "TRUE", "t_correct": 3.98}
+{"instance": "condmf_1.c::INVARIANT_MARKER_1", "invariant": "(N >= 2) || (i >= 0)", "split": "easy", "cid": "mut:401", "full_correct": "TRUE", "t_correct": 2.99}
+{"instance": "egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2", "invariant": "(a == ((x * p) + (y * r))) && (b <= ((x * q) + (y * s)))", "split": "hard", "cid": "mut:1067", "full_correct": "TIMEOUT", "t_correct": 120.02}
+{"instance": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2", "invariant": "((q * y) + r) >= x", "split": "easy", "cid": "mut:362", "full_correct": "TIMEOUT", "t_correct": 30.01}
+{"instance": "dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_2", "invariant": "(p + (4 * p)) <= (5 * p)", "split": "hard", "cid": "mut:618", "full_correct": "TRUE", "t_correct": 3.17}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i == 0) && (j > 1)", "split": "hard", "cid": "mut:2874", "full_correct": "TRUE", "t_correct": 3.4}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((n >= 0) && (n < (4294967295 / 5))) && (q > 0)", "split": "hard", "cid": "mut:572", "full_correct": "TRUE", "t_correct": 3.53}
+{"instance": "geo1-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "y <= (((z - 1) * x) + 1)", "split": "easy", "cid": "mut:1602", "full_correct": "TRUE", "t_correct": 4.06}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "(y == ((p * x) + (q * y))) && (b == ((r * x) + (s * y)))", "split": "easy", "cid": "mut:990", "full_correct": "TRUE", "t_correct": 16.13}
+{"instance": "rewnifrev2_1.c::INVARIANT_MARKER_1", "invariant": "(SIZE >= 1) && (SIZE < MAX)", "split": "hard", "cid": "mut:2484", "full_correct": "TRUE", "t_correct": 2.9}
+{"instance": "trex01-1_1.c::INVARIANT_MARKER_1", "invariant": "(z >= 1) || (z >= 2)", "split": "easy", "cid": "mut:2926", "full_correct": "TRUE", "t_correct": 2.88}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_3", "invariant": "j == j", "split": "hard", "cid": "mut:2915", "full_correct": "TRUE", "t_correct": 2.9}
+{"instance": "condmf_1.c::INVARIANT_MARKER_1", "invariant": "(N >= 1) || (i == 0)", "split": "easy", "cid": "mut:402", "full_correct": "TRUE", "t_correct": 2.94}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "i >= j", "split": "hard", "cid": "mut:2878", "full_correct": "TRUE", "t_correct": 3.0}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2", "invariant": "(a == ((x * p) + (y * r))) && (b <= ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1240", "full_correct": "TRUE", "t_correct": 4.62}
+{"instance": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_1", "invariant": "((p * p) + (q * r)) <= (n * q)", "split": "hard", "cid": "mut:590", "full_correct": "TRUE", "t_correct": 5.26}
+{"instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "A == ((A * q) + r)", "split": "hard", "cid": "mut:1801", "full_correct": "TRUE", "t_correct": 3.27}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "p >= 0", "split": "easy", "cid": "mut:465", "full_correct": "TRUE", "t_correct": 3.05}
+{"instance": "dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_2", "invariant": "(((p * p) - n) + r) >= 0", "split": "easy", "cid": "mut:638", "full_correct": "TRUE", "t_correct": 3.17}
+{"instance": "ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1", "invariant": "(y * y) == (c * c)", "split": "easy", "cid": "mut:2393", "full_correct": "TRUE", "t_correct": 3.46}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "d >= (B * p)", "split": "easy", "cid": "mut:1970", "full_correct": "TRUE", "t_correct": 3.51}
+{"instance": "bh2017-ex-add_2.c::INVARIANT_MARKER_1", "invariant": "((m >= 0) && (n >= 0)) && (n < 60)", "split": "easy", "cid": "mut:24", "full_correct": "FALSE", "t_correct": 16.38}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "(a == ((y * r) + (x * p))) && (b <= ((y * s) + (x * q)))", "split": "easy", "cid": "mut:986", "full_correct": "TRUE", "t_correct": 16.02}
+{"instance": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_3", "invariant": "v <= (b * d)", "split": "easy", "cid": "mut:1179", "full_correct": "TRUE", "t_correct": 3.81}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "j == j", "split": "hard", "cid": "mut:2879", "full_correct": "TRUE", "t_correct": 2.83}
+{"instance": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_1", "invariant": "B <= 3", "split": "easy", "cid": "mut:1691", "full_correct": "TRUE", "t_correct": 3.21}
+{"instance": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_3", "invariant": "(x <= y) || (1 <= y)", "split": "hard", "cid": "mut:2024", "full_correct": "TRUE", "t_correct": 3.42}
+{"instance": "dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_1", "invariant": "(((0 <= r) && (n <= 2)) && (0 <= r)) && (r <= n)", "split": "easy", "cid": "mut:635", "full_correct": "TRUE", "t_correct": 3.44}
+{"instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1", "invariant": "m < (2U << 24U)", "split": "hard", "cid": "mut:2724", "full_correct": "TRUE", "t_correct": 3.0}
+{"instance": "divbin2_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "B >= 1", "split": "easy", "cid": "mut:652", "full_correct": "TRUE", "t_correct": 2.43}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_3", "invariant": "(((((((p * x) + (q * y)) + (r * s)) == a) && (((p * x) + (q * y)) == b)) && ((r + s) == 0)) && (k >= 0)) || (((((((p * x) + (q * y)) + (r * s)) == a) && (((p * x) + (q * y)) == b)) && ((r + s) == 1)) && (k <= 0))", "split": "easy", "cid": "mut:1253", "full_correct": "TRUE", "t_correct": 5.91}
+{"instance": "rewnifrev_1.c::INVARIANT_MARKER_1", "invariant": "i <= i", "split": "hard", "cid": "mut:2517", "full_correct": "TRUE", "t_correct": 2.88}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_3", "invariant": "(a == ((x * p) + (y * r))) && (b <= ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1305", "full_correct": "TRUE", "t_correct": 6.8}
+{"instance": "sll-01-2_9.c::INVARIANT_MARKER_4", "invariant": "(end == NULL) || (list == list)", "split": "easy", "cid": "mut:2602", "full_correct": "TRUE", "t_correct": 2.94}
+{"instance": "ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1", "invariant": "(y * y) >= (y * c)", "split": "easy", "cid": "mut:2392", "full_correct": "TRUE", "t_correct": 5.54}
+{"instance": "egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1", "invariant": "((((r * y) + (p * x)) == a) && (((s * y) + (q * x)) == b)) || ((((r * y) + (p * x)) == b) && (((y * y) + (q * x)) == a))", "split": "easy", "cid": "mut:785", "full_correct": "TRUE", "t_correct": 4.15}
+{"instance": "soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "m < (1U << 25U)", "split": "hard", "cid": "mut:2642", "full_correct": "TRUE", "t_correct": 3.05}
+{"instance": "ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1", "invariant": "(4 * x) <= (((y * y) * (y + 1)) * (y + 1))", "split": "easy", "cid": "mut:2403", "full_correct": "TRUE", "t_correct": 3.4}
+{"instance": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3", "invariant": "v >= (b * d)", "split": "easy", "cid": "mut:1135", "full_correct": "TRUE", "t_correct": 3.9}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((n >= 0) && (n < (4294967294 / 4))) && (q > 0)", "split": "hard", "cid": "mut:575", "full_correct": "TRUE", "t_correct": 4.11}
+{"instance": "hard2_unwindbound1_1.c::INVARIANT_MARKER_2", "invariant": "(p == 0) && (p != 1)", "split": "easy", "cid": "mut:1843", "full_correct": "TRUE", "t_correct": 2.6}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_1", "invariant": "B <= 1", "split": "hard", "cid": "mut:1770", "full_correct": "TRUE", "t_correct": 3.43}
+{"instance": "trex01-1_1.c::INVARIANT_MARKER_1", "invariant": "(z <= 1) || (2 <= z)", "split": "easy", "cid": "mut:2924", "full_correct": "TRUE", "t_correct": 3.17}
+{"instance": "hard2_valuebound20_5.c::INVARIANT_MARKER_1", "invariant": "(B <= 1) && (d == p)", "split": "hard", "cid": "mut:1942", "full_correct": "TRUE", "t_correct": 2.85}
+{"instance": "hard2_valuebound20_5.c::INVARIANT_MARKER_1", "invariant": "d >= (B * p)", "split": "hard", "cid": "mut:1938", "full_correct": "TRUE", "t_correct": 3.76}
+{"instance": "rewnifrev2_1.c::INVARIANT_MARKER_1", "invariant": "(SIZE > 0) && (SIZE < MAX)", "split": "hard", "cid": "mut:2485", "full_correct": "TRUE", "t_correct": 3.12}
+{"instance": "sqmf_1.c::INVARIANT_MARKER_1", "invariant": "(1 <= i) && (i <= N)", "split": "easy", "cid": "mut:2764", "full_correct": "TRUE", "t_correct": 3.38}
+{"instance": "hard2_valuebound1_4.c::INVARIANT_MARKER_1", "invariant": "(B == 1) && (A == (r + (B * q)))", "split": "hard", "cid": "mut:1911", "full_correct": "TRUE", "t_correct": 3.2}
+{"instance": "dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_2", "invariant": "((p + q) * (p + q)) >= (((p * p) + ((2 * p) * q)) + (q * q))", "split": "hard", "cid": "mut:527", "full_correct": "TRUE", "t_correct": 3.36}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_2", "invariant": "(a >= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1012", "full_correct": "TRUE", "t_correct": 3.98}
+{"instance": "sll-01-2_9.c::INVARIANT_MARKER_4", "invariant": "(end == NULL) || (end == end)", "split": "easy", "cid": "mut:2604", "full_correct": "TRUE", "t_correct": 3.27}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "B <= 1", "split": "hard", "cid": "mut:1789", "full_correct": "TRUE", "t_correct": 4.04}
+{"instance": "hard-ll_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "((d * q) + r) >= A", "split": "easy", "cid": "mut:1656", "full_correct": "TRUE", "t_correct": 3.3}
+{"instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "m < (2U << 24U)", "split": "hard", "cid": "mut:2752", "full_correct": "TRUE", "t_correct": 3.46}
+{"instance": "egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_1", "invariant": "(a == ((p * x) + (r * y))) && (b >= ((q * x) + (s * y)))", "split": "easy", "cid": "mut:967", "full_correct": "TRUE", "t_correct": 8.14}
+{"instance": "ps3-ll_1.c::INVARIANT_MARKER_1", "invariant": "((((6 * x) - (((2 * y) * y) * y)) - ((3 * y) * y)) - y) <= 0", "split": "easy", "cid": "mut:2364", "full_correct": "TRUE", "t_correct": 4.87}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_1", "invariant": "A >= (r + (q * B))", "split": "hard", "cid": "mut:1766", "full_correct": "TRUE", "t_correct": 4.27}
+{"instance": "ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1", "invariant": "((((4 * x) - (((y * y) * y) * y)) - (((2 * y) * y) * y)) - (y * y)) <= 0", "split": "easy", "cid": "mut:2396", "full_correct": "TRUE", "t_correct": 4.54}
+{"instance": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(((z * x) - x) + a) >= (az * y)", "split": "easy", "cid": "mut:1647", "full_correct": "TRUE", "t_correct": 5.03}
+{"instance": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_1", "invariant": "(1 <= a) && (a <= 65536)", "split": "hard", "cid": "mut:2006", "full_correct": "TRUE", "t_correct": 4.67}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_2", "invariant": "(a == b) && (a >= 0)", "split": "easy", "cid": "mut:1200", "full_correct": "TRUE", "t_correct": 6.98}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_3", "invariant": "(((i + j) + k) / 2) <= SIZE", "split": "hard", "cid": "mut:2886", "full_correct": "TRUE", "t_correct": 4.69}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_3", "invariant": "a == ((k * a) + c)", "split": "easy", "cid": "mut:1206", "full_correct": "TRUE", "t_correct": 6.93}
+{"instance": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_2", "invariant": "B == (B * p)", "split": "easy", "cid": "mut:1742", "full_correct": "TRUE", "t_correct": 3.75}
+{"instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1", "invariant": "m <= (1U << 24U)", "split": "hard", "cid": "mut:2722", "full_correct": "TRUE", "t_correct": 4.42}
+{"instance": "hard-u_5.c::INVARIANT_MARKER_1", "invariant": "(d == (B * p)) && (B >= 0)", "split": "hard", "cid": "mut:1713", "full_correct": "TRUE", "t_correct": 9.07}
+{"instance": "sll-01-1_8.c::INVARIANT_MARKER_4", "invariant": "NULL != list", "split": "easy", "cid": "mut:2572", "full_correct": "TRUE", "t_correct": 4.07}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1", "invariant": "((((4 * h) * q) - ((p * q) * q)) - (p * q)) <= 0", "split": "hard", "cid": "mut:546", "full_correct": "TRUE", "t_correct": 4.78}
+{"instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1", "invariant": "0U <= m", "split": "hard", "cid": "mut:2719", "full_correct": "TRUE", "t_correct": 4.45}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "(B == 1) && (d == d)", "split": "easy", "cid": "mut:1987", "full_correct": "TRUE", "t_correct": 4.11}
+{"instance": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_1", "invariant": "(1 <= x) && (0 <= y)", "split": "hard", "cid": "mut:2009", "full_correct": "TRUE", "t_correct": 4.56}
+{"instance": "sll-queue-1_13.c::INVARIANT_MARKER_2", "invariant": "(-1) <= status", "split": "hard", "cid": "mut:2614", "full_correct": "TRUE", "t_correct": 4.3}
+{"instance": "s42iff_1.c::INVARIANT_MARKER_1", "invariant": "(sum[0] == 1) && (sum >= 0)", "split": "easy", "cid": "mut:2548", "full_correct": "ERROR", "t_correct": 6.49}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i + j) <= (1 * SIZE)", "split": "hard", "cid": "mut:2858", "full_correct": "TRUE", "t_correct": 4.87}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_1", "invariant": "(y >= b) && (x >= a)", "split": "easy", "cid": "mut:2039", "full_correct": "TRUE", "t_correct": 3.6}
+{"instance": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_2", "invariant": "(a >= 1) && (a >= 1)", "split": "easy", "cid": "mut:1175", "full_correct": "TRUE", "t_correct": 5.43}
+{"instance": "hard2_4.c::INVARIANT_MARKER_1", "invariant": "(B <= 1) && (A == (r + q))", "split": "hard", "cid": "mut:1820", "full_correct": "TRUE", "t_correct": 2.94}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "(q != 2) || (r < ((2 * p) + q))", "split": "easy", "cid": "mut:474", "full_correct": "TRUE", "t_correct": 4.25}
+{"instance": "sqrt1-ll_valuebound50_5.c::INVARIANT_MARKER_1", "invariant": "s >= ((a + 1) * (a + 1))", "split": "easy", "cid": "mut:2816", "full_correct": "TRUE", "t_correct": 5.26}
+{"instance": "sll-queue-1_13.c::INVARIANT_MARKER_2", "invariant": "1 <= status", "split": "hard", "cid": "mut:2612", "full_correct": "TRUE", "t_correct": 3.45}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(x == y) || ((counter <= 2) && ((x + y) == 65535))", "split": "easy", "cid": "mut:2071", "full_correct": "TRUE", "t_correct": 3.21}
+{"instance": "ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1", "invariant": "(c * y) == (c * y)", "split": "easy", "cid": "mut:2388", "full_correct": "TRUE", "t_correct": 2.96}
+{"instance": "hard2_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "q >= 0", "split": "easy", "cid": "mut:1880", "full_correct": "TRUE", "t_correct": 3.14}
+{"instance": "egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1", "invariant": "a >= ((y * r) + (x * p))", "split": "hard", "cid": "mut:1055", "full_correct": "TIMEOUT", "t_correct": 120.02}
+{"instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1", "invariant": "0U <= m", "split": "easy", "cid": "mut:2705", "full_correct": "TRUE", "t_correct": 4.24}
+{"instance": "egcd-ll_valuebound10_3.c::INVARIANT_MARKER_1", "invariant": "b <= ((x * q) + (y * s))", "split": "easy", "cid": "mut:799", "full_correct": "TIMEOUT", "t_correct": 30.0}
+{"instance": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_1", "invariant": "(b <= 65535) && (b <= 65535)", "split": "hard", "cid": "mut:2013", "full_correct": "TRUE", "t_correct": 4.13}
+{"instance": "hard2_unwindbound5_5.c::INVARIANT_MARKER_2", "invariant": "(d == (B * p)) && (p > (-1))", "split": "easy", "cid": "mut:1867", "full_correct": "TRUE", "t_correct": 7.15}
+{"instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "((r == A) && (d == B)) || ((B < d) && (d <= (3 * B)))", "split": "hard", "cid": "mut:1797", "full_correct": "TRUE", "t_correct": 7.25}
+{"instance": "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1", "invariant": "(((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10) <= 0", "split": "hard", "cid": "mut:64", "full_correct": "TIMEOUT", "t_correct": 120.06}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_2", "invariant": "b == ((k * b) + c)", "split": "easy", "cid": "mut:1202", "full_correct": "TRUE", "t_correct": 4.74}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_3", "invariant": "(a == ((x * p) + (y * r))) && (b <= ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1258", "full_correct": "TRUE", "t_correct": 4.58}
+{"instance": "hard-ll_valuebound1_6.c::INVARIANT_MARKER_2", "invariant": "A <= ((d * q) + r)", "split": "easy", "cid": "mut:1670", "full_correct": "TRUE", "t_correct": 5.55}
+{"instance": "nested_delay_notd2_1.c::INVARIANT_MARKER_2", "invariant": "(0 <= SIZE) && (c < SIZE)", "split": "easy", "cid": "mut:2157", "full_correct": "TRUE", "t_correct": 2.92}
+{"instance": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2", "invariant": "(a == ((x * p) + (y * r))) && (y == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1239", "full_correct": "TRUE", "t_correct": 4.71}
+{"instance": "hard2_4.c::INVARIANT_MARKER_2", "invariant": "(B >= 1) && (A == (q + r))", "split": "hard", "cid": "mut:1825", "full_correct": "TRUE", "t_correct": 4.13}
+{"instance": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2", "invariant": "(k <= 4) && (k <= 5)", "split": "easy", "cid": "mut:921", "full_correct": "TRUE", "t_correct": 3.84}
+{"instance": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_2", "invariant": "((((u * u) - (v * v)) - (2 * u)) + (2 * v)) <= (4 * (A + r))", "split": "easy", "cid": "mut:1474", "full_correct": "TRUE", "t_correct": 4.73}
+{"instance": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_3", "invariant": "(a == ((k * b) + b)) && (c >= 0)", "split": "easy", "cid": "mut:1220", "full_correct": "TRUE", "t_correct": 5.77}
+{"instance": "egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_1", "invariant": "(a <= ((p * x) + (r * y))) && (b == ((q * x) + (s * y)))", "split": "easy", "cid": "mut:1018", "full_correct": "TRUE", "t_correct": 9.47}
+{"instance": "sum_by_3_1.c::INVARIANT_MARKER_2", "invariant": "(i == 1) && (j >= 1)", "split": "hard", "cid": "mut:2873", "full_correct": "TRUE", "t_correct": 3.43}
+{"instance": "egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1", "invariant": "(((p * s) - (q * r)) - 1) >= 0", "split": "easy", "cid": "mut:815", "full_correct": "TRUE", "t_correct": 17.87}
+{"instance": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_2", "invariant": "(((p * p) - (n * r)) + (q * r)) == 0", "split": "easy", "cid": "mut:433", "full_correct": "TIMEOUT", "t_correct": 30.04}
+{"instance": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1", "invariant": "m < (2U << 24U)", "split": "hard", "cid": "mut:2682", "full_correct": "TRUE", "t_correct": 3.53}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "(a == ((x * p) + (y * r))) && (b >= ((x * q) + (y * s)))", "split": "easy", "cid": "mut:1286", "full_correct": "TRUE", "t_correct": 9.59}
+{"instance": "fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_2", "invariant": "((((u * u) - (v * v)) - (2 * u)) + (2 * v)) >= (4 * (A + r))", "split": "easy", "cid": "mut:1452", "full_correct": "TRUE", "t_correct": 5.14}
+{"instance": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1", "invariant": "(a <= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "split": "easy", "cid": "mut:994", "full_correct": "TRUE", "t_correct": 10.24}
+{"instance": "ps6-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(k * y) == (y * k)", "split": "easy", "cid": "mut:2470", "full_correct": "TRUE", "t_correct": 3.6}
+{"instance": "hard2_valuebound10_5.c::INVARIANT_MARKER_2", "invariant": "d >= (B * p)", "split": "hard", "cid": "mut:1897", "full_correct": "TIMEOUT", "t_correct": 120.01}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r <= ((2 * p) + q)", "split": "easy", "cid": "mut:485", "full_correct": "TRUE", "t_correct": 16.25}
+{"instance": "poly1_1.c::INVARIANT_MARKER_1", "invariant": "((SIZE >= 1) && (SIZE < MAX)) && (i < SIZE)", "split": "hard", "cid": "mut:2218", "full_correct": "TRUE", "t_correct": 4.32}
+{"instance": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(((x * z) - x) + a) >= (y * az)", "split": "easy", "cid": "mut:1651", "full_correct": "TRUE", "t_correct": 4.62}
+{"instance": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3", "invariant": "(x >= y) || (y > x)", "split": "easy", "cid": "mut:2077", "full_correct": "TRUE", "t_correct": 3.88}
+{"instance": "ps6-ll_valuebound1_3.c::INVARIANT_MARKER_1", "invariant": "(k * y) >= (y * y)", "split": "easy", "cid": "mut:2467", "full_correct": "TRUE", "t_correct": 5.61}
+{"instance": "soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1", "invariant": "(0 <= m) && (m < (1U << 25U))", "split": "hard", "cid": "mut:2635", "full_correct": "TRUE", "t_correct": 4.12}
+{"instance": "hard2_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "B >= 1", "split": "hard", "cid": "mut:1926", "full_correct": "TRUE", "t_correct": 3.25}
+{"instance": "hard2_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "((q * q) + r) == A", "split": "hard", "cid": "mut:1921", "full_correct": "TRUE", "t_correct": 6.6}
+{"instance": "egcd-ll_valuebound10_3.c::INVARIANT_MARKER_1", "invariant": "(b == ((y * s) + (x * q))) && (a >= ((x * p) + (y * r)))", "split": "easy", "cid": "mut:809", "full_correct": "TRUE", "t_correct": 10.14}

@@ -1,0 +1,4 @@
+total 30
+12 | base: UNKNOWN | step: PASSED | program assertion: FAILED | failed claims: [('FAILED', 'reach_error')] | e.g. ('egcd2-ll_unwindbound5_3#2', '((x*q)+(y*s)<2147483647)', 3)
+12 | base: PASSED | step: PASSED | program assertion: PASSED | failed claims: [('FAILED', 'loop invariant inductive step')] | e.g. ('dijkstra-u_valuebound20_8#1', '(p * p) - n + r==0', 5)
+6 | base: PASSED | step: PASSED | program assertion: None | failed claims: [('FAILED', 'loop invariant inductive step')] | e.g. ('dll-queue-1_4#2', '!(head->data == 1 && status == 1 || head->data == 2 && status == 2 || ', 4)

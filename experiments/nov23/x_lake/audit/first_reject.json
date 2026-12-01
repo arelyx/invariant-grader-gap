@@ -1,0 +1,37 @@
+{
+ "llama32_1b_f16": {
+  "first rejected at 1": 580,
+  "first rejected at 2": 122,
+  "first rejected at 10": 4,
+  "first rejected at 5": 17,
+  "first rejected at 50": 1,
+  "no rejection, some no answer": 1
+ },
+ "qwen25coder15_f16": {
+  "first rejected at 2": 364,
+  "first rejected at 1": 1325,
+  "accepted at all six": 4,
+  "first rejected at 5": 80,
+  "first rejected at 20": 5,
+  "first rejected at 10": 8,
+  "first rejected at 50": 13
+ },
+ "qwen3_17b_f16": {
+  "first rejected at 1": 1539,
+  "first rejected at 2": 345,
+  "first rejected at 5": 50,
+  "first rejected at 10": 5,
+  "accepted at all six": 5,
+  "first rejected at 50": 5
+ },
+ "all": {
+  "first rejected at 1": 3444,
+  "first rejected at 2": 831,
+  "first rejected at 10": 17,
+  "first rejected at 5": 147,
+  "first rejected at 50": 19,
+  "no rejection, some no answer": 1,
+  "accepted at all six": 9,
+  "first rejected at 20": 5
+ }
+}

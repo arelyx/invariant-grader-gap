@@ -1,0 +1,14 @@
+
+===== llama32_1b_f16: 2896 answers, 1157 valid, loops 362
+  valid answers without all 6 ESBMC verdicts: 0 | without a UAutomizer verdict: 0
+  UAutomizer (per answer): {'FALSE': 722, 'UNKNOWN': 134, 'TRUE': 222, 'TIMEOUT': 72, 'ERROR': 7} | distinct pairs: 1124
+  ESBMC verdict mix at 10 (per valid answer): {'REJECT': 745, 'ERROR': 135, 'ACCEPT': 238, 'TIMEOUT': 39}
+  wrong accepted at k: {1: 142, 2: 22, 5: 5, 10: 1, 20: 1, 50: 0} of 722
+  wrong with ESBMC no answer at k: {1: 1, 2: 1, 5: 1, 10: 1, 20: 1, 50: 1}
+  proved but rejected at some k: 4 of 222
+  wrong and accepted at 10: 1 answers, 1 distinct, on 1 loops in 1 programs
+     x1 AAAAAR nested_delay_notd2_1.c::INVARIANT_MARKER_1 | (last >= SIZE || c <= last)
+  timeouts in main pass (per answer): 72 | distinct: 68 | 2x verdicts per answer: {'TRUE': 13, 'TIMEOUT': 56, 'FALSE': 3}
+  refuted at 2x and accepted at 10: 0 answers, 0 distinct, on 0 loops in 0 programs
+  proved at 2x but rejected at some k: 0 of 13
+  combined wrong accepted at k: {1: 144, 2: 22, 5: 5, 10: 1, 20: 1, 50: 0} of 725

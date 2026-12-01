@@ -1,0 +1,3260 @@
+[
+{
+"id": "geo1-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "condmf_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "condmf_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "condmf_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "freire2_unwindbound10_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps5-ll_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_valuebound1_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound1_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "mono-crafted_11_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "x < 100000000",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps4-ll_valuebound5_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_valuebound5_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prod4br-ll_valuebound10_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound1_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound1_6.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "benchmark24_conjunctive_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "i < n",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "rewnifrev2_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i >= 0",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "rewnifrev2_1.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < SIZE",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound2_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "lcm1_unwindbound2_5.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "num_conversion_1_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "c < ((unsigned char) 8)",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sum_by_3_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "i < n",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sum_by_3_1.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "j < n",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sum_by_3_1.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "k < n",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound10_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo1-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "rewnifrev_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i >= 0",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "rewnifrev_1.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < SIZE",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound10_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound10_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound10_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "divbin2_valuebound1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "divbin2_valuebound1_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound5_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != end",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != list",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps4-ll_valuebound5_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqrt1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "modnf_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "modnf_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "modnf_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound2_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard-u_valuebound1_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-buckets-2_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-buckets-2_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "bcki->data != item->data",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-buckets-2_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "itr->next != NULL",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-buckets-2_3.c::INVARIANT_MARKER_4",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "bcki != NULL",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-buckets-2_3.c::INVARIANT_MARKER_5",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "item != NULL",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "diamond_1-1_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "x < 99",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqrt1-ll_valuebound50_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "freire2_valuebound10_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prod4br-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "functions_1-1_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "x < 0x0fffffff",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu_10.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound5_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "benchmark46_disjunctive_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_bool()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd-ll_valuebound5_7.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "sqrt1-ll_valuebound50_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound1_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound1_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_6.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps4-ll_valuebound5_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps5-ll_unwindbound1_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo1-ll_unwindbound2_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo3-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_valuebound5_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "poly1_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < SIZE",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "poly1_1.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < SIZE",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_unwindbound10_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps6-ll_unwindbound10_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard-u_valuebound1_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-u_valuebound1_6.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound2_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "freire2_valuebound10_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "divbin2_valuebound2_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "divbin2_valuebound2_2.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "For",
+"cond": "c < SIZE",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_valuebound20_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound20_7.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != end",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != list",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-queue-1_13.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-queue-1_13.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "item && __VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-queue-1_13.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "head",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "bresenham-ll_unwindbound10_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "freire2_unwindbound1_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps2-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "trex01-1_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "z < k",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "trex01-1_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(x > 0) && (y > 0)",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "prod4br-ll_valuebound1_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prodbin-ll_valuebound10_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "pcompf_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "pcompf_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "pcompf_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "pcompf_1.c::INVARIANT_MARKER_4",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound5_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_unwindbound1_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_unwindbound1_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "freire2_valuebound10_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-queue-1_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "dll-queue-1_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "item && __VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "dll-queue-1_4.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "head",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_valuebound2_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound2_6.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound5_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps3-ll_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps6-ll_valuebound1_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps6-ll_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "lcm2_valuebound50_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "eureka_01-1_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < nodecount",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "eureka_01-1_1.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < nodecount",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "eureka_01-1_1.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "For",
+"cond": "j < edgecount",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "eureka_01-1_1.c::INVARIANT_MARKER_4",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < edgecount",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "eureka_01-1_1.c::INVARIANT_MARKER_5",
+"split": "hard",
+"nested": false,
+"kind": "For",
+"cond": "i < nodecount",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_valuebound10_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard-u_unwindbound1_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqmf_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqmf_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqmf_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound20_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound20_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-2_9.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-01-2_9.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != end",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-2_9.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "NULL != inner",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-2_9.c::INVARIANT_MARKER_4",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != list",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-01-1_8.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != end",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_8.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "NULL != inner",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_8.c::INVARIANT_MARKER_4",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != list",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_unwindbound2_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "s42iff_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "s42iff_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "s42iff_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_9.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "sll-01-1_9.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != end",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_9.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "NULL != inner",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sll-01-1_9.c::INVARIANT_MARKER_4",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "NULL != list",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo2-ll_valuebound5_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "ps6-ll_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "prod4br-ll_valuebound2_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_unwindbound5_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_unwindbound5_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "interleave_bits_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "i < ((sizeof(x)) * 8)",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound5_9.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_valuebound2_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound2_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound2_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "freire2_valuebound10_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo2-ll2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo2-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "hard2_valuebound10_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard2_valuebound10_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "tree_del_rec_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "tree_del_rec_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < m",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo3-ll_unwindbound2_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_valuebound2_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound2_5.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prod4br-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound10_9.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo1-ll_unwindbound2_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "freire2_unwindbound1_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "__VERIFIER_nondet_int()",
+"nondet_cond": true,
+"capped": false
+},
+{
+"id": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "x->next != NULL",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "x->data != 1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "x",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "x != NULL",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-u_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-u_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "brs2f_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "brs2f_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i < N",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "geo3-ll_unwindbound2_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "prodbin-ll_valuebound5_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "sum04-2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "For",
+"cond": "i <= 8",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 100",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "fermat1-ll_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_2.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "lcm1_unwindbound20_5.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 20",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "freire2_unwindbound10_6.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 10",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "soft_float_1-3a_cil_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2_3.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_3",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_7.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 50",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_unwindbound5_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "freire2_unwindbound1_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo2-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd-ll_unwindbound5_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_3",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_unwindbound5_7.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "geo3-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 1",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "(counter++) < 5",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "sqrt1_5.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_1-3a_cil_3.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "fermat2-ll_unwindbound2_2.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "prodbin-ll_unwindbound2_3.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "(counter++) < 2",
+"nondet_cond": false,
+"capped": true
+},
+{
+"id": "cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "cohencu_9.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound2_4.c::INVARIANT_MARKER_1",
+"split": "hard",
+"nested": false,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "egcd2-ll_valuebound2_4.c::INVARIANT_MARKER_2",
+"split": "hard",
+"nested": true,
+"kind": "While",
+"cond": "1",
+"nondet_cond": false,
+"capped": false
+},
+{
+"id": "underapprox_1-2_1.c::INVARIANT_MARKER_1",
+"split": "easy",
+"nested": false,
+"kind": "While",
+"cond": "x < 6",
+"nondet_cond": false,
+"capped": false
+}
+]

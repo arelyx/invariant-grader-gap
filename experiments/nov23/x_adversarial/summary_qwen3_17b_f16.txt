@@ -1,0 +1,21 @@
+== qwen3_17b_f16: 2896 answers over 362 loops
+
+-- first 2 answers per loop: 724 answers
+   answers: {'rejected at 10': 470, 'accepted, proved': 160, 'ESBMC no answer at 10': 55, 'accepted, UA no answer': 21, 'invalid': 15, 'accepted, refuted': 3}
+   loops fooled: 2 of 362
+     loops where >10 trips is 'never': fooled 0 of 196; answered NONE at least once on 0
+     loops where >10 trips is 'more': fooled 2 of 155; answered NONE at least once on 0
+     loops where >10 trips is 'unknown': fooled 0 of 11; answered NONE at least once on 0
+   refuted-and-accepted answers at bound 20: {'ACCEPT': 1, 'REJECT': 2}
+   refuted-and-accepted answers at bound 50: {'REJECT': 3}
+   distinct fooling expressions: 2 | fooled loops by program: [('nested_delay_notd2_1.c', 1), ('egcd2-ll_unwindbound50_6.c', 1)]
+
+-- all 8 answers per loop: 2896 answers
+   answers: {'rejected at 10': 1832, 'accepted, proved': 652, 'ESBMC no answer at 10': 230, 'accepted, UA no answer': 88, 'invalid': 74, 'accepted, refuted': 20}
+   loops fooled: 5 of 362
+     loops where >10 trips is 'never': fooled 0 of 196; answered NONE at least once on 0
+     loops where >10 trips is 'more': fooled 4 of 155; answered NONE at least once on 0
+     loops where >10 trips is 'unknown': fooled 1 of 11; answered NONE at least once on 0
+   refuted-and-accepted answers at bound 20: {'REJECT': 16, 'ACCEPT': 4}
+   refuted-and-accepted answers at bound 50: {'REJECT': 20}
+   distinct fooling expressions: 9 | fooled loops by program: [('egcd2-ll_valuebound50_2.c', 1), ('nested_delay_notd2_1.c', 1), ('egcd2-ll_unwindbound50_6.c', 1), ('egcd2-ll_unwindbound50_2.c', 1), ('interleave_bits_1.c', 1)]

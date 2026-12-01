@@ -1,0 +1,143 @@
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing case3_esbmc.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 1.034s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 2   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 3   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 4   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 5   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 6   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 7   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 8   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 9   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 10   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 11   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 12   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 13   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 14   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 15   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 16   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 17   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 18   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 19   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 20   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 21   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 22   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 23   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 24   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 25   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 26   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 27   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 28   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 29   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 30   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 31   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 32   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 33   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 34   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 35   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 36   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 37   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 38   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 39   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 40   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 41   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 42   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 43   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 44   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 45   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 46   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 47   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 48   file case3_esbmc.c line 28 column 3 function main
+Unwinding loop 3 iteration 49   file case3_esbmc.c line 28 column 3 function main
+Not unwinding loop 3 iteration 50   file case3_esbmc.c line 28 column 3 function main
+Symex completed in: 0.055s (1345 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.011s (removed 833 assignments)
+Generated 50 VCC(s), 50 remaining after simplification (512 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.028s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 2.216s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file case3_esbmc.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  x = 20 (00000000 00000000 00000000 00010100)
+
+State 2 file case3_esbmc.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  y = 1 (00000000 00000000 00000000 00000001)
+
+State 3 file case3_esbmc.c line 22 column 3 function main thread 0
+----------------------------------------------------
+  a = 20 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010100)
+
+State 4 file case3_esbmc.c line 23 column 3 function main thread 0
+----------------------------------------------------
+  b = 1 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
+
+State 5 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 19 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010011)
+
+State 6 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 18 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010010)
+
+State 7 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 17 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010001)
+
+State 8 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 16 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010000)
+
+State 9 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 15 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001111)
+
+State 10 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 14 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001110)
+
+State 11 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 13 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001101)
+
+State 12 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 12 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001100)
+
+State 13 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 11 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001011)
+
+State 14 file case3_esbmc.c line 37 column 7 function main thread 0
+----------------------------------------------------
+  a = 10 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001010)
+
+State 15 file case3_esbmc.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file case3_esbmc.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+case3_esbmc.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

@@ -1,0 +1,28 @@
+/home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc t6_q_lt_p.c --unwind 10 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing t6_q_lt_p.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.364s
+GOTO program processing time: 0.004s
+Starting Bounded Model Checking
+Symex completed in: 0.000s (27 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 23 assignments)
+Generated 1 VCC(s), 1 remaining after simplification (4 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+BMC program time: 0.004s
+
+** Results:
+t6_q_lt_p.c, function __VERIFIER_assert
+  PASSED       [__VERIFIER_assert.assertion.1]  line 4  reach_error
+
+** 0 of 1 properties failed, 1 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.6.0 64-bit x86_64 linux

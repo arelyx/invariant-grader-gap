@@ -1,0 +1,10 @@
+{"cid": "mut:2199", "k": 20, "invariant": "(i <= 1) || (2 <= N)", "old": "ACCEPT", "old_s": 7.98, "new": "ACCEPT", "new_s": 6.61}
+{"cid": "mut:401", "k": 5, "invariant": "(N >= 2) || (i >= 0)", "old": "ACCEPT", "old_s": 1.38, "new": "ACCEPT", "new_s": 0.2}
+{"cid": "mut:1323", "k": 2, "invariant": "(a >= ((x * p) + (y * r))) && (b == ((x * q) + (y * s)))", "old": "ACCEPT", "old_s": 0.31, "new": "ACCEPT", "new_s": 0.21}
+{"cid": "mut:671", "k": 10, "invariant": "A == A", "old": "ACCEPT", "old_s": 1.43, "new": "ACCEPT", "new_s": 0.21}
+{"cid": "mut:2686", "k": 1, "invariant": "(m >= (1U << 24U)) || (m >= (-128))", "old": "REJECT", "old_s": 0.19, "new": "REJECT", "new_s": 0.22}
+{"cid": "mut:2604", "k": 20, "invariant": "(end == NULL) || (end == end)", "old": "ACCEPT", "old_s": 0.25, "new": "ACCEPT", "new_s": 0.45}
+{"cid": "mut:2722", "k": 2, "invariant": "m <= (1U << 24U)", "old": "ACCEPT", "old_s": 0.17, "new": "ACCEPT", "new_s": 0.21}
+{"cid": "mut:804", "k": 20, "invariant": "(b <= ((x * q) + (y * s))) && (a == ((x * p) + (y * r)))", "old": "ACCEPT", "old_s": 9.59, "new": "ACCEPT", "new_s": 15.77}
+{"cid": "mut:1690", "k": 5, "invariant": "B < 4", "old": "ACCEPT", "old_s": 0.23, "new": "ACCEPT", "new_s": 0.21}
+{"cid": "mut:575", "k": 20, "invariant": "((n >= 0) && (n < (4294967294 / 4))) && (q > 0)", "old": "ACCEPT", "old_s": 1.24, "new": "ACCEPT", "new_s": 0.2}

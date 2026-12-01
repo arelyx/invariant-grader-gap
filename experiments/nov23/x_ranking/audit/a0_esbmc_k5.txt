@@ -1,0 +1,80 @@
+# cmd: /home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c --unwind 5 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+# verdict REJECT seconds 0.29
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.247s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 13 column 3 function main
+Unwinding loop 3 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 13 column 3 function main
+Unwinding loop 3 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 13 column 3 function main
+Unwinding loop 3 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 13 column 3 function main
+Not unwinding loop 3 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 13 column 3 function main
+Symex completed in: 0.002s (128 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 82 assignments)
+Generated 4 VCC(s), 4 remaining after simplification (46 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 2 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 3 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 2 (00000000 00000000 00000000 00000010)
+
+State 4 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 5 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 6 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 3 (00000000 00000000 00000000 00000011)
+
+State 7 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 8 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 9 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 10 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+/home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpnju18_a3.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

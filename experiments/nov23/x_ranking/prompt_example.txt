@@ -1,0 +1,42 @@
+Below is a C program. The loop whose body begins with the call `INVARIANT_MARKER_1();` is the marked loop; the call is only a placeholder and does nothing.
+
+```c
+int counter = 0;
+int main()
+{
+  int z;
+  int k;
+  unsigned long long x;
+  unsigned long long y;
+  unsigned long long c;
+  z = (int) rand();
+  k = (int) rand();
+  assume(z >= 1);
+  assume(k >= 1);
+  x = 1;
+  y = z;
+  c = 1;
+  while ((counter++) < 1)
+  {
+    INVARIANT_MARKER_1();
+    if (!(c < k))
+    {
+      break;
+    }
+    c = c + 1;
+    x = (x * z) + 1;
+    y = y * z;
+  }
+
+  x = x * (z - 1);
+  assert(((1 + x) - y) == 0);
+  return 0;
+}
+```
+
+A ranking function for the marked loop is an integer expression over the program's variables whose value is at least 0 every time execution reaches `INVARIANT_MARKER_1();` (the start of every trip around the loop, before the rest of the body runs). Its value must also be strictly smaller each time execution reaches `INVARIANT_MARKER_1();` than it was the previous time during the same entry into the loop, so if such an expression exists the loop cannot run forever.
+
+Write one ranking function for the marked loop as a C expression that uses only variables in scope at `INVARIANT_MARKER_1();`. Answer with only this JSON object:
+{"ranking_function": "<C expression>"}
+If you believe the loop need not terminate, still give your best expression and add "terminates": false to the object.
+

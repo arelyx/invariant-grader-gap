@@ -1,0 +1,130 @@
+qwen25coder15_f16: 2896 samples; reasons {'valid': 2764, 'json block without marker/content or bad JSON': 3, 'content fails syntactic check': 126, 'no parseable ```json``` block': 3}
+raw containing '<think>': 0; non-empty reasoning field: 0
+
+=== qwen25coder15_f16:sll-01-1_9.c::INVARIANT_MARKER_4:2 valid=False finish=stop tokens=86 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_4",
+  "content":"SLL *end = NULL; end = list; while (NULL != end) { INVARIANT_MARKER_4(); end = end->inner; if (NULL != end) { assert(NULL != end); free(end); end = NULL; } end = list->next; free(list); list = end; }"
+}
+```
+
+=== qwen25coder15_f16:freire2_valuebound10_2.c::INVARIANT_MARKER_1:7 valid=False finish=stop tokens=66 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_1",
+  "content":"(((4 * r) * r) * r) - ((6 * r) * r)) + (3 * r) + ((int) ((4 * x) - (4 * a))) == 1"
+}
+```
+
+=== qwen25coder15_f16:cohencu-ll_valuebound5_9.c::INVARIANT_MARKER_1:7 valid=False finish=stop tokens=80 reason=content fails syntactic check
+```json
+{"marker":"INVARIANT_MARKER_1","content":"((n <= a) && ((x = x + y, y = y + z, z = z + 6) && (x * x - 3 * x * z - 18 * x - 10 * y + 3 * z - 10 == 0)))"}
+```
+
+=== qwen25coder15_f16:dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_2:2 valid=False finish=stop tokens=87 reason=content fails syntactic check
+```json
+{"marker":"INVARIANT_MARKER_2","content":"((((((h * h) * p) - (((4 * h) * n) * q)) + (((4 * n) * p) * q)) - ((p * q) * q)) + (((4 * h) * q) * r)) - (((4 * p) * q) * r)) == 0)"}
+```
+
+=== qwen25coder15_f16:interleave_bits_1.c::INVARIANT_MARKER_1:5 valid=False finish=stop tokens=61 reason=content fails syntactic check
+```json
+{"marker":"INVARIANT_MARKER_1","content":"(z & ((1U << i) | ((1U << i + 1)) | ((1U << (i + 2))) | ((1U << (i + 3)))) == 0"}
+```
+
+=== qwen25coder15_f16:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:6 valid=False finish=stop tokens=63 reason=content fails syntactic check
+```json
+{"marker":"INVARIANT_MARKER_1","content":"((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10 == 0)"}
+```
+
+=== qwen25coder15_f16:geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1:6 valid=False finish=stop tokens=34 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_1",
+  "content":"(((z*x)-x)+a)-(az*y))==0"
+}
+```
+
+=== qwen25coder15_f16:dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_2:0 valid=False finish=stop tokens=107 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_2",
+  "content":"(((((h * h) * h) - (((12 * h) * n) * q)) + (((16 * n) * p) * q)) - ((h * q) * q)) - (((4 * p) * q) * q)) + (((12 * h) * q) * r)) - (((16 * p) * q) * r)) == 0)"
+}
+```
+
+=== qwen25coder15_f16:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0 valid=False finish=stop tokens=67 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_1",
+  "content":"((((((2 * y) * y) - ((3 * x) * z)) - (18 * x)) - (10 * y)) + (3 * z)) - 10 == 0)"
+}
+```
+
+=== qwen25coder15_f16:fermat1-ll_2.c::INVARIANT_MARKER_1:7 valid=False finish=stop tokens=45 reason=content fails syntactic check
+```json
+{
+  "marker":"INVARIANT_MARKER_1",
+  "content":"(((long long) R) - 1) * (((long long) R) - 1)) < A"
+}
+```
+
+=== qwen25coder15_f16:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:5 valid=True finish=stop tokens=37 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_1","content":"((n <= a) && ((x * y) + (y * z) + z))"}
+```
+
+=== qwen25coder15_f16:pcompf_1.c::INVARIANT_MARKER_3:5 valid=True finish=stop tokens=34 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_3","content":"c[i] == c[i - 1] + b[i - 1]"}
+```
+
+=== qwen25coder15_f16:sll-buckets-2_3.c::INVARIANT_MARKER_1:7 valid=True finish=stop tokens=20 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_1","content":"bucket != NULL"}
+```
+
+=== qwen25coder15_f16:hard-u_valuebound1_6.c::INVARIANT_MARKER_2:6 valid=True finish=stop tokens=25 reason=valid
+```json
+{
+  "marker":"INVARIANT_MARKER_2",
+  "content":"r < d"
+}
+```
+
+=== qwen25coder15_f16:divbin2_valuebound2_2.c::INVARIANT_MARKER_1:7 valid=True finish=stop tokens=20 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_1","content":"r >= b"}
+```
+
+=== qwen25coder15_f16:sll-buckets-2_3.c::INVARIANT_MARKER_3:0 valid=True finish=stop tokens=25 reason=valid
+```json
+{
+  "marker":"INVARIANT_MARKER_3",
+  "content":"item == itr"
+}
+```
+
+=== qwen25coder15_f16:dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_1:3 valid=True finish=stop tokens=20 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_1","content":"q <= n"}
+```
+
+=== qwen25coder15_f16:hard-ll_valuebound2_4.c::INVARIANT_MARKER_2:3 valid=True finish=stop tokens=27 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_2","content":"((q * B) + r) == A"}
+```
+
+=== qwen25coder15_f16:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:5 valid=True finish=stop tokens=32 reason=valid
+```json
+{"marker":"INVARIANT_MARKER_2","content":"(list->colour == BLACK) && (end->prev != NULL)"}
+```
+
+=== qwen25coder15_f16:hard2_valuebound20_5.c::INVARIANT_MARKER_2:2 valid=True finish=stop tokens=37 reason=valid
+```json
+{
+  "marker": "INVARIANT_MARKER_2",
+  "content": "(d == (B * p)) && (p != 1)"
+}
+```
+

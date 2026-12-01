@@ -1,0 +1,178 @@
+/home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc esbmc_real/dllrb_m3.c --unwind 10 --32 --no-unwinding-assertions --no-bounds-check --no-div-by-zero-check --force-malloc-success
+
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing esbmc_real/dllrb_m3.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.336s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 2   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 3   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 4   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 5   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 6   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 7   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 8   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 3 iteration 9   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Not unwinding loop 3 iteration 10   file esbmc_real/dllrb_m3.c line 24 column 3 function main
+Unwinding loop 4 iteration 1   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 2   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 3   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 4   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 5   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 6   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 7   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 8   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 4 iteration 9   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Not unwinding loop 4 iteration 10   file esbmc_real/dllrb_m3.c line 48 column 3 function main
+Unwinding loop 5 iteration 1   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 2   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 3   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 4   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 5   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 6   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 7   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 8   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Unwinding loop 5 iteration 9   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Not unwinding loop 5 iteration 10   file esbmc_real/dllrb_m3.c line 60 column 3 function main
+Symex completed in: 0.336s (4730 assignments)
+Caching time: 0.034s (removed 1183 assertions)
+Slicing time: 0.316s (removed 286 assignments)
+Generated 5649 VCC(s), 2293 remaining after simplification (3261 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.289s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 5.913s
+Building error trace
+
+[Counterexample]
+
+
+State 12 file esbmc_real/dllrb_m3.c line 57 column 5 function main thread 0
+----------------------------------------------------
+  end = dynamic_1_value.next
+
+State 30 file esbmc_real/dllrb_m3.c line 53 column 7 function main thread 0
+----------------------------------------------------
+  end = dynamic_2_value.next
+
+State 47 file esbmc_real/dllrb_m3.c line 54 column 7 function main thread 0
+----------------------------------------------------
+  end = dynamic_3_value.next
+
+State 63 file esbmc_real/dllrb_m3.c line 57 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file esbmc_real/dllrb_m3.c line 57 column 5 function main
+  dereference failure: NULL pointer
+  CWE: CWE-476
+
+
+** Results:
+esbmc_real/dllrb_m3.c, function assert
+  NOT CHECKED  [assert.assertion.1]                       line  4  reach_error
+esbmc_real/dllrb_m3.c, function main
+  PASSED       [main.assertion.1]                         line 20  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.invalidated-dynamic-object.1]        line 20  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.2]                         line 21  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.invalidated-dynamic-object.2]        line 21  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.3]                         line 22  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.invalidated-dynamic-object.3]        line 22  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.4]                         line 27  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.1]          line 27  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.1]       line 27  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.4]        line 27  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.5]                         line 28  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.2]          line 28  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.2]       line 28  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.5]        line 28  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.6]                         line 29  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.3]          line 29  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.3]       line 29  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.6]        line 29  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.7]                         line 30  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.4]          line 30  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.4]       line 30  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.7]        line 30  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.8]                         line 33  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.5]          line 33  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.5]       line 33  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.8]        line 33  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.9]                         line 37  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.6]          line 37  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.6]       line 37  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.9]        line 37  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.10]                        line 38  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.7]          line 38  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.7]       line 38  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.10]       line 38  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.11]                        line 39  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.8]          line 39  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.8]       line 39  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.11]       line 39  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.12]                        line 40  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.9]          line 40  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.9]       line 40  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.12]       line 40  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.13]                        line 41  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.10]         line 41  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.10]      line 41  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.13]       line 41  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.14]                        line 42  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.11]         line 42  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.11]      line 42  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.14]       line 42  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.15]                        line 51  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.12]         line 51  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.12]      line 51  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.15]       line 51  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.16]                        line 53  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.13]         line 53  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.13]      line 53  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.16]       line 53  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.17]                        line 54  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.14]         line 54  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.14]      line 54  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.17]       line 54  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.18]                        line 57  dereference failure: Incorrect alignment when accessing data object
+  FAILED       [main.null-pointer-dereference.15]         line 57  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.15]      line 57  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.18]       line 57  dereference failure: invalidated dynamic object
+  FAILED       [main.same-object-violation.1]             line 62  Relational comparison between pointers is only valid for pointers to the same object
+  PASSED       [main.assertion.19]                        line 63  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.16]         line 63  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.16]      line 63  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.19]       line 63  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.20]                        line 65  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.17]         line 65  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.17]      line 65  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.20]       line 65  dereference failure: invalidated dynamic object
+  PASSED       [main.free-non-zero-offset.1]              line 66  Operand of free must have zero pointer offset
+  NOT CHECKED  [main.invalid-pointer-freed.1]             line 66  dereference failure: invalid pointer freed
+  NOT CHECKED  [main.invalidated-dynamic-object.21]       line 66  dereference failure: invalidated dynamic object
+  NOT CHECKED  [main.invalidated-dynamic-object-freed.1]  line 66  dereference failure: invalidated dynamic object freed
+  PASSED       [main.assertion.21]                        line 67  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.18]         line 67  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.18]      line 67  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.22]       line 67  dereference failure: invalidated dynamic object
+  PASSED       [main.free-non-zero-offset.2]              line 68  Operand of free must have zero pointer offset
+  NOT CHECKED  [main.invalid-pointer-freed.2]             line 68  dereference failure: invalid pointer freed
+  NOT CHECKED  [main.invalidated-dynamic-object.23]       line 68  dereference failure: invalidated dynamic object
+  NOT CHECKED  [main.invalidated-dynamic-object-freed.2]  line 68  dereference failure: invalidated dynamic object freed
+  PASSED       [main.assertion.22]                        line 72  dereference failure: Incorrect alignment when accessing data object
+  NOT CHECKED  [main.null-pointer-dereference.19]         line 72  dereference failure: NULL pointer
+  NOT CHECKED  [main.invalid-pointer-dereference.19]      line 72  dereference failure: invalid pointer
+  NOT CHECKED  [main.invalidated-dynamic-object.24]       line 72  dereference failure: invalidated dynamic object
+  PASSED       [main.free-non-zero-offset.3]              line 73  Operand of free must have zero pointer offset
+  NOT CHECKED  [main.invalid-pointer-freed.3]             line 73  dereference failure: invalid pointer freed
+  NOT CHECKED  [main.invalidated-dynamic-object.25]       line 73  dereference failure: invalidated dynamic object
+  NOT CHECKED  [main.invalidated-dynamic-object-freed.3]  line 73  dereference failure: invalidated dynamic object freed
+
+** 2 of 96 properties failed, 25 passed, 69 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

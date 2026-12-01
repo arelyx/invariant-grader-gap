@@ -1,0 +1,351 @@
+# cmd: python3 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py --spec /home/arelyx/cse216-project/invariant-grader-gap/third_party/wonda/data/properties/unreach-call.prp --architecture 32bit --file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua__68i_g3z/prog.c --full-output --witness-dir /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua__68i_g3z --witness-name w
+# decision FALSE seconds 27.31
+B.
+ * CACSL2BoogieTranslator took 201.44ms. Allocated memory is still 83.9MB. Free memory was 60.0MB in the beginning and 49.7MB in the end (delta: 10.3MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Boogie Procedure Inliner took 26.83ms. Allocated memory is still 83.9MB. Free memory was 49.7MB in the beginning and 48.6MB in the end (delta: 1.1MB). There was no memory consumed. Max. memory is 16.1GB.
+ * Boogie Preprocessor took 25.61ms. Allocated memory is still 83.9MB. Free memory was 48.6MB in the beginning and 47.6MB in the end (delta: 953.4kB). There was no memory consumed. Max. memory is 16.1GB.
+ * RCFGBuilder took 578.54ms. Allocated memory is still 83.9MB. Free memory was 47.6MB in the beginning and 38.9MB in the end (delta: 8.7MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * TraceAbstraction took 16548.95ms. Allocated memory was 83.9MB in the beginning and 117.4MB in the end (delta: 33.6MB). Free memory was 38.4MB in the beginning and 33.9MB in the end (delta: 4.6MB). Peak memory consumption was 37.7MB. Max. memory is 16.1GB.
+ * Witness Printer took 327.13ms. Allocated memory is still 117.4MB. Free memory was 33.9MB in the beginning and 80.2MB in the end (delta: -46.3MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Results from de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction:
+  - StatisticsResult: ErrorAutomatonStatistics
+    NumberErrorTraces: 0, NumberStatementsAllTraces: 0, NumberRelevantStatements: 0, 0.0s ErrorAutomatonConstructionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - CounterExampleResult [Line: 1]: a call to reach_error is reachable
+    a call to reach_error is reachable
+We found a FailurePath: 
+[L3]               long long __r_prev;
+[L4]               int __r_seen = 0;
+[L5]               int counter = 0;
+       VAL         [__r_prev=0, __r_seen=0, counter=0]
+[L8]               int n;
+[L9]               long long a;
+[L10]              long long s;
+[L11]              long long t;
+[L12]              n = __VERIFIER_nondet_int()
+[L13]              a = 0
+[L14]              s = 1
+[L15]              t = 1
+[L16]              __r_seen = 0
+       VAL         [__r_prev=0, __r_seen=0, a=0, counter=0, n=400, s=1, t=1]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=0, __r_seen=0, a=0, counter=1, n=400, s=1, t=1]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=0, __r_seen=0, counter=1]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=19, __r_seen=1, a=1, counter=1, n=400, s=4, t=3]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=19, __r_seen=1, a=1, counter=2, n=400, s=4, t=3]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=19, __r_seen=1, counter=2]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=18, __r_seen=1, a=2, counter=2, n=400, s=9, t=5]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=18, __r_seen=1, a=2, counter=3, n=400, s=9, t=5]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=18, __r_seen=1, counter=3]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=17, __r_seen=1, a=3, counter=3, n=400, s=16, t=7]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=17, __r_seen=1, a=3, counter=4, n=400, s=16, t=7]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=17, __r_seen=1, counter=4]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=16, __r_seen=1, a=4, counter=4, n=400, s=25, t=9]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=16, __r_seen=1, a=4, counter=5, n=400, s=25, t=9]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=16, __r_seen=1, counter=5]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=15, __r_seen=1, a=5, counter=5, n=400, s=36, t=11]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=15, __r_seen=1, a=5, counter=6, n=400, s=36, t=11]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=15, __r_seen=1, counter=6]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=14, __r_seen=1, a=6, counter=6, n=400, s=49, t=13]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=14, __r_seen=1, a=6, counter=7, n=400, s=49, t=13]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=14, __r_seen=1, counter=7]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=13, __r_seen=1, a=7, counter=7, n=400, s=64, t=15]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=13, __r_seen=1, a=7, counter=8, n=400, s=64, t=15]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=13, __r_seen=1, counter=8]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=12, __r_seen=1, a=8, counter=8, n=400, s=81, t=17]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=12, __r_seen=1, a=8, counter=9, n=400, s=81, t=17]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=12, __r_seen=1, counter=9]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=11, __r_seen=1, a=9, counter=9, n=400, s=100, t=19]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=11, __r_seen=1, a=9, counter=10, n=400, s=100, t=19]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=11, __r_seen=1, counter=10]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=10, __r_seen=1, a=10, counter=10, n=400, s=121, t=21]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=10, __r_seen=1, a=10, counter=11, n=400, s=121, t=21]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=10, __r_seen=1, counter=11]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=9, __r_seen=1, a=11, counter=11, n=400, s=144, t=23]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=9, __r_seen=1, a=11, counter=12, n=400, s=144, t=23]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=9, __r_seen=1, counter=12]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=8, __r_seen=1, a=12, counter=12, n=400, s=169, t=25]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=8, __r_seen=1, a=12, counter=13, n=400, s=169, t=25]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=8, __r_seen=1, counter=13]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=7, __r_seen=1, a=13, counter=13, n=400, s=196, t=27]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=7, __r_seen=1, a=13, counter=14, n=400, s=196, t=27]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=7, __r_seen=1, counter=14]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=6, __r_seen=1, a=14, counter=14, n=400, s=225, t=29]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=6, __r_seen=1, a=14, counter=15, n=400, s=225, t=29]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=6, __r_seen=1, counter=15]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=5, __r_seen=1, a=15, counter=15, n=400, s=256, t=31]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=5, __r_seen=1, a=15, counter=16, n=400, s=256, t=31]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=5, __r_seen=1, counter=16]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=4, __r_seen=1, a=16, counter=16, n=400, s=289, t=33]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=4, __r_seen=1, a=16, counter=17, n=400, s=289, t=33]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=4, __r_seen=1, counter=17]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=3, __r_seen=1, a=17, counter=17, n=400, s=324, t=35]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=3, __r_seen=1, a=17, counter=18, n=400, s=324, t=35]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=3, __r_seen=1, counter=18]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=2, __r_seen=1, a=18, counter=18, n=400, s=361, t=37]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=2, __r_seen=1, a=18, counter=19, n=400, s=361, t=37]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=2, __r_seen=1, counter=19]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=1, __r_seen=1, a=19, counter=19, n=400, s=400, t=39]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=1, __r_seen=1, a=19, counter=20, n=400, s=400, t=39]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=1, __r_seen=1, counter=20]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]  COND FALSE  !(!(s <= n))
+[L29]              a = a + 1
+[L30]              t = t + 2
+[L31]              s = s + t
+       VAL         [__r_prev=0, __r_seen=1, a=20, counter=20, n=400, s=441, t=41]
+[L17]  EXPR        counter++
+       VAL         [__r_prev=0, __r_seen=1, a=20, counter=21, n=400, s=441, t=41]
+[L17]  COND TRUE   (counter++) < 50
+[L20]              long long __r = (20 - counter);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND TRUE   !(cond)
+       VAL         [__r_prev=0, __r_seen=1, counter=21]
+[L1]               reach_error()
+       VAL         [__r_prev=0, __r_seen=1, counter=21]
+
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 14 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 16.4s, OverallIterations: 5, TraceHistogramMax: 21, PathProgramHistogramMax: 4, EmptinessCheckTime: 0.0s, AutomataDifference: 5.5s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 167 SdHoareTripleChecker+Valid, 0.8s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 167 mSDsluCounter, 246 SdHoareTripleChecker+Invalid, 0.7s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 210 mSDsCounter, 35 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 296 IncrementalHoareTripleChecker+Invalid, 331 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 35 mSolverCounterUnsat, 36 mSDtfsCounter, 296 mSolverCounterSat, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 366 GetRequests, 188 SyntacticMatches, 4 SemanticMatches, 174 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 4594 ImplicationChecksByTransitivity, 6.7s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=128occurred in iteration=4, InterpolantAutomatonStates: 141, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.1s AutomataMinimizationTime, 4 MinimizatonAttempts, 4 StatesRemovedByMinimization, 4 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.2s SsaConstructionTime, 0.9s SatisfiabilityAnalysisTime, 8.1s InterpolantComputationTime, 356 NumberOfCodeBlocks, 356 NumberOfCodeBlocksAsserted, 31 NumberOfCheckSat, 330 ConstructedInterpolants, 0 QuantifiedInterpolants, 1311 SizeOfPredicates, 33 NumberOfNonLiveVariables, 441 ConjunctsInSsa, 69 ConjunctsInUnsatCore, 10 InterpolantComputations, 1 PerfectInterpolantSequences, 0/1098 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+RESULT: Ultimate proved your program to be incorrect!
+[2026-11-23 17:26:17,814 INFO  L540       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Forceful destruction successful, exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Writing human readable error path to file UltimateCounterExample.errorpath
+Result:
+FALSE

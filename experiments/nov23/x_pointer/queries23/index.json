@@ -1,0 +1,104 @@
+[
+ {
+  "name": "p00",
+  "instance": "dll-queue-1_4.c::INVARIANT_MARKER_1",
+  "invariant": "0 < head",
+  "count": 1
+ },
+ {
+  "name": "p01",
+  "instance": "dll-queue-1_4.c::INVARIANT_MARKER_2",
+  "invariant": "0 < head",
+  "count": 3
+ },
+ {
+  "name": "p02",
+  "instance": "dll-queue-1_4.c::INVARIANT_MARKER_3",
+  "invariant": "0 < head",
+  "count": 1
+ },
+ {
+  "name": "p03",
+  "instance": "dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3",
+  "invariant": "0 <= list",
+  "count": 1
+ },
+ {
+  "name": "p04",
+  "instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1",
+  "invariant": "0 < x",
+  "count": 2
+ },
+ {
+  "name": "p05",
+  "instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1",
+  "invariant": "0 <= x",
+  "count": 1
+ },
+ {
+  "name": "p06",
+  "instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4",
+  "invariant": "0 < x",
+  "count": 2
+ },
+ {
+  "name": "p07",
+  "instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4",
+  "invariant": "0 < x || x == NULL",
+  "count": 1
+ },
+ {
+  "name": "p08",
+  "instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5",
+  "invariant": "0 < x || x == NULL",
+  "count": 1
+ },
+ {
+  "name": "p09",
+  "instance": "sll-01-1_8.c::INVARIANT_MARKER_1",
+  "invariant": "0 < end",
+  "count": 1
+ },
+ {
+  "name": "p10",
+  "instance": "sll-01-2_9.c::INVARIANT_MARKER_1",
+  "invariant": "0 < end",
+  "count": 1
+ },
+ {
+  "name": "p11",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_1",
+  "invariant": "0 < bcki",
+  "count": 3
+ },
+ {
+  "name": "p12",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_2",
+  "invariant": "0 < bcki",
+  "count": 1
+ },
+ {
+  "name": "p13",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_2",
+  "invariant": "0 <= bcki",
+  "count": 1
+ },
+ {
+  "name": "p14",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_2",
+  "invariant": "0 <= bcki && 0 <= item",
+  "count": 1
+ },
+ {
+  "name": "p15",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_4",
+  "invariant": "0 < bcki",
+  "count": 1
+ },
+ {
+  "name": "p16",
+  "instance": "sll-buckets-2_3.c::INVARIANT_MARKER_5",
+  "invariant": "0 <= bcki",
+  "count": 1
+ }
+]

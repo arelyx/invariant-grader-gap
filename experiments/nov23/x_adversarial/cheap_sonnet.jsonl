@@ -1,0 +1,903 @@
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.26, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.66, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.66, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 2.4, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.69, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.89, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 2.98, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 2.98, "tail": ""}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:condmf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.4, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.4, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.96, "tail": ""}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.96, "tail": ""}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 3.12, "tail": ""}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 3.12, "tail": ""}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 23.4, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 23.4, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 22.74, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 22.74, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.64, "tail": ""}
+{"cid": "adv-sonnet:hard2_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.75, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.77, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.77, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.9, "tail": ""}
+{"cid": "adv-sonnet:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.73, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 3.75, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 19.97, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 19.97, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.3, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.25, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.25, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.21, "tail": ""}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.21, "tail": ""}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.91, "tail": ""}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.91, "tail": ""}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.57, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.57, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.09, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.09, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.02, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.01, "tail": ""}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.04, "tail": ""}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.04, "tail": ""}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.96, "tail": ""}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.96, "tail": ""}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 1.53, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.84, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.17, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.49, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.4, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.78, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.78, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.87, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.87, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.09, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.09, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.44, "tail": ""}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.44, "tail": ""}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.13, "tail": ""}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.13, "tail": ""}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.11, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.11, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.08, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.19, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 5.12, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 5.12, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.19, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.59, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.59, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.65, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.35, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.34, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.34, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.61, "tail": ""}
+{"cid": "adv-sonnet:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.16, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.16, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.09, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.09, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.85, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.77, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.77, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.19, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.87, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.91, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.0, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.66, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.66, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 1.48, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 1.48, "tail": ""}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:modnf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.07, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.96, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.28, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.35, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.17, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.18, "tail": ""}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.18, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.17, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.72, "tail": ""}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.72, "tail": ""}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.1, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.07, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.07, "tail": ""}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.02, "tail": ""}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.02, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.88, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.88, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.0, "tail": ""}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.0, "tail": ""}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.1, "tail": ""}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.1, "tail": ""}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.87, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.72, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.69, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.69, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.0, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.0, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.65, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:poly1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.24, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 3.07, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.65, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.13, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.09, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.45, "tail": ""}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.45, "tail": ""}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.69, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.12, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "ACCEPT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.5, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "ACCEPT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-sonnet:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 1.63, "tail": ""}
+{"cid": "adv-sonnet:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "REJECT", "seconds": 13.21, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.14, "tail": ""}
+{"cid": "adv-sonnet:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.08, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.2, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.16, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.16, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 1.07, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 1.07, "tail": ""}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.89, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.89, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.47, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 13.08, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.45, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.45, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.72, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.89, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.89, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 8.25, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 8.25, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.37, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 9.09, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 8.93, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 8.93, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.29, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.91, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.65, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.68, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 8.6, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.72, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 1.4, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.89, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 3.67, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 1.87, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.86, "tail": ""}
+{"cid": "adv-sonnet:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.83, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.83, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.99, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.99, "tail": ""}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.88, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.05, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.05, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.44, "tail": ""}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.91, "tail": ""}
+{"cid": "adv-sonnet:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 13.47, "tail": ""}
+{"cid": "adv-sonnet:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.04, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.04, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.6, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 2.86, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 2.86, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 2.7, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 2.7, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.5, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.5, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.6, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.6, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "REJECT", "seconds": 4.16, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 20, "verdict": "REJECT", "seconds": 4.16, "tail": ""}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.74, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.74, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 8.67, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 8.67, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 9.08, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 9.08, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.95, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.95, "tail": ""}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.85, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 2.32, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 11.54, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 11.54, "tail": ""}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.95, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 2.2, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 2.2, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.75, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 6.46, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 6.46, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 4.78, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.76, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.76, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.71, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.65, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 4.05, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 4.05, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 7.83, "tail": ""}
+{"cid": "adv-sonnet:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.44, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.44, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.29, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 4.84, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 3.11, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 3.11, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.14, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.83, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.78, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.78, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.84, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.84, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.45, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 3.03, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 3.03, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.13, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 9.15, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.21, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 5.39, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.1, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.45, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "REJECT", "seconds": 2.5, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.13, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 2.5, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 4.62, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.88, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.88, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 5.37, "tail": ""}
+{"cid": "adv-sonnet:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.46, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 13.85, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-sonnet:ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.29, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.29, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.07, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.19, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.19, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 1.46, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.69, "tail": ""}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 12.14, "tail": ""}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 12.14, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 10.08, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.59, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.21, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.78, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.43, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 28.58, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 28.58, "tail": ""}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 2.02, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 2.02, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.32, "tail": ""}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.32, "tail": ""}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 31.73, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.22, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.97, "tail": ""}
+{"cid": "adv-sonnet:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.72, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 8.54, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 8.54, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 1.62, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 11.63, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 5.5, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 7.76, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 7.76, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 27.85, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 6.46, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 11.87, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 17.46, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.14, "tail": ""}
+{"cid": "adv-sonnet:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 3.54, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 3.54, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.18, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.13, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.07, "tail": ""}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.04, "tail": ""}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-sonnet:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.2, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.2, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.17, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.15, "tail": ""}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.09, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.15, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 6.87, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.16, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.14, "tail": ""}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.14, "tail": ""}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 4.8, "tail": ""}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 4.8, "tail": ""}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 2.86, "tail": ""}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 1.31, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.41, "tail": ""}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.41, "tail": ""}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 20.64, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 25.68, "tail": ""}
+{"cid": "adv-sonnet:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-sonnet:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.79, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.5, "tail": ""}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.99, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.99, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.94, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.94, "tail": ""}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-sonnet:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.14, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.14, "tail": ""}
+{"cid": "adv-sonnet:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}

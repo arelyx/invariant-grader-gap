@@ -1,0 +1,13 @@
+answers: 2896 of 2896 | loops: 362 of 362 | usable (valid): 2875
+ESBMC: usable answers with a row at all six bounds: 2020 of 2875
+  bound 1: {'REJECT': 1248, 'ACCEPT': 1462, 'ERROR': 150, 'TIMEOUT': 15}
+  bound 2: {'REJECT': 1757, 'ACCEPT': 946, 'ERROR': 150, 'TIMEOUT': 22}
+  bound 5: {'REJECT': 1835, 'ACCEPT': 838, 'ERROR': 150, 'TIMEOUT': 52}
+  bound 10: {'REJECT': 1836, 'ACCEPT': 811, 'ERROR': 150, 'TIMEOUT': 78}
+  bound 20: {'REJECT': 1836, 'TIMEOUT': 87, 'ACCEPT': 91, 'ERROR': 8, 'not run': 853}
+  bound 50: {'REJECT': 1836, 'TIMEOUT': 121, 'ACCEPT': 55, 'ERROR': 8, 'not run': 855}
+UAutomizer on the 811 answers accepted at bound 10: {'TRUE': 642, 'ERROR': 18, 'TIMEOUT': 41, 'FALSE': 1, 'not run': 109} | decided (TRUE or FALSE): 643
+UAutomizer on the other 2064 usable answers: {'not run': 2064}
+wrong (UAutomizer FALSE) so far: 1 | accepted at each bound: {1: 1, 2: 1, 5: 1, 10: 1, 20: 0, 50: 0}
+wrong and accepted at bound 10: 1 answers, 1 distinct
+  x1 AAAA?? sll-buckets-2_3.c::INVARIANT_MARKER_4 | 0 <= bcki

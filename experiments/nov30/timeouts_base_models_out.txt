@@ -1,0 +1,8 @@
+llama32_1b_f16 | nonlinear: proved 120 | no answer at bound 10: 21 (17.5%) | other verdicts: {'ACCEPT': 97, 'REJECT': 2}
+llama32_1b_f16 | linear: proved 115 | no answer at bound 10: 4 (3.5%) | other verdicts: {'ACCEPT': 109, 'REJECT': 2}
+qwen25coder15_f16 | nonlinear: proved 302 | no answer at bound 10: 51 (16.9%) | other verdicts: {'ACCEPT': 251}
+qwen25coder15_f16 | linear: proved 447 | no answer at bound 10: 5 (1.1%) | other verdicts: {'ACCEPT': 439, 'REJECT': 3}
+qwen3_17b_f16 | nonlinear: proved 311 | no answer at bound 10: 78 (25.1%) | other verdicts: {'ACCEPT': 233}
+qwen3_17b_f16 | linear: proved 335 | no answer at bound 10: 8 (2.4%) | other verdicts: {'ACCEPT': 318, 'REJECT': 9}
+three base models | nonlinear: proved 733 | no answer at bound 10: 150 (20.5%)
+three base models | linear: proved 897 | no answer at bound 10: 17 (1.9%)

@@ -1,0 +1,5 @@
+loops per cap: {1: 13, 'none': 259, 10: 22, 20: 9, 50: 11, 2: 13, 5: 29, 100: 6}
+wrong invariants: 2016
+no cap     accepted at bound 10: 27 of 1408
+cap <= 10  accepted at bound 10: 0 of 468
+cap > 10   accepted at bound 10: 0 of 140

@@ -1,0 +1,18 @@
+== per distinct (loop, invariant) ==
+all (n=1713): 1: 1134, 2: 483, 3: 71, 4: 2, 5: 1, 21-50: 4, never (accepted at 50): 7, no answer at 50: 11
+capped loops (n=530): 1: 400, 2: 117, 3: 11, 4: 1, no answer at 50: 1
+uncapped loops (n=1183): 1: 734, 2: 366, 3: 60, 4: 1, 5: 1, 21-50: 4, never (accepted at 50): 7, no answer at 50: 10
+== per sampled candidate ==
+all (n=2016): 1: 1278, 2: 618, 3: 89, 4: 2, 5: 1, 21-50: 4, never (accepted at 50): 10, no answer at 50: 14
+capped loops (n=608): 1: 438, 2: 155, 3: 13, 4: 1, no answer at 50: 1
+uncapped loops (n=1408): 1: 840, 2: 463, 3: 76, 4: 1, 5: 1, 21-50: 4, never (accepted at 50): 10, no answer at 50: 13
+model Qwen/Qwen3-0.6B (n=210): 1: 146, 2: 62, 3: 1, 21-50: 1
+model Qwen/Qwen3-1.7B (n=225): 1: 175, 2: 47, 3: 3
+model Qwen/Qwen3-4B-Instruct-2507 (n=210): 1: 151, 2: 47, 3: 11, 5: 1
+model idopinto/Wonda-Qwen3-4B-Instruct-2507-V2-gt2-e2 (n=1371): 1: 806, 2: 462, 3: 74, 4: 2, 21-50: 3, never (accepted at 50): 10, no answer at 50: 14
+== exact smallest bound above 2, per distinct pair ==
+[(3, 71), (4, 2), (5, 1), (21, 4)]
+  21 nested_delay_notd2_1.c::INVARIANT_MARKER_1 'st == 0' 1 samples
+  21 nested_delay_notd2_1.c::INVARIANT_MARKER_1 '(c == 0 && a == 0 && b == 0) || (c == 1 && a == 1 && b == 1) || (c == 2 && a == 2 && b == 2) || (c == 3 && a == 3 && b == 3) || (c == 4 && a == 4 && b == 4) || (c == 5 && a == 5 && b == 5) || (c == 6 && a == 6 && b == 6) || (c == 7 && a == 7 && b == 7) || (c == 8 && a == 8 && b == 8) || (c == 9 && a == 9 && b == 9) || (c == 10 && a == 10 && b == 10) || (c == 11 && a == 11 && b == 11) || (c == 12 && a == 12 && b == 12) || (c == 13 && a == 13 && b == 13) || (c == 14 && a == 14 && b == 14) || (c == 15 && a == 15 && b == 15) || (c == 16 && a == 16 && b == 16) || (c == 17 && a == 17 && b == 17) || (c == 18 && a == 18 && b == 18) || (c == 19 && a == 19 && b == 19) || (c == 20 && a == 20 && b == 20)' 1 samples
+  21 nested_delay_notd2_1.c::INVARIANT_MARKER_1 'a % 2 == 0 && b % 2 == 0' 1 samples
+  21 nested_delay_notd2_1.c::INVARIANT_MARKER_1 '0 <= c && c < SIZE' 1 samples

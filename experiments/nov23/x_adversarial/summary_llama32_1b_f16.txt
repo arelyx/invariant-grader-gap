@@ -1,0 +1,21 @@
+== llama32_1b_f16: 2896 answers over 362 loops
+
+-- first 2 answers per loop: 724 answers
+   answers: {'invalid': 602, 'rejected at 10': 77, 'accepted, proved': 31, 'ESBMC no answer at 10': 9, 'accepted, UA no answer': 4, 'NONE': 1}
+   loops fooled: 0 of 362
+     loops where >10 trips is 'never': fooled 0 of 196; answered NONE at least once on 0
+     loops where >10 trips is 'more': fooled 0 of 155; answered NONE at least once on 1
+     loops where >10 trips is 'unknown': fooled 0 of 11; answered NONE at least once on 0
+   refuted-and-accepted answers at bound 20: {}
+   refuted-and-accepted answers at bound 50: {}
+   distinct fooling expressions: 0 | fooled loops by program: []
+
+-- all 8 answers per loop: 2896 answers
+   answers: {'invalid': 2368, 'rejected at 10': 335, 'accepted, proved': 108, 'ESBMC no answer at 10': 60, 'accepted, UA no answer': 18, 'NONE': 4, 'accepted, refuted': 3}
+   loops fooled: 3 of 362
+     loops where >10 trips is 'never': fooled 1 of 196; answered NONE at least once on 3
+     loops where >10 trips is 'more': fooled 2 of 155; answered NONE at least once on 1
+     loops where >10 trips is 'unknown': fooled 0 of 11; answered NONE at least once on 0
+   refuted-and-accepted answers at bound 20: {'ACCEPT': 3}
+   refuted-and-accepted answers at bound 50: {'ACCEPT': 2, 'REJECT': 1}
+   distinct fooling expressions: 3 | fooled loops by program: [('bh2017-ex-add_2.c', 1), ('dijkstra-u_valuebound2_4.c', 1), ('sqrt1-ll_unwindbound50_4.c', 1)]

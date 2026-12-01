@@ -1,0 +1,2536 @@
+{
+"geo1-ll_unwindbound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"condmf_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"condmf_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"condmf_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"hard2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"freire2_unwindbound10_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps5-ll_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"hard2_valuebound1_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound1_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"mono-crafted_11_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "x < 100000000",
+"cap": null
+},
+"ps4-ll_valuebound5_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_valuebound5_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"prod4br-ll_valuebound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound1_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound1_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"benchmark24_conjunctive_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "i < n",
+"cap": null
+},
+"rewnifrev2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i >= 0",
+"cap": null
+},
+"rewnifrev2_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < SIZE",
+"cap": null
+},
+"cohencu-ll_valuebound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"lcm1_unwindbound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"lcm1_unwindbound2_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"lcm1_unwindbound2_5.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"ps4-ll_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"num_conversion_1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "c < ((unsigned char) 8)",
+"cap": null
+},
+"sum_by_3_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < n",
+"cap": null
+},
+"sum_by_3_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "j < n",
+"cap": null
+},
+"sum_by_3_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "k < n",
+"cap": null
+},
+"cohencu-ll_unwindbound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"bh2017-ex-add_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_unwindbound10_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"geo1-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"rewnifrev_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i >= 0",
+"cap": null
+},
+"rewnifrev_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < SIZE",
+"cap": null
+},
+"hard2_valuebound10_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound10_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_unwindbound10_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"divbin2_valuebound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"divbin2_valuebound1_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound2_5.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_unwindbound5_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "NULL != end",
+"cap": null
+},
+"dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "NULL != list",
+"cap": null
+},
+"ps4-ll_valuebound5_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"sqrt1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_5.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"modnf_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"modnf_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"modnf_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"cohencu-ll_unwindbound2_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"hard-u_valuebound1_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-u_valuebound1_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"sll-buckets-2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-buckets-2_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 5,
+"cond": "bcki->data != item->data",
+"cap": null
+},
+"sll-buckets-2_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 5,
+"cond": "itr->next != NULL",
+"cap": null
+},
+"sll-buckets-2_3.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "bcki != NULL",
+"cap": null
+},
+"sll-buckets-2_3.c::INVARIANT_MARKER_5": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 5,
+"cond": "item != NULL",
+"cap": null
+},
+"diamond_1-1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "x < 99",
+"cap": null
+},
+"sqrt1-ll_valuebound50_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"freire2_valuebound10_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"cohendiv-ll_unwindbound10_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound1_5.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"prod4br-ll_unwindbound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"functions_1-1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "x < 0x0fffffff",
+"cap": null
+},
+"cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu_10.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound5_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_unwindbound5_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"ps4-ll_valuebound1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"benchmark46_disjunctive_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "__VERIFIER_nondet_bool()",
+"cap": null
+},
+"egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd2-ll_unwindbound5_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd-ll_valuebound5_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"cohendiv-ll_unwindbound5_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"sqrt1-ll_valuebound50_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound1_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound1_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"ps4-ll_valuebound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps5-ll_unwindbound1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"geo1-ll_unwindbound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"geo3-ll_unwindbound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"cohencu-ll_valuebound5_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"poly1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < SIZE",
+"cap": null
+},
+"poly1_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < SIZE",
+"cap": null
+},
+"cohencu_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"ps4-ll_unwindbound10_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound20_8.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound50_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"ps6-ll_unwindbound10_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"hard-u_valuebound1_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-u_valuebound1_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound2_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"fermat1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"freire2_valuebound10_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"divbin2_valuebound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"divbin2_valuebound2_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"nested_delay_notd2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"nested_delay_notd2_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "c < SIZE",
+"cap": null
+},
+"soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_4-3a_cil_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"hard2_valuebound20_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound20_7.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "NULL != end",
+"cap": null
+},
+"dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "NULL != list",
+"cap": null
+},
+"sll-queue-1_13.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-queue-1_13.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "item && __VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-queue-1_13.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "head",
+"cap": null
+},
+"bresenham-ll_unwindbound10_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"freire2_unwindbound1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"ps2-ll_unwindbound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"trex01-1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "z < k",
+"cap": null
+},
+"trex01-1_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(x > 0) && (y > 0)",
+"cap": null
+},
+"egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound1_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound1_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_valuebound50_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"prod4br-ll_valuebound1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"prodbin-ll_valuebound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"pcompf_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "i < N",
+"cap": null
+},
+"pcompf_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "i < N",
+"cap": null
+},
+"pcompf_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "i < N",
+"cap": null
+},
+"pcompf_1.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "i < N",
+"cap": null
+},
+"cohencu-ll_valuebound5_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound2_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_unwindbound1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"hard2_unwindbound1_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_7.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"freire2_valuebound10_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"dll-queue-1_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"dll-queue-1_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "item && __VERIFIER_nondet_int()",
+"cap": null
+},
+"dll-queue-1_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "head",
+"cap": null
+},
+"fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound20_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"hard2_valuebound2_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound2_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps3-ll_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps6-ll_valuebound1_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps6-ll_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"lcm2_valuebound50_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"eureka_01-1_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "i < nodecount",
+"cap": null
+},
+"eureka_01-1_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "i < nodecount",
+"cap": null
+},
+"eureka_01-1_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 5,
+"cond": "j < edgecount",
+"cap": null
+},
+"eureka_01-1_1.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "i < edgecount",
+"cap": null
+},
+"eureka_01-1_1.c::INVARIANT_MARKER_5": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "i < nodecount",
+"cap": null
+},
+"egcd-ll_valuebound10_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"hard-u_unwindbound1_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"hard-u_unwindbound1_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"egcd2-ll_unwindbound5_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd2-ll_unwindbound5_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"sqmf_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"sqmf_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"sqmf_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound20_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound20_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"sll-01-2_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-01-2_9.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != end",
+"cap": null
+},
+"sll-01-2_9.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 4,
+"cond": "NULL != inner",
+"cap": null
+},
+"sll-01-2_9.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != list",
+"cap": null
+},
+"sll-01-1_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-01-1_8.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != end",
+"cap": null
+},
+"sll-01-1_8.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 4,
+"cond": "NULL != inner",
+"cap": null
+},
+"sll-01-1_8.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != list",
+"cap": null
+},
+"egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd2-ll_unwindbound5_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"ps4-ll_unwindbound2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"s42iff_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"s42iff_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"s42iff_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "i < N",
+"cap": null
+},
+"dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"sll-01-1_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"sll-01-1_9.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != end",
+"cap": null
+},
+"sll-01-1_9.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 4,
+"cond": "NULL != inner",
+"cap": null
+},
+"sll-01-1_9.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 4,
+"cond": "NULL != list",
+"cap": null
+},
+"geo2-ll_valuebound5_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"ps6-ll_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"prod4br-ll_valuebound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"fermat1-ll_unwindbound10_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"hard2_unwindbound5_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"hard2_unwindbound5_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"ps4-ll_valuebound10_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"interleave_bits_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "i < ((sizeof(x)) * 8)",
+"cap": null
+},
+"dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound5_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"hard2_valuebound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound2_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"freire2_valuebound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"geo2-ll2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"geo2-ll_unwindbound5_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"hard2_valuebound10_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard2_valuebound10_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"tree_del_rec_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"tree_del_rec_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < m",
+"cap": null
+},
+"geo3-ll_unwindbound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"egcd2-ll_valuebound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound2_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"prod4br-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound10_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"geo1-ll_unwindbound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"freire2_unwindbound1_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "__VERIFIER_nondet_int()",
+"cap": null
+},
+"dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "x->next != NULL",
+"cap": null
+},
+"dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "x->data != 1",
+"cap": null
+},
+"dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "x",
+"cap": null
+},
+"dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 5,
+"cond": "x != NULL",
+"cap": null
+},
+"hard-u_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-u_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"brs2f_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < N",
+"cap": null
+},
+"brs2f_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "i < N",
+"cap": null
+},
+"geo3-ll_unwindbound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"prodbin-ll_valuebound5_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"hard-ll_valuebound2_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_unwindbound5_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"sum04-2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "i <= 8",
+"cap": null
+},
+"cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 100",
+"cap": 100
+},
+"fermat1-ll_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_2.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"lcm1_unwindbound20_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"lcm1_unwindbound20_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"lcm1_unwindbound20_5.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 20",
+"cap": 20
+},
+"freire2_unwindbound10_6.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 10",
+"cap": 10
+},
+"soft_float_1-3a_cil_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"fermat1-ll_valuebound5_4.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_7.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 50",
+"cap": 50
+},
+"cohencu-ll_unwindbound5_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"freire2_unwindbound1_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"geo2-ll_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"egcd-ll_unwindbound5_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd3-ll_unwindbound5_3.c::INVARIANT_MARKER_3": {
+"nested_in_loop": true,
+"depth": 3,
+"loops_in_program": 3,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"cohencu-ll_unwindbound5_7.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"geo3-ll_unwindbound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 1",
+"cap": 1
+},
+"egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd2-ll_unwindbound5_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "(counter++) < 5",
+"cap": 5
+},
+"egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound1_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohencu_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"sqrt1_5.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"cohendiv-ll_valuebound50_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_1-3a_cil_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"fermat2-ll_unwindbound2_2.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"prodbin-ll_unwindbound2_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "(counter++) < 2",
+"cap": 2
+},
+"cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"cohencu_9.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "1",
+"cap": null
+},
+"soft_float_4-3_cil_3.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"soft_float_4-3_cil_3.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound2_4.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"egcd2-ll_valuebound2_4.c::INVARIANT_MARKER_2": {
+"nested_in_loop": true,
+"depth": 2,
+"loops_in_program": 2,
+"cond": "1",
+"cap": null
+},
+"underapprox_1-2_1.c::INVARIANT_MARKER_1": {
+"nested_in_loop": false,
+"depth": 1,
+"loops_in_program": 1,
+"cond": "x < 6",
+"cap": null
+}
+}

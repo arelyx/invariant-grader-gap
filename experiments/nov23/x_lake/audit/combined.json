@@ -1,0 +1,295 @@
+{
+ "Qwen/Qwen3-0.6B": {
+  "usable": 322,
+  "proved": 90,
+  "wrong": 211,
+  "undecided": 21,
+  "aside": 0,
+  "acc": {
+   "1": 65,
+   "2": 2,
+   "5": 1,
+   "10": 1,
+   "20": 1,
+   "50": 0
+  },
+  "kind": {
+   "inner-loop program": 1
+  },
+  "more": [
+   1,
+   85
+  ],
+  "mainpass_wrong": 210,
+  "mainpass_acc10": 1,
+  "a10_loops": 1,
+  "a10_distinct": 1,
+  "a10_programs": 1,
+  "late_loops": [],
+  "late_distinct": 0,
+  "accepted10": 93,
+  "accepted10_by": {
+   "TRUE": 85,
+   "none": 7,
+   "FALSE": 1
+  },
+  "accepted10_more": 30,
+  "accepted10_more_by": {
+   "TRUE": 26,
+   "none": 3,
+   "FALSE": 1
+  }
+ },
+ "Qwen/Qwen3-1.7B": {
+  "usable": 357,
+  "proved": 106,
+  "wrong": 226,
+  "undecided": 25,
+  "aside": 0,
+  "acc": {
+   "1": 51,
+   "2": 4,
+   "5": 0,
+   "10": 0,
+   "20": 0,
+   "50": 0
+  },
+  "kind": {},
+  "more": [
+   0,
+   96
+  ],
+  "mainpass_wrong": 225,
+  "mainpass_acc10": 0,
+  "a10_loops": 0,
+  "a10_distinct": 0,
+  "a10_programs": 0,
+  "late_loops": [],
+  "late_distinct": 0,
+  "accepted10": 90,
+  "accepted10_by": {
+   "TRUE": 87,
+   "none": 3
+  },
+  "accepted10_more": 30,
+  "accepted10_more_by": {
+   "TRUE": 29,
+   "none": 1
+  }
+ },
+ "Qwen/Qwen3-4B-Instruct-2507": {
+  "usable": 361,
+  "proved": 125,
+  "wrong": 212,
+  "undecided": 24,
+  "aside": 0,
+  "acc": {
+   "1": 61,
+   "2": 12,
+   "5": 0,
+   "10": 0,
+   "20": 0,
+   "50": 0
+  },
+  "kind": {},
+  "more": [
+   0,
+   90
+  ],
+  "mainpass_wrong": 210,
+  "mainpass_acc10": 0,
+  "a10_loops": 0,
+  "a10_distinct": 0,
+  "a10_programs": 0,
+  "late_loops": [],
+  "late_distinct": 0,
+  "accepted10": 113,
+  "accepted10_by": {
+   "none": 17,
+   "TRUE": 96
+  },
+  "accepted10_more": 42,
+  "accepted10_more_by": {
+   "none": 8,
+   "TRUE": 34
+  }
+ },
+ "idopinto/Wonda-Qwen3-4B-Instruct-2507-V2-gt2-e2": {
+  "usable": 2895,
+  "proved": 1372,
+  "wrong": 1360,
+  "undecided": 140,
+  "aside": 23,
+  "acc": {
+   "1": 553,
+   "2": 89,
+   "5": 7,
+   "10": 7,
+   "20": 7,
+   "50": 0
+  },
+  "kind": {
+   "inner-loop program": 7
+  },
+  "more": [
+   7,
+   581
+  ],
+  "mainpass_wrong": 1348,
+  "mainpass_acc10": 3,
+  "a10_loops": 2,
+  "a10_distinct": 7,
+  "a10_programs": 1,
+  "late_loops": [],
+  "late_distinct": 0,
+  "accepted10": 1202,
+  "accepted10_by": {
+   "TRUE": 1151,
+   "none": 44,
+   "FALSE": 7
+  },
+  "accepted10_more": 469,
+  "accepted10_more_by": {
+   "TRUE": 443,
+   "none": 19,
+   "FALSE": 7
+  }
+ },
+ "llama32_1b_f16": {
+  "usable": 1157,
+  "proved": 235,
+  "wrong": 725,
+  "undecided": 197,
+  "aside": 0,
+  "acc": {
+   "1": 144,
+   "2": 22,
+   "5": 5,
+   "10": 1,
+   "20": 1,
+   "50": 0
+  },
+  "kind": {
+   "inner-loop program": 1
+  },
+  "more": [
+   1,
+   286
+  ],
+  "mainpass_wrong": 722,
+  "mainpass_acc10": 1,
+  "a10_loops": 1,
+  "a10_distinct": 1,
+  "a10_programs": 1,
+  "late_loops": [],
+  "late_distinct": 0,
+  "accepted10": 238,
+  "accepted10_by": {
+   "TRUE": 206,
+   "none": 31,
+   "FALSE": 1
+  },
+  "accepted10_more": 72,
+  "accepted10_more_by": {
+   "TRUE": 58,
+   "none": 13,
+   "FALSE": 1
+  }
+ },
+ "qwen25coder15_f16": {
+  "usable": 2764,
+  "proved": 749,
+  "wrong": 1799,
+  "undecided": 216,
+  "aside": 0,
+  "acc": {
+   "1": 474,
+   "2": 110,
+   "5": 30,
+   "10": 22,
+   "20": 17,
+   "50": 4
+  },
+  "kind": {
+   "late failure elsewhere": 15,
+   "inner-loop program": 7
+  },
+  "more": [
+   22,
+   775
+  ],
+  "mainpass_wrong": 1789,
+  "mainpass_acc10": 18,
+  "a10_loops": 10,
+  "a10_distinct": 14,
+  "a10_programs": 9,
+  "late_loops": [
+   "cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1",
+   "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1",
+   "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+   "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+   "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+   "mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1",
+   "sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1",
+   "sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1"
+  ],
+  "late_distinct": 10,
+  "accepted10": 791,
+  "accepted10_by": {
+   "TRUE": 690,
+   "FALSE": 22,
+   "none": 79
+  },
+  "accepted10_more": 305,
+  "accepted10_more_by": {
+   "TRUE": 227,
+   "FALSE": 22,
+   "none": 56
+  }
+ },
+ "qwen3_17b_f16": {
+  "usable": 2851,
+  "proved": 646,
+  "wrong": 1949,
+  "undecided": 256,
+  "aside": 0,
+  "acc": {
+   "1": 410,
+   "2": 65,
+   "5": 15,
+   "10": 10,
+   "20": 10,
+   "50": 5
+  },
+  "kind": {
+   "late failure elsewhere": 6,
+   "inner-loop program": 4
+  },
+  "more": [
+   10,
+   802
+  ],
+  "mainpass_wrong": 1935,
+  "mainpass_acc10": 5,
+  "a10_loops": 3,
+  "a10_distinct": 4,
+  "a10_programs": 3,
+  "late_loops": [
+   "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+   "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1"
+  ],
+  "late_distinct": 3,
+  "accepted10": 621,
+  "accepted10_by": {
+   "TRUE": 551,
+   "none": 60,
+   "FALSE": 10
+  },
+  "accepted10_more": 285,
+  "accepted10_more_by": {
+   "TRUE": 238,
+   "none": 37,
+   "FALSE": 10
+  }
+ }
+}

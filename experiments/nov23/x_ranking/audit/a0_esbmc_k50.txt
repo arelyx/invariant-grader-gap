@@ -1,0 +1,665 @@
+# cmd: /home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c --unwind 50 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+# verdict REJECT seconds 0.32
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.227s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 11   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 12   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 13   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 14   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 15   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 16   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 17   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 18   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 19   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 20   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 21   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 22   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 23   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 24   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 25   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 26   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 27   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 28   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 29   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 30   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 31   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 32   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 33   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 34   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 35   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 36   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 37   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 38   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 39   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 40   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 41   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 42   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 43   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 44   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 45   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 46   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 47   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 48   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Unwinding loop 3 iteration 49   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Not unwinding loop 3 iteration 50   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 13 column 3 function main
+Symex completed in: 0.012s (1208 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 622 assignments)
+Generated 49 VCC(s), 49 remaining after simplification (586 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.022s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 2 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 3 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 2 (00000000 00000000 00000000 00000010)
+
+State 4 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 5 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 6 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 3 (00000000 00000000 00000000 00000011)
+
+State 7 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 8 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 9 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 4 (00000000 00000000 00000000 00000100)
+
+State 10 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 56 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111000)
+
+State 11 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 56 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111000)
+
+State 12 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 5 (00000000 00000000 00000000 00000101)
+
+State 13 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 55 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110111)
+
+State 14 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 55 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110111)
+
+State 15 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 6 (00000000 00000000 00000000 00000110)
+
+State 16 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 54 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110110)
+
+State 17 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 54 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110110)
+
+State 18 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 7 (00000000 00000000 00000000 00000111)
+
+State 19 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 53 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110101)
+
+State 20 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 53 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110101)
+
+State 21 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 8 (00000000 00000000 00000000 00001000)
+
+State 22 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 52 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110100)
+
+State 23 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 52 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110100)
+
+State 24 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 9 (00000000 00000000 00000000 00001001)
+
+State 25 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 51 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110011)
+
+State 26 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 51 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110011)
+
+State 27 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 10 (00000000 00000000 00000000 00001010)
+
+State 28 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 50 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110010)
+
+State 29 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 50 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110010)
+
+State 30 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 11 (00000000 00000000 00000000 00001011)
+
+State 31 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 49 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110001)
+
+State 32 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 49 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110001)
+
+State 33 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 12 (00000000 00000000 00000000 00001100)
+
+State 34 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 48 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110000)
+
+State 35 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 48 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110000)
+
+State 36 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 13 (00000000 00000000 00000000 00001101)
+
+State 37 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 47 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101111)
+
+State 38 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 47 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101111)
+
+State 39 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 14 (00000000 00000000 00000000 00001110)
+
+State 40 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 46 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101110)
+
+State 41 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 46 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101110)
+
+State 42 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 15 (00000000 00000000 00000000 00001111)
+
+State 43 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 45 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101101)
+
+State 44 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 45 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101101)
+
+State 45 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 16 (00000000 00000000 00000000 00010000)
+
+State 46 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 44 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101100)
+
+State 47 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 44 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101100)
+
+State 48 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 17 (00000000 00000000 00000000 00010001)
+
+State 49 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 43 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101011)
+
+State 50 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 43 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101011)
+
+State 51 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 18 (00000000 00000000 00000000 00010010)
+
+State 52 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 42 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101010)
+
+State 53 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 42 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101010)
+
+State 54 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 19 (00000000 00000000 00000000 00010011)
+
+State 55 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 41 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101001)
+
+State 56 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 41 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101001)
+
+State 57 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 20 (00000000 00000000 00000000 00010100)
+
+State 58 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 40 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101000)
+
+State 59 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 40 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101000)
+
+State 60 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 21 (00000000 00000000 00000000 00010101)
+
+State 61 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 39 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100111)
+
+State 62 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 39 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100111)
+
+State 63 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 22 (00000000 00000000 00000000 00010110)
+
+State 64 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 38 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100110)
+
+State 65 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 38 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100110)
+
+State 66 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 23 (00000000 00000000 00000000 00010111)
+
+State 67 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 37 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100101)
+
+State 68 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 37 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100101)
+
+State 69 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 24 (00000000 00000000 00000000 00011000)
+
+State 70 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 36 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100100)
+
+State 71 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 36 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100100)
+
+State 72 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 25 (00000000 00000000 00000000 00011001)
+
+State 73 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 35 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100011)
+
+State 74 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 35 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100011)
+
+State 75 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 26 (00000000 00000000 00000000 00011010)
+
+State 76 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 34 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100010)
+
+State 77 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 34 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100010)
+
+State 78 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 27 (00000000 00000000 00000000 00011011)
+
+State 79 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 33 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100001)
+
+State 80 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 33 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100001)
+
+State 81 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 28 (00000000 00000000 00000000 00011100)
+
+State 82 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 32 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100000)
+
+State 83 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 32 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00100000)
+
+State 84 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 29 (00000000 00000000 00000000 00011101)
+
+State 85 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 31 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011111)
+
+State 86 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 31 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011111)
+
+State 87 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 30 (00000000 00000000 00000000 00011110)
+
+State 88 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 30 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011110)
+
+State 89 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 30 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011110)
+
+State 90 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 31 (00000000 00000000 00000000 00011111)
+
+State 91 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 29 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011101)
+
+State 92 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 29 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011101)
+
+State 93 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 32 (00000000 00000000 00000000 00100000)
+
+State 94 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 28 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011100)
+
+State 95 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 28 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011100)
+
+State 96 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 33 (00000000 00000000 00000000 00100001)
+
+State 97 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 27 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011011)
+
+State 98 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 27 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011011)
+
+State 99 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 34 (00000000 00000000 00000000 00100010)
+
+State 100 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 26 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011010)
+
+State 101 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 26 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011010)
+
+State 102 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 35 (00000000 00000000 00000000 00100011)
+
+State 103 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 25 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011001)
+
+State 104 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 25 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011001)
+
+State 105 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 36 (00000000 00000000 00000000 00100100)
+
+State 106 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 24 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011000)
+
+State 107 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 24 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00011000)
+
+State 108 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 37 (00000000 00000000 00000000 00100101)
+
+State 109 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 23 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010111)
+
+State 110 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 23 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010111)
+
+State 111 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 38 (00000000 00000000 00000000 00100110)
+
+State 112 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 22 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010110)
+
+State 113 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 22 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010110)
+
+State 114 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 39 (00000000 00000000 00000000 00100111)
+
+State 115 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 21 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010101)
+
+State 116 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 21 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010101)
+
+State 117 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 40 (00000000 00000000 00000000 00101000)
+
+State 118 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 20 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010100)
+
+State 119 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 20 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010100)
+
+State 120 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 41 (00000000 00000000 00000000 00101001)
+
+State 121 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 19 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010011)
+
+State 122 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 19 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010011)
+
+State 123 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 42 (00000000 00000000 00000000 00101010)
+
+State 124 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 18 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010010)
+
+State 125 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 18 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010010)
+
+State 126 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 43 (00000000 00000000 00000000 00101011)
+
+State 127 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 17 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010001)
+
+State 128 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 17 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010001)
+
+State 129 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 44 (00000000 00000000 00000000 00101100)
+
+State 130 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 16 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010000)
+
+State 131 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 16 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00010000)
+
+State 132 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 45 (00000000 00000000 00000000 00101101)
+
+State 133 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 15 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001111)
+
+State 134 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 15 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001111)
+
+State 135 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 46 (00000000 00000000 00000000 00101110)
+
+State 136 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 14 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001110)
+
+State 137 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 14 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001110)
+
+State 138 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 47 (00000000 00000000 00000000 00101111)
+
+State 139 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 13 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001101)
+
+State 140 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 13 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001101)
+
+State 141 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 48 (00000000 00000000 00000000 00110000)
+
+State 142 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 12 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001100)
+
+State 143 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 12 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001100)
+
+State 144 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 12 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001100)
+
+State 145 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+/home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpxftap01j.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

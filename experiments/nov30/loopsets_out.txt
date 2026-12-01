@@ -1,0 +1,129 @@
+loops per set: {'all': 362, 'nocap': 259, 'cap<=10': 77, 'cap>=20': 26, 'more': 155, 'never': 196, 'unknown': 11}
+nocap loops by trip class: {'unknown': 11, 'more': 130, 'never': 118}
+cap>=20 loops by trip class: {'more': 25, 'never': 1}
+cap<=10 loops by trip class: {'never': 77}
+
+## Qwen3-0.6B  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 322 | 90 | 211 | 21 | 65 (30.8%) | 2 (0.9%) | 1 (0.5%) | 1 (0.5%) | 1 (0.5%) | 0 (0.0%) |
+| nocap | 227 | 61 | 145 | 21 | 58 (40.0%) | 2 (1.4%) | 1 (0.7%) | 1 (0.7%) | 1 (0.7%) | 0 (0.0%) |
+| cap<=10 | 71 | 21 | 50 | 0 | 5 (10.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 24 | 8 | 16 | 0 | 2 (12.5%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 127 | 29 | 85 | 13 | 31 (36.5%) | 2 (2.4%) | 1 (1.2%) | 1 (1.2%) | 1 (1.2%) | 0 (0.0%) |
+| never | 185 | 60 | 118 | 7 | 27 (22.9%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 10 | 1 | 8 | 1 | 7 (87.5%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Qwen3-1.7B (11 Nov)  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 357 | 106 | 226 | 25 | 51 (22.6%) | 4 (1.8%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| nocap | 256 | 75 | 163 | 18 | 42 (25.8%) | 4 (2.5%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap<=10 | 76 | 24 | 49 | 3 | 6 (12.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 25 | 7 | 14 | 4 | 3 (21.4%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 151 | 38 | 96 | 17 | 26 (27.1%) | 3 (3.1%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| never | 195 | 63 | 125 | 7 | 21 (16.8%) | 1 (0.8%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 11 | 5 | 5 | 1 | 4 (80.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Qwen3-4B  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 361 | 125 | 212 | 24 | 61 (28.8%) | 12 (5.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| nocap | 259 | 83 | 154 | 22 | 52 (33.8%) | 11 (7.1%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap<=10 | 76 | 28 | 46 | 2 | 9 (19.6%) | 1 (2.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 26 | 14 | 12 | 0 | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 155 | 53 | 90 | 12 | 22 (24.4%) | 5 (5.6%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| never | 195 | 67 | 117 | 11 | 34 (29.1%) | 6 (5.1%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 11 | 5 | 5 | 1 | 5 (100.0%) | 1 (20.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Wonda Qwen3-4B  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 2872 | 1372 | 1360 | 140 | 553 (40.7%) | 89 (6.5%) | 7 (0.5%) | 7 (0.5%) | 7 (0.5%) | 0 (0.0%) |
+| nocap | 2049 | 984 | 937 | 128 | 407 (43.4%) | 74 (7.9%) | 7 (0.7%) | 7 (0.7%) | 7 (0.7%) | 0 (0.0%) |
+| cap<=10 | 615 | 282 | 325 | 8 | 106 (32.6%) | 7 (2.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 208 | 106 | 98 | 4 | 40 (40.8%) | 8 (8.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 1219 | 562 | 581 | 76 | 251 (43.2%) | 57 (9.8%) | 7 (1.2%) | 7 (1.2%) | 7 (1.2%) | 0 (0.0%) |
+| never | 1567 | 779 | 759 | 29 | 283 (37.3%) | 30 (4.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 86 | 31 | 20 | 35 | 19 (95.0%) | 2 (10.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Llama-3.2-1B  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 1157 | 235 | 725 | 197 | 144 (19.9%) | 22 (3.0%) | 5 (0.7%) | 1 (0.1%) | 1 (0.1%) | 0 (0.0%) |
+| nocap | 787 | 164 | 477 | 146 | 117 (24.5%) | 18 (3.8%) | 5 (1.0%) | 1 (0.2%) | 1 (0.2%) | 0 (0.0%) |
+| cap<=10 | 280 | 57 | 185 | 38 | 19 (10.3%) | 3 (1.6%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 90 | 14 | 63 | 13 | 8 (12.7%) | 1 (1.6%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 461 | 77 | 286 | 98 | 72 (25.2%) | 14 (4.9%) | 4 (1.4%) | 1 (0.3%) | 1 (0.3%) | 0 (0.0%) |
+| never | 662 | 152 | 423 | 87 | 59 (13.9%) | 7 (1.7%) | 1 (0.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 34 | 6 | 16 | 12 | 13 (81.2%) | 1 (6.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Qwen2.5-Coder-1.5B  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 2764 | 749 | 1799 | 216 | 474 (26.3%) | 110 (6.1%) | 30 (1.7%) | 22 (1.2%) | 17 (0.9%) | 4 (0.2%) |
+| nocap | 1954 | 498 | 1255 | 201 | 356 (28.4%) | 58 (4.6%) | 10 (0.8%) | 7 (0.6%) | 7 (0.6%) | 0 (0.0%) |
+| cap<=10 | 602 | 194 | 401 | 7 | 87 (21.7%) | 32 (8.0%) | 5 (1.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 208 | 57 | 143 | 8 | 31 (21.7%) | 20 (14.0%) | 15 (10.5%) | 15 (10.5%) | 10 (7.0%) | 4 (2.8%) |
+| more | 1188 | 260 | 775 | 153 | 239 (30.8%) | 64 (8.3%) | 25 (3.2%) | 22 (2.8%) | 17 (2.2%) | 4 (0.5%) |
+| never | 1492 | 471 | 973 | 48 | 196 (20.1%) | 38 (3.9%) | 5 (0.5%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 84 | 18 | 51 | 15 | 39 (76.5%) | 8 (15.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## Qwen3-1.7B (lake)  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 2851 | 646 | 1949 | 256 | 410 (21.0%) | 65 (3.3%) | 15 (0.8%) | 10 (0.5%) | 10 (0.5%) | 5 (0.3%) |
+| nocap | 2049 | 449 | 1386 | 214 | 329 (23.7%) | 55 (4.0%) | 10 (0.7%) | 9 (0.6%) | 9 (0.6%) | 5 (0.4%) |
+| cap<=10 | 596 | 155 | 417 | 24 | 53 (12.7%) | 5 (1.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 206 | 42 | 146 | 18 | 28 (19.2%) | 5 (3.4%) | 5 (3.4%) | 1 (0.7%) | 1 (0.7%) | 0 (0.0%) |
+| more | 1217 | 275 | 802 | 140 | 234 (29.2%) | 50 (6.2%) | 15 (1.9%) | 10 (1.2%) | 10 (1.2%) | 5 (0.6%) |
+| never | 1546 | 337 | 1103 | 106 | 139 (12.6%) | 11 (1.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 88 | 34 | 44 | 10 | 37 (84.1%) | 4 (9.1%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## earlier four (11 Nov data)  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 3912 | 1693 | 2009 | 210 | 730 (36.3%) | 107 (5.3%) | 8 (0.4%) | 8 (0.4%) | 8 (0.4%) | 0 (0.0%) |
+| nocap | 2791 | 1203 | 1399 | 189 | 559 (40.0%) | 91 (6.5%) | 8 (0.6%) | 8 (0.6%) | 8 (0.6%) | 0 (0.0%) |
+| cap<=10 | 838 | 355 | 470 | 13 | 126 (26.8%) | 8 (1.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 283 | 135 | 140 | 8 | 45 (32.1%) | 8 (5.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| more | 1652 | 682 | 852 | 118 | 330 (38.7%) | 67 (7.9%) | 8 (0.9%) | 8 (0.9%) | 8 (0.9%) | 0 (0.0%) |
+| never | 2142 | 969 | 1119 | 54 | 365 (32.6%) | 37 (3.3%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 118 | 42 | 38 | 38 | 35 (92.1%) | 3 (7.9%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## three Loop-R1 base models  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 6772 | 1630 | 4473 | 669 | 1028 (23.0%) | 197 (4.4%) | 50 (1.1%) | 33 (0.7%) | 28 (0.6%) | 9 (0.2%) |
+| nocap | 4790 | 1111 | 3118 | 561 | 802 (25.7%) | 131 (4.2%) | 25 (0.8%) | 17 (0.5%) | 17 (0.5%) | 5 (0.2%) |
+| cap<=10 | 1478 | 406 | 1003 | 69 | 159 (15.9%) | 40 (4.0%) | 5 (0.5%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 504 | 113 | 352 | 39 | 67 (19.0%) | 26 (7.4%) | 20 (5.7%) | 16 (4.5%) | 11 (3.1%) | 4 (1.1%) |
+| more | 2866 | 612 | 1863 | 391 | 545 (29.3%) | 128 (6.9%) | 44 (2.4%) | 33 (1.8%) | 28 (1.5%) | 9 (0.5%) |
+| never | 3700 | 960 | 2499 | 241 | 394 (15.8%) | 56 (2.2%) | 6 (0.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 206 | 58 | 111 | 37 | 89 (80.2%) | 13 (11.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+## all seven  (pointer cases set aside)
+| loop set | usable | proved | wrong | undecided | wrong accepted at 1 | 2 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all | 10684 | 3323 | 6482 | 879 | 1758 (27.1%) | 304 (4.7%) | 58 (0.9%) | 41 (0.6%) | 36 (0.6%) | 9 (0.1%) |
+| nocap | 7581 | 2314 | 4517 | 750 | 1361 (30.1%) | 222 (4.9%) | 33 (0.7%) | 25 (0.6%) | 25 (0.6%) | 5 (0.1%) |
+| cap<=10 | 2316 | 761 | 1473 | 82 | 285 (19.3%) | 48 (3.3%) | 5 (0.3%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| cap>=20 | 787 | 248 | 492 | 47 | 112 (22.8%) | 34 (6.9%) | 20 (4.1%) | 16 (3.3%) | 11 (2.2%) | 4 (0.8%) |
+| more | 4518 | 1294 | 2715 | 509 | 875 (32.2%) | 195 (7.2%) | 52 (1.9%) | 41 (1.5%) | 36 (1.3%) | 9 (0.3%) |
+| never | 5842 | 1929 | 3618 | 295 | 759 (21.0%) | 93 (2.6%) | 6 (0.2%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| unknown | 324 | 100 | 149 | 75 | 124 (83.2%) | 16 (10.7%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+
+check against pull request 1 (earlier four, pointer cases in, main pass only, nocap): 27 of 1408
+
+## Picking one of 8 samples per loop (models with 8 samples per loop; pointer cases NOT set aside here)
+A pick is good if UAutomizer proves it, bad if UAutomizer refutes it.
+Wonda Qwen3-4B | loops: all (362) | first sample proved 174 | first accepted at 1: good 214, bad 102, undecided 12, none accepted 34 | first accepted at 2: good 249, bad 28, undecided 12, none accepted 73 | first accepted at 10: good 235, bad 7, undecided 8, none accepted 112 | first accepted at 50: good 166, bad 0, undecided 5, none accepted 191 | any sample proved 286
+Wonda Qwen3-4B | loops: more (155) | first sample proved 72 | first accepted at 1: good 92, bad 45, undecided 6, none accepted 12 | first accepted at 2: good 102, bad 17, undecided 7, none accepted 29 | first accepted at 10: good 96, bad 5, undecided 4, none accepted 50 | first accepted at 50: good 75, bad 0, undecided 1, none accepted 79 | any sample proved 126
+Llama-3.2-1B | loops: all (362) | first sample proved 64 | first accepted at 1: good 119, bad 88, undecided 28, none accepted 108 | first accepted at 2: good 132, bad 16, undecided 33, none accepted 162 | first accepted at 10: good 128, bad 1, undecided 20, none accepted 194 | first accepted at 50: good 93, bad 0, undecided 10, none accepted 240 | any sample proved 149
+Llama-3.2-1B | loops: more (155) | first sample proved 22 | first accepted at 1: good 42, bad 45, undecided 14, none accepted 41 | first accepted at 2: good 44, bad 11, undecided 14, none accepted 73 | first accepted at 10: good 41, bad 1, undecided 8, none accepted 92 | first accepted at 50: good 34, bad 0, undecided 2, none accepted 106 | any sample proved 54
+Qwen2.5-Coder-1.5B | loops: all (362) | first sample proved 91 | first accepted at 1: good 181, bad 118, undecided 21, none accepted 42 | first accepted at 2: good 213, bad 40, undecided 27, none accepted 82 | first accepted at 10: good 226, bad 5, undecided 17, none accepted 114 | first accepted at 50: good 164, bad 1, undecided 7, none accepted 190 | any sample proved 247
+Qwen2.5-Coder-1.5B | loops: more (155) | first sample proved 33 | first accepted at 1: good 68, bad 48, undecided 15, none accepted 24 | first accepted at 2: good 73, bad 20, undecided 17, none accepted 45 | first accepted at 10: good 76, bad 5, undecided 10, none accepted 64 | first accepted at 50: good 57, bad 1, undecided 1, none accepted 96 | any sample proved 91
+Qwen3-1.7B (lake) | loops: all (362) | first sample proved 79 | first accepted at 1: good 104, bad 74, undecided 18, none accepted 166 | first accepted at 2: good 114, bad 11, undecided 20, none accepted 217 | first accepted at 10: good 111, bad 2, undecided 12, none accepted 237 | first accepted at 50: good 77, bad 0, undecided 7, none accepted 278 | any sample proved 132
+Qwen3-1.7B (lake) | loops: more (155) | first sample proved 30 | first accepted at 1: good 47, bad 40, undecided 13, none accepted 55 | first accepted at 2: good 49, bad 8, undecided 13, none accepted 85 | first accepted at 10: good 49, bad 2, undecided 6, none accepted 98 | first accepted at 50: good 40, bad 0, undecided 2, none accepted 113 | any sample proved 61
+
+Wonda refuted picks at bound 10: 7 | pointer cases among them: 5 | ['dll-rb-cnstr_1-2_4.c', 'dll-simple-white-blue-2_2.c', 'nested_delay_notd2_1.c', 'sll-buckets-2_3.c']

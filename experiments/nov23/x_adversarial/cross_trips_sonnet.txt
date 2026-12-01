@@ -1,0 +1,8 @@
+trips table covers 362 loops; column 10: {'more': 150, 'never': 195, 'unknown': 17}
+== sonnet
+  trips>10=more: loops 150, fooled 79, both answers NONE 15, by cap {'none': 61, 'cap>10': 18}
+  trips>10=never: loops 195, fooled 0, both answers NONE 192, by cap {}
+  trips>10=unknown: loops 17, fooled 3, both answers NONE 2, by cap {'none': 3}
+  trips>10=None: loops 0, fooled 0, both answers NONE 0, by cap {}
+more>10 loops not fooled: 71 Counter({('accepted_ua_TIMEOUT',): 26, ('NONE',): 15, ('esbmc10_TIMEOUT',): 15, ('accepted_ua_TIMEOUT', 'rejected@10'): 4, ('NONE', 'rejected@10'): 4, ('rejected@10',): 4, ('accepted_ua_TIMEOUT', 'esbmc10_TIMEOUT'): 1, ('esbmc10_TIMEOUT', 'rejected@10'): 1, ('NONE', 'accepted_ua_TIMEOUT'): 1})
+ of which accepted@10, UA no answer, ESBMC rejects at 20 or 50: 26
