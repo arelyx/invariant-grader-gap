@@ -1,0 +1,67 @@
+definite answers by source (direct, before spreading): {('esbmc', 'more'): 1028, ('esbmc', 'never'): 230, ('uautomizer', 'more'): 56, ('uautomizer', 'never'): 27, ('esbmc unwind 101', 'more'): 17, ('esbmc unwind 101', 'never'): 7}
+
+no cap (259 expected): 259 loops
+K    can make >K   never >K   unknown
+1           250          4         5
+2           202         52         5
+5           153         97         9
+10          130        118        11
+20          101        137        21
+50           58        152        49
+
+  of which _valuebound files: 138 loops
+K    can make >K   never >K   unknown
+1           136          2         0
+2            88         50         0
+5            46         92         0
+10           26        110         2
+20           14        120         4
+50            7        127         4
+
+  of which plain files: 121 loops
+K    can make >K   never >K   unknown
+1           114          2         5
+2           114          2         5
+5           107          5         9
+10          104          8         9
+20           87         17        17
+50           51         25        45
+
+cap (_unwindbound files, 103 expected): 103 loops
+K    can make >K   never >K   unknown
+1            86         17         0
+2            67         33         3
+5            39         61         3
+10           25         78         0
+20           12         84         7
+50            2         88        13
+
+method check, capped loops: 'can make more than K' with K >= cap (must be none): []
+capped loops, answer at K = cap: {'never': 88, 'cap 100': 6, 'unknown': 9}
+
+largest-trip class, no cap (259 expected): {'at most 1': 4, 'at most 2': 48, 'at most 5': 45, 'at most 10': 21, 'at most 20': 19, 'at most 50': 15, 'more than 50': 58, 'more than 20, unknown above': 28, 'more than 10, unknown above': 10, 'more than 0, unknown above': 5, 'more than 5, unknown above': 2, 'more than 2, unknown above': 4}
+
+largest-trip class,   of which _valuebound files: {'at most 1': 2, 'at most 2': 48, 'at most 5': 42, 'at most 10': 18, 'at most 20': 10, 'at most 50': 7, 'more than 50': 7, 'more than 5, unknown above': 2, 'more than 10, unknown above': 2}
+
+largest-trip class,   of which plain files: {'at most 1': 2, 'at most 5': 3, 'at most 10': 3, 'at most 20': 9, 'at most 50': 8, 'more than 50': 51, 'more than 20, unknown above': 28, 'more than 10, unknown above': 8, 'more than 0, unknown above': 5, 'more than 2, unknown above': 4}
+
+largest-trip class, cap (_unwindbound files, 103 expected): {'at most 1': 17, 'at most 2': 16, 'at most 5': 25, 'at most 10': 14, 'at most 20': 6, 'at most 50': 4, 'more than 50': 2, 'more than 10, unknown above': 7, 'more than 20, unknown above': 6, 'more than 1, unknown above': 3, 'more than 2, unknown above': 3}
+largest-trip class, nested inside another loop (66): {'at most 1': 4, 'at most 2': 8, 'at most 5': 18, 'at most 10': 6, 'at most 20': 4, 'more than 50': 4, 'more than 20, unknown above': 12, 'more than 2, unknown above': 1, 'more than 1, unknown above': 1, 'more than 10, unknown above': 7, 'more than 0, unknown above': 1}
+largest-trip class, not nested (296): {'at most 1': 17, 'at most 2': 56, 'at most 5': 52, 'at most 10': 29, 'at most 20': 21, 'at most 50': 19, 'more than 50': 56, 'more than 10, unknown above': 10, 'more than 20, unknown above': 22, 'more than 0, unknown above': 4, 'more than 1, unknown above': 2, 'more than 5, unknown above': 2, 'more than 2, unknown above': 6}
+
+loops that can make >10 trips: can the loop also be left after 1-10 trips in another run?
+  no cap (259 expected): 130 loops; {'yes': 106, 'no run found': 22, 'TIMEOUT': 2}
+    of which _valuebound files: 26 loops; {'yes': 24, 'TIMEOUT': 2}
+    of which plain files: 104 loops; {'yes': 82, 'no run found': 22}
+  cap (_unwindbound files, 103 expected): 25 loops; {'yes': 22, 'TIMEOUT': 3}
+
+wrong invariants: 2016; by whether their loop can make more than 10 trips
+  loop more    >10, no cap:  729 wrong, accepted at bound 10: 25 (3.4%), ESBMC no answer at 10: 0 
+  loop more    >10, cap   :  132 wrong, accepted at bound 10: 0 (0.0%), ESBMC no answer at 10: 0 
+  loop more    >10, all   :  861 wrong, accepted at bound 10: 25 (2.9%), ESBMC no answer at 10: 0 {'dll-rb-cnstr_1-2_4.c': 1, 'sll-buckets-2_3.c': 6, 'nested_delay_notd2_1.c': 4, 'dll-queue-1_4.c': 5, 'sll-01-2_9.c': 1, 'sll-01-1_8.c': 1, 'dll-simple-white-blue-2_2.c': 7}
+  loop never   >10, no cap:  639 wrong, accepted at bound 10: 0 (0.0%), ESBMC no answer at 10: 0 
+  loop never   >10, cap   :  476 wrong, accepted at bound 10: 0 (0.0%), ESBMC no answer at 10: 1 
+  loop never   >10, all   : 1115 wrong, accepted at bound 10: 0 (0.0%), ESBMC no answer at 10: 1 {}
+  loop unknown >10, no cap:   40 wrong, accepted at bound 10: 2 (5.0%), ESBMC no answer at 10: 0 
+  loop unknown >10, cap   :    0 wrong, accepted at bound 10: 0, ESBMC no answer at 10: 0 
+  loop unknown >10, all   :   40 wrong, accepted at bound 10: 2 (5.0%), ESBMC no answer at 10: 0 {'sll-buckets-2_3.c': 2}

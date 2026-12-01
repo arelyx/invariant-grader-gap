@@ -1,0 +1,32 @@
+/home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc t9_inside_block.c --unwind 10 --32 --no-unwinding-assertions --no-bounds-check --no-div-by-zero-check --force-malloc-success
+
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing t9_inside_block.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.292s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (28 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 21 assignments)
+Generated 5 VCC(s), 3 remaining after simplification (7 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+BMC program time: 0.003s
+
+** Results:
+t9_inside_block.c, function main
+  PASSED       [main.assertion.1]                   line  9  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.invalidated-dynamic-object.1]  line  9  dereference failure: invalidated dynamic object
+  PASSED       [main.assertion.2]                   line  9  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.invalidated-dynamic-object.2]  line  9  dereference failure: invalidated dynamic object
+  PASSED       [main.same-object-violation.1]       line 10  Relational comparison between pointers is only valid for pointers to the same object
+
+** 0 of 5 properties failed, 5 passed
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.6.0 64-bit x86_64 linux

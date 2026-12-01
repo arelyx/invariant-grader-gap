@@ -1,0 +1,1139 @@
+{
+ "n_candidates": 3935,
+ "n_pairs": 2846,
+ "candidates": {
+  "1": {
+   "wrong_acc_32": 737,
+   "wrong_acc_ir": 750,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 30,
+   "proved_rej_ir": 13,
+   "proved_ir_noans": 12,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  },
+  "2": {
+   "wrong_acc_32": 119,
+   "wrong_acc_ir": 126,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 34,
+   "proved_rej_ir": 13,
+   "proved_ir_noans": 12,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  },
+  "5": {
+   "wrong_acc_32": 27,
+   "wrong_acc_ir": 34,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 34,
+   "proved_rej_ir": 13,
+   "proved_ir_noans": 24,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  },
+  "10": {
+   "wrong_acc_32": 27,
+   "wrong_acc_ir": 34,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 34,
+   "proved_rej_ir": 13,
+   "proved_ir_noans": 167,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  },
+  "20": {
+   "wrong_acc_32": 26,
+   "wrong_acc_ir": 25,
+   "wrong_ir_noans": 41,
+   "proved_rej_32": 34,
+   "proved_rej_ir": 13,
+   "proved_ir_noans": 351,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  },
+  "50": {
+   "wrong_acc_32": 10,
+   "wrong_acc_ir": 14,
+   "wrong_ir_noans": 48,
+   "proved_rej_32": 34,
+   "proved_rej_ir": 22,
+   "proved_ir_noans": 733,
+   "n_wrong": 2016,
+   "n_proved": 1628
+  }
+ },
+ "pairs": {
+  "1": {
+   "wrong_acc_32": 578,
+   "wrong_acc_ir": 589,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 19,
+   "proved_rej_ir": 12,
+   "proved_ir_noans": 10,
+   "n_wrong": 1713,
+   "n_proved": 920
+  },
+  "2": {
+   "wrong_acc_32": 95,
+   "wrong_acc_ir": 100,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 20,
+   "proved_rej_ir": 12,
+   "proved_ir_noans": 10,
+   "n_wrong": 1713,
+   "n_proved": 920
+  },
+  "5": {
+   "wrong_acc_32": 21,
+   "wrong_acc_ir": 26,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 20,
+   "proved_rej_ir": 12,
+   "proved_ir_noans": 16,
+   "n_wrong": 1713,
+   "n_proved": 920
+  },
+  "10": {
+   "wrong_acc_32": 21,
+   "wrong_acc_ir": 26,
+   "wrong_ir_noans": 32,
+   "proved_rej_32": 20,
+   "proved_rej_ir": 12,
+   "proved_ir_noans": 96,
+   "n_wrong": 1713,
+   "n_proved": 920
+  },
+  "20": {
+   "wrong_acc_32": 20,
+   "wrong_acc_ir": 19,
+   "wrong_ir_noans": 39,
+   "proved_rej_32": 20,
+   "proved_rej_ir": 12,
+   "proved_ir_noans": 198,
+   "n_wrong": 1713,
+   "n_proved": 920
+  },
+  "50": {
+   "wrong_acc_32": 7,
+   "wrong_acc_ir": 9,
+   "wrong_ir_noans": 45,
+   "proved_rej_32": 20,
+   "proved_rej_ir": 14,
+   "proved_ir_noans": 389,
+   "n_wrong": 1713,
+   "n_proved": 920
+  }
+ },
+ "changes": {
+  "1": {
+   "ACCEPT->REJECT": 20,
+   "ACCEPT->TIMEOUT": 10,
+   "REJECT->ACCEPT": 37,
+   "REJECT->TIMEOUT": 32,
+   "TIMEOUT->ACCEPT": 31
+  },
+  "2": {
+   "ACCEPT->REJECT": 13,
+   "ACCEPT->TIMEOUT": 10,
+   "REJECT->ACCEPT": 27,
+   "REJECT->TIMEOUT": 32,
+   "TIMEOUT->ACCEPT": 45,
+   "TIMEOUT->REJECT": 1
+  },
+  "5": {
+   "ACCEPT->REJECT": 13,
+   "ACCEPT->TIMEOUT": 12,
+   "REJECT->ACCEPT": 30,
+   "REJECT->TIMEOUT": 32,
+   "TIMEOUT->ACCEPT": 93,
+   "TIMEOUT->REJECT": 1
+  },
+  "10": {
+   "ACCEPT->REJECT": 12,
+   "ACCEPT->TIMEOUT": 22,
+   "REJECT->ACCEPT": 28,
+   "REJECT->TIMEOUT": 34,
+   "TIMEOUT->ACCEPT": 60,
+   "TIMEOUT->REJECT": 2
+  },
+  "20": {
+   "ACCEPT->REJECT": 13,
+   "ACCEPT->TIMEOUT": 42,
+   "REJECT->ACCEPT": 26,
+   "REJECT->TIMEOUT": 36,
+   "TIMEOUT->ACCEPT": 66,
+   "TIMEOUT->REJECT": 18
+  },
+  "50": {
+   "ACCEPT->REJECT": 14,
+   "ACCEPT->TIMEOUT": 47,
+   "REJECT->ACCEPT": 22,
+   "REJECT->TIMEOUT": 40,
+   "TIMEOUT->ACCEPT": 29,
+   "TIMEOUT->REJECT": 34
+  }
+ },
+ "ir_error_pairs": 70,
+ "ir_error_programs": {
+  "soft_float_1-3a_cil_6.c": 6,
+  "egcd3-ll_unwindbound5_3.c": 1,
+  "sll-01-1_9.c": 2,
+  "cohendiv-ll_unwindbound100_1.c": 1,
+  "egcd3-ll_valuebound50_3.c": 5,
+  "functions_1-1_1.c": 1,
+  "tree_del_rec_3.c": 3,
+  "soft_float_4-3a_cil_3.c": 7,
+  "sll-buckets-2_3.c": 2,
+  "dll-rb-cnstr_1-2_4.c": 1,
+  "soft_float_1-3a_cil_7.c": 4,
+  "soft_float_1-3a_cil_3.c": 5,
+  "soft_float_4-3_cil_3.c": 2,
+  "egcd3-ll_valuebound1_3.c": 2,
+  "egcd3-ll_unwindbound50_4.c": 2,
+  "egcd3-ll_unwindbound5_4.c": 2,
+  "soft_float_1-3a_cil_1.c": 7,
+  "sll-01-1_8.c": 3,
+  "brs2f_1.c": 2,
+  "sum_by_3_1.c": 1,
+  "cohencu-ll_unwindbound5_7.c": 1,
+  "egcd3-ll_valuebound2_1.c": 1,
+  "sll-01-2_9.c": 1,
+  "egcd3-ll_unwindbound10_3.c": 1,
+  "soft_float_4-3.c.cil_2.c": 3,
+  "egcd3-ll_valuebound1_5.c": 1,
+  "sqmf_1.c": 1,
+  "dll-simple-white-blue-2_2.c": 1,
+  "sll-queue-1_13.c": 1
+ },
+ "ir_new_error_pairs": 0,
+ "ir_new_error_programs": {},
+ "err32_pairs": 70,
+ "flips": [
+  {
+   "instance": "poly1_1.c::INVARIANT_MARKER_2",
+   "invariant": "a[i] == (i * i)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    20
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2",
+   "invariant": "(h * h) * n - (4 * h * n) * p + (4 * (n * n)) * q - (n * q) * q - (h * h) * r + (4 * h * p) * r - (8 * n * q) * r + (q * q) * r == 0",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_1",
+   "invariant": "d == B * p",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_2",
+   "invariant": "d == (B * p)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    5,
+    10,
+    20
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "(a * b * p) == (x * y)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "benchmark46_disjunctive_1.c::INVARIANT_MARKER_1",
+   "invariant": "(x > 0) || (y > 0) || (z > 0)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "(e >= -128 && e <= 127 && m < (1U << 24U))",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "fermat1-ll_2.c::INVARIANT_MARKER_3",
+   "invariant": "(r < 0) || ((r + u) >= 0 && (u + 2) <= 1000000)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    2,
+    5
+   ],
+   "ua": "no answer",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "benchmark24_conjunctive_1.c::INVARIANT_MARKER_1",
+   "invariant": "(k + 1) >= (n - i) || (i >= n)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "e >= -128 && m < (1U << 24U) && (m != 0 || e > -128)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "hard-ll_valuebound2_3.c::INVARIANT_MARKER_2",
+   "invariant": "(r == q * B + (r % B))",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+   "invariant": "e >= -128 && m < (1U << 24U) && (m != 0 || e > -128)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+   "invariant": "a * b == x * y + z",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+   "invariant": "x*y + z == a*b",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+   "invariant": "z + x*y == a*b",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound1_2.c::INVARIANT_MARKER_1",
+   "invariant": "z + x*y == a*b && y >= 0",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "freire2_unwindbound10_3.c::INVARIANT_MARKER_1",
+   "invariant": "a == x && s == 3.25 && r == 1",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "benchmark24_conjunctive_1.c::INVARIANT_MARKER_1",
+   "invariant": "2*k + i >= n",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "freire2_valuebound10_6.c::INVARIANT_MARKER_1",
+   "invariant": "(8*r*s - 24*a + 16*r - 12*s + 24*x - 3) == 0",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "freire2_valuebound10_6.c::INVARIANT_MARKER_1",
+   "invariant": "(8 * r * s - 24 * a + 16 * r - 12 * s + 24 * x - 3) == 0",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "freire2_valuebound10_6.c::INVARIANT_MARKER_1",
+   "invariant": "8*r*s - 24*a + 16*r - 12*s + 24*x - 3 == 0",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+   "invariant": "x*y == a*b + q",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "geo3-ll_valuebound2_1.c::INVARIANT_MARKER_1",
+   "invariant": "x == y * a + y * (y * (z - 1)) / 2",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "geo3-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+   "invariant": "a * z == az && x == (y * a) + (y * (y - 1) / 2)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo3-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+   "invariant": "(x * (z - 1)) + a == az * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_1",
+   "invariant": "(A == 1 && d == B) || (A == 0 && d == 1)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+   "invariant": "q + a * b * p == x * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+   "invariant": "(a * b) * p + q == x * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+   "invariant": "x*y == a*b + q",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+   "invariant": "(a * b + q) == x * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound1_1.c::INVARIANT_MARKER_1",
+   "invariant": "x * y == a * b + q",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "0 < m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "1U <= m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "m >= 1U",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "freire2_unwindbound1_3.c::INVARIANT_MARKER_1",
+   "invariant": "a == x && s == 3.25 && r == 1",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_1",
+   "invariant": "(d == 1 || d == 2) && 0 <= r",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2",
+   "invariant": "(p * p + q * q + 2 * p * q) == (2 * r + 1)",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "dijkstra-u_valuebound2_8.c::INVARIANT_MARKER_2",
+   "invariant": "p + q == r + 1",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo2-ll_unwindbound5_2.c::INVARIANT_MARKER_1",
+   "invariant": "(y == 1 && x == 1) || (y == z && x == z + 1) || (y == z * z && x == z * (z + 1))",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    2
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo3-ll_unwindbound2_1.c::INVARIANT_MARKER_1",
+   "invariant": "y * (z * x - x) == a * (z - 1)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo3-ll_unwindbound2_1.c::INVARIANT_MARKER_1",
+   "invariant": "(x * (z - 1)) + a == az * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_1",
+   "invariant": "d == B * p && B >= 1",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_2",
+   "invariant": "d == B * p",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    5,
+    10,
+    20
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_2",
+   "invariant": "d == B * p && 1 <= B",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    5,
+    10
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_2",
+   "invariant": "B * p == d",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    5,
+    10,
+    20
+   ],
+   "ua": "no answer",
+   "features": "unsigned"
+  },
+  {
+   "instance": "hard-u_5.c::INVARIANT_MARKER_2",
+   "invariant": "d == B * p && d <= 2 * d",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo3-ll_unwindbound2_2.c::INVARIANT_MARKER_1",
+   "invariant": "a * y == x && x * z - x == a * y * (z - 1)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "geo3-ll_unwindbound2_2.c::INVARIANT_MARKER_1",
+   "invariant": "a * z == az && (z != 1 || x == a)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2",
+   "invariant": "b == y * a && 2 * b == 2 * y * a",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "fermat1-ll_2.c::INVARIANT_MARKER_1",
+   "invariant": "4 * A + 4 * r == u * u - v * v - 2 * u + 2 * v",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "fermat1-ll_2.c::INVARIANT_MARKER_2",
+   "invariant": "(4 * A + 4 * r) == (u * u - v * v - 2 * u + 2 * v)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "freire2_unwindbound10_6.c::INVARIANT_MARKER_1",
+   "invariant": "a == x && 3.25 == s && 1 == r || x == a && s == 3.25 && r == 1 && 0 <= counter",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "float"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "(a * b) * p + q == x * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "(a * b * p) + q == x * y",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "x * y == a * b + q",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "x*y == a*b + q",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "(x * y == a * b) && (p * q + a * b == x * y)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prod4br-ll_unwindbound5_1.c::INVARIANT_MARKER_1",
+   "invariant": "(x*y == a*b && p*q == 0) || (q + a*b*p == x*y && 2*a <= b)",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_2",
+   "invariant": "(p * q - r) == (p + q - r) * p",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1
+   ],
+   "ua": "wrong",
+   "features": "unsigned"
+  },
+  {
+   "instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+   "invariant": "1 <= m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+   "invariant": "1U <= m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+   "invariant": "e <= 127 && 1U <= m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1",
+   "invariant": "0 < m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound2_3.c::INVARIANT_MARKER_1",
+   "invariant": "z + x*y == a*b && y >= 0",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "prodbin-ll_unwindbound2_3.c::INVARIANT_MARKER_1",
+   "invariant": "z + x*y == a*b && 1 <= b",
+   "from": "REJECT",
+   "to": "ACCEPT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "plain signed int"
+  },
+  {
+   "instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "m >= 1",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  },
+  {
+   "instance": "soft_float_4-3_cil_3.c::INVARIANT_MARKER_1",
+   "invariant": "1U <= m",
+   "from": "ACCEPT",
+   "to": "REJECT",
+   "bounds": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+   ],
+   "ua": "proved",
+   "features": "unsigned+bitops"
+  }
+ ]
+}

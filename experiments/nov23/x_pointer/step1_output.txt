@@ -1,0 +1,60 @@
+valid candidates: 3935  graded by both: 3935
+program files that pycparser could not parse: 0 []
+
+valid candidates with a relational comparison on a pointer: 49
+  distinct programs: 7
+  operand kinds: Counter({('ptr', 'zero'): 30, ('other', 'ptr'): 20, ('ptr', 'ptr'): 5})
+  UAutomizer verdict: Counter({'FALSE': 29, 'ERROR': 20})
+  ESBMC k=1: Counter({'ACCEPT': 47, 'REJECT': 2})
+  ESBMC k=2: Counter({'ACCEPT': 41, 'REJECT': 8})
+  ESBMC k=5: Counter({'ACCEPT': 40, 'REJECT': 9})
+  ESBMC k=10: Counter({'ACCEPT': 40, 'REJECT': 9})
+  ESBMC k=20: Counter({'ACCEPT': 39, 'REJECT': 9, 'TIMEOUT': 1})
+  ESBMC k=50: Counter({'TIMEOUT': 22, 'ACCEPT': 18, 'REJECT': 9})
+  joint (UA, ESBMC k=10): Counter({('FALSE', 'ACCEPT'): 23, ('ERROR', 'ACCEPT'): 17, ('FALSE', 'REJECT'): 6, ('ERROR', 'REJECT'): 3})
+
+graded-by-both wrong (UA FALSE): 2016
+wrong and ESBMC ACCEPT at k=10: 27
+  of these, with pointer relational comparison: 23
+  dll-rb-cnstr_1-2_4.c INVARIANT_MARKER_3 | 0 <= list | k: 1=A 2=A 5=A 10=A 20=T 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_1 | 0 < bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_1 | 0 < bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_1 | 0 < bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_2 | 0 < bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_2 | 0 <= bcki && 0 <= item | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_2 | 0 <= bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_4 | 0 < bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  sll-buckets-2_3.c INVARIANT_MARKER_5 | 0 <= bcki | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  dll-queue-1_4.c INVARIANT_MARKER_1 | 0 < head | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-queue-1_4.c INVARIANT_MARKER_2 | 0 < head | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-queue-1_4.c INVARIANT_MARKER_2 | 0 < head | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-queue-1_4.c INVARIANT_MARKER_2 | 0 < head | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-queue-1_4.c INVARIANT_MARKER_3 | 0 < head | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  sll-01-2_9.c INVARIANT_MARKER_1 | 0 < end | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  sll-01-1_8.c INVARIANT_MARKER_1 | 0 < end | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_1 | 0 < x | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_1 | 0 <= x | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_1 | 0 < x | k: 1=A 2=A 5=A 10=A 20=A 50=A
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_4 | 0 < x || x == NULL | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_4 | 0 < x | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_4 | 0 < x | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  dll-simple-white-blue-2_2.c INVARIANT_MARKER_5 | 0 < x || x == NULL | k: 1=A 2=A 5=A 10=A 20=A 50=T
+  the other ones:
+  nested_delay_notd2_1.c INVARIANT_MARKER_1 | st == 0
+  nested_delay_notd2_1.c INVARIANT_MARKER_1 | (c == 0 && a == 0 && b == 0) || (c == 1 && a == 1 && b == 1) || (c == 2 && a == 2 && b == 2) || (c == 3 && a == 3 && b == 3) || (c == 4 && a == 4 && b == 4) || (c == 5 && a == 5 && b == 5) || (c == 6 && a == 6 && b == 6) || (c == 7 && a == 7 && b == 7) || (c == 8 && a == 8 && b == 8) || (c == 9 && a == 9 && b == 9) || (c == 10 && a == 10 && b == 10) || (c == 11 && a == 11 && b == 11) || (c == 12 && a == 12 && b == 12) || (c == 13 && a == 13 && b == 13) || (c == 14 && a == 14 && b == 14) || (c == 15 && a == 15 && b == 15) || (c == 16 && a == 16 && b == 16) || (c == 17 && a == 17 && b == 17) || (c == 18 && a == 18 && b == 18) || (c == 19 && a == 19 && b == 19) || (c == 20 && a == 20 && b == 20)
+  nested_delay_notd2_1.c INVARIANT_MARKER_1 | a % 2 == 0 && b % 2 == 0
+  nested_delay_notd2_1.c INVARIANT_MARKER_1 | 0 <= c && c < SIZE
+
+wrong (UA FALSE, graded by both) with pointer relational comparison: 29
+  ESBMC k=1: Counter({'ACCEPT': 28, 'REJECT': 1})
+  ESBMC k=2: Counter({'ACCEPT': 23, 'REJECT': 6})
+  ESBMC k=5: Counter({'ACCEPT': 23, 'REJECT': 6})
+  ESBMC k=10: Counter({'ACCEPT': 23, 'REJECT': 6})
+  ESBMC k=20: Counter({'ACCEPT': 22, 'REJECT': 6, 'TIMEOUT': 1})
+  ESBMC k=50: Counter({'TIMEOUT': 13, 'ACCEPT': 10, 'REJECT': 6})
+  k=1: wrong&accepted 737, of which pointer-relational 28
+  k=2: wrong&accepted 119, of which pointer-relational 23
+  k=5: wrong&accepted 27, of which pointer-relational 23
+  k=10: wrong&accepted 27, of which pointer-relational 23
+  k=20: wrong&accepted 26, of which pointer-relational 22
+  k=50: wrong&accepted 10, of which pointer-relational 10

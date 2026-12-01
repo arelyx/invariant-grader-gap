@@ -1,0 +1,203 @@
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing audit/audit_condmf1.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.392s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file audit/audit_condmf1.c line 19 column 3 function main
+Unwinding loop 3 iteration 2   file audit/audit_condmf1.c line 19 column 3 function main
+Unwinding loop 3 iteration 3   file audit/audit_condmf1.c line 19 column 3 function main
+Unwinding loop 3 iteration 4   file audit/audit_condmf1.c line 19 column 3 function main
+Unwinding loop 3 iteration 5   file audit/audit_condmf1.c line 19 column 3 function main
+Not unwinding loop 3 iteration 6   file audit/audit_condmf1.c line 19 column 3 function main
+Unwinding loop 4 iteration 1   file audit/audit_condmf1.c line 25 column 3 function main
+Unwinding loop 4 iteration 2   file audit/audit_condmf1.c line 25 column 3 function main
+Unwinding loop 4 iteration 3   file audit/audit_condmf1.c line 25 column 3 function main
+Unwinding loop 4 iteration 4   file audit/audit_condmf1.c line 25 column 3 function main
+Unwinding loop 4 iteration 5   file audit/audit_condmf1.c line 25 column 3 function main
+Not unwinding loop 4 iteration 6   file audit/audit_condmf1.c line 25 column 3 function main
+Unwinding loop 5 iteration 1   file audit/audit_condmf1.c line 38 column 3 function main
+Unwinding loop 5 iteration 2   file audit/audit_condmf1.c line 38 column 3 function main
+Unwinding loop 5 iteration 3   file audit/audit_condmf1.c line 38 column 3 function main
+Unwinding loop 5 iteration 4   file audit/audit_condmf1.c line 38 column 3 function main
+Unwinding loop 5 iteration 5   file audit/audit_condmf1.c line 38 column 3 function main
+Not unwinding loop 5 iteration 6   file audit/audit_condmf1.c line 38 column 3 function main
+Symex completed in: 0.014s (212 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 141 assignments)
+Generated 1 VCC(s), 1 remaining after simplification (71 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file audit/audit_condmf1.c line 4 column 1 thread 0
+----------------------------------------------------
+  __trips = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file audit/audit_condmf1.c line 8 column 1 thread 0
+----------------------------------------------------
+  N = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file audit/audit_condmf1.c line 11 column 7 function main thread 0
+----------------------------------------------------
+  N = 536870911 (00011111 11111111 11111111 11111111)
+
+State 4 file audit/audit_condmf1.c line 17 column 3 function main thread 0
+----------------------------------------------------
+  i = 0 (00000000 00000000 00000000 00000000)
+
+State 6 file audit/audit_condmf1.c line 18 column 3 function main thread 0
+----------------------------------------------------
+  a = (signed int *)(&dynamic_1_array[0])
+
+State 7 file audit/audit_condmf1.c line 19 column 8 function main thread 0
+----------------------------------------------------
+  i = 0 (00000000 00000000 00000000 00000000)
+
+State 8 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 1 (00000000 00000000 00000000 00000001)
+
+State 9 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 10 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 11 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 12 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 13 file audit/audit_condmf1.c line 19 column 22 function main thread 0
+----------------------------------------------------
+  i = 1 (00000000 00000000 00000000 00000001)
+
+State 14 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 2 (00000000 00000000 00000000 00000010)
+
+State 15 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 16 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 17 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 18 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 19 file audit/audit_condmf1.c line 19 column 22 function main thread 0
+----------------------------------------------------
+  i = 2 (00000000 00000000 00000000 00000010)
+
+State 20 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 3 (00000000 00000000 00000000 00000011)
+
+State 21 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 22 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 23 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 24 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 25 file audit/audit_condmf1.c line 19 column 22 function main thread 0
+----------------------------------------------------
+  i = 3 (00000000 00000000 00000000 00000011)
+
+State 26 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 4 (00000000 00000000 00000000 00000100)
+
+State 27 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 28 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 29 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 30 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 31 file audit/audit_condmf1.c line 19 column 22 function main thread 0
+----------------------------------------------------
+  i = 4 (00000000 00000000 00000000 00000100)
+
+State 32 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 5 (00000000 00000000 00000000 00000101)
+
+State 33 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 34 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 35 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 36 file audit/audit_condmf1.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  a[i] = 0 (00000000)
+
+State 37 file audit/audit_condmf1.c line 19 column 22 function main thread 0
+----------------------------------------------------
+  i = 5 (00000000 00000000 00000000 00000101)
+
+State 38 file audit/audit_condmf1.c line 21 column 12 function main thread 0
+----------------------------------------------------
+  __trips = 6 (00000000 00000000 00000000 00000110)
+
+State 39 file audit/audit_condmf1.c line 5 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file audit/audit_condmf1.c line 5 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+audit/audit_condmf1.c, function assert
+  FAILED       [assert.assertion.1]  line 5  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

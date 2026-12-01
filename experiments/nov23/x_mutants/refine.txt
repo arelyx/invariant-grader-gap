@@ -1,0 +1,10 @@
+undecided: 20, of which implied by the source (weakening in positive position): 17
+ESBMC no answer: 34, of which implied by the source (weakening in positive position): 27
+undecided and not implied: 3: dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_2 `(((p * p) - (n * r)) + (q * r)) == 0`; hard-u_valuebound1_4.c::INVARIANT_MARKER_2 `((q * A) + r) == A`; s42iff_1.c::INVARIANT_MARKER_1 `(sum[0] == 1) && (sum >= 0)`
+k=1: 92/305 (30.2%) to 95/308 (30.8%)
+k=2: 13/305 (4.3%) to 16/308 (5.2%)
+k=5: 3/305 (1.0%) to 6/308 (1.9%)
+k=10: 2/305 (0.7%) to 5/308 (1.6%)
+k=20: 2/305 (0.7%) to 5/308 (1.6%)
+k=50: 2/305 (0.7%) to 5/308 (1.6%)
+still correct: 278, of which weakening in positive position: 146
