@@ -1,0 +1,11 @@
+Below is a C program. The loop whose body begins with the call `{marker}();` is the marked loop; the call is only a placeholder and does nothing.
+
+```c
+{program}
+```
+
+A ranking function for the marked loop is an integer expression over the program's variables whose value is at least 0 every time execution reaches `{marker}();` (the start of every trip around the loop, before the rest of the body runs). Its value must also be strictly smaller each time execution reaches `{marker}();` than it was the previous time during the same entry into the loop, so if such an expression exists the loop cannot run forever.
+
+Write one ranking function for the marked loop as a C expression that uses only variables in scope at `{marker}();`. Answer with only this JSON object:
+{{"ranking_function": "<C expression>"}}
+If you believe the loop need not terminate, still give your best expression and add "terminates": false to the object.

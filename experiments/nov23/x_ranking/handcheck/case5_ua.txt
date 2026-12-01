@@ -1,0 +1,109 @@
+# cmd: python3 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py --spec /home/arelyx/cse216-project/invariant-grader-gap/third_party/wonda/data/properties/unreach-call.prp --architecture 32bit --file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_b76ar1uu/prog.c --full-output --witness-dir /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_b76ar1uu --witness-name w
+# decision TRUE seconds 90.11
+on of SSA is unsat
+[2026-11-23 17:28:00,843 INFO  L134       CoverageAnalysis]: Checked inductivity of 5202 backedges. 2550 proven. 1791 refuted. 0 times theorem prover too weak. 861 trivial. 0 not checked.
+[2026-11-23 17:28:00,844 INFO  L136   FreeRefinementEngine]: Strategy CAMEL found an infeasible trace
+[2026-11-23 17:28:00,844 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleSmtInterpolCraig [1519664854]
+[2026-11-23 17:28:00,844 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleSmtInterpolCraig [1519664854] provided 0 perfect and 1 imperfect interpolant sequences
+[2026-11-23 17:28:00,844 INFO  L334   FreeRefinementEngine]: Using interpolant generator IpTcStrategyModuleZ3 [1698518302]
+[2026-11-23 17:28:00,844 INFO  L95    rtionOrderModulation]: Changing assertion order to MIX_INSIDE_OUTSIDE
+[2026-11-23 17:28:00,844 INFO  L173          SolverBuilder]: Constructing external solver with command: z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 17:28:00,844 INFO  L189       MonitoredProcess]: No working directory specified, using /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3
+[2026-11-23 17:28:00,847 INFO  L229       MonitoredProcess]: Starting monitored process 7 with /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (exit command is (exit), workingDir is null)
+[2026-11-23 17:28:00,853 INFO  L327       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (7)] Waiting until timeout for monitored process
+[2026-11-23 17:28:01,237 INFO  L229   tOrderPrioritization]: Assert order MIX_INSIDE_OUTSIDE issued 49 check-sat command(s)
+[2026-11-23 17:28:01,238 INFO  L230   tOrderPrioritization]: Conjunction of SSA is unsat
+[2026-11-23 17:28:01,248 INFO  L256         TraceCheckSpWp]: Trace formula consists of 894 conjuncts, 66 conjuncts are in the unsatisfiable core
+[2026-11-23 17:28:01,278 INFO  L279         TraceCheckSpWp]: Computing forward predicates...
+[2026-11-23 17:28:06,544 INFO  L134       CoverageAnalysis]: Checked inductivity of 5202 backedges. 4204 proven. 116 refuted. 0 times theorem prover too weak. 882 trivial. 0 not checked.
+[2026-11-23 17:28:06,544 INFO  L312         TraceCheckSpWp]: Computing backward predicates...
+[2026-11-23 17:28:10,499 INFO  L134       CoverageAnalysis]: Checked inductivity of 5202 backedges. 2580 proven. 1740 refuted. 0 times theorem prover too weak. 882 trivial. 0 not checked.
+[2026-11-23 17:28:10,500 INFO  L158   FreeRefinementEngine]: IpTcStrategyModuleZ3 [1698518302] provided 0 perfect and 2 imperfect interpolant sequences
+[2026-11-23 17:28:10,500 INFO  L185   FreeRefinementEngine]: Found 0 perfect and 3 imperfect interpolant sequences.
+[2026-11-23 17:28:10,500 INFO  L198   FreeRefinementEngine]: Number of different interpolants: perfect sequences [] imperfect sequences [35, 34, 34] total 99
+[2026-11-23 17:28:10,500 INFO  L121   tionRefinementEngine]: Using interpolant automaton builder IpAbStrategyModuleStraightlineAll [642347562]
+[2026-11-23 17:28:10,500 INFO  L85    oduleStraightlineAll]: Using 3 imperfect interpolants to construct interpolant automaton
+[2026-11-23 17:28:10,501 INFO  L548      AbstractCegarLoop]: INTERPOLANT automaton has 99 states
+[2026-11-23 17:28:10,501 INFO  L100   FreeRefinementEngine]: Using predicate unifier PredicateUnifier provided by strategy CAMEL
+[2026-11-23 17:28:10,503 INFO  L144   InterpolantAutomaton]: Constructing interpolant automaton starting with 99 interpolants.
+[2026-11-23 17:28:10,504 INFO  L146   InterpolantAutomaton]: CoverageRelationStatistics Valid=2071, Invalid=7631, Unknown=0, NotChecked=0, Total=9702
+[2026-11-23 17:28:10,504 INFO  L87              Difference]: Start difference. First operand 212 states and 212 transitions. Second operand  has 99 states, 99 states have (on average 3.8181818181818183) internal successors, (378), 99 states have internal predecessors, (378), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 17:28:11,270 INFO  L144             Difference]: Subtrahend was deterministic. Have not used determinization.
+[2026-11-23 17:28:11,270 INFO  L93              Difference]: Finished difference Result 212 states and 212 transitions.
+[2026-11-23 17:28:11,271 INFO  L141   InterpolantAutomaton]: Switched to read-only mode: deterministic interpolant automaton has 12 states. 
+[2026-11-23 17:28:11,271 INFO  L78                 Accepts]: Start accepts. Automaton has  has 99 states, 99 states have (on average 3.8181818181818183) internal successors, (378), 99 states have internal predecessors, (378), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 211
+[2026-11-23 17:28:11,272 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 17:28:11,272 INFO  L225             Difference]: With dead ends: 212
+[2026-11-23 17:28:11,272 INFO  L226             Difference]: Without dead ends: 0
+[2026-11-23 17:28:11,273 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 456 GetRequests, 359 SyntacticMatches, 0 SemanticMatches, 97 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 2489 ImplicationChecksByTransitivity, 8.0s TimeCoverageRelationStatistics Valid=2071, Invalid=7631, Unknown=0, NotChecked=0, Total=9702
+[2026-11-23 17:28:11,273 INFO  L435           NwaCegarLoop]: 19 mSDtfsCounter, 0 mSDsluCounter, 528 mSDsCounter, 0 mSdLazyCounter, 626 mSolverCounterSat, 0 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.6s Time, 0 mProtectedPredicate, 0 mProtectedAction, 0 SdHoareTripleChecker+Valid, 547 SdHoareTripleChecker+Invalid, 626 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Valid, 626 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.7s IncrementalHoareTripleChecker+Time
+[2026-11-23 17:28:11,273 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [0 Valid, 547 Invalid, 626 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [0 Valid, 626 Invalid, 0 Unknown, 0 Unchecked, 0.7s Time]
+[2026-11-23 17:28:11,274 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 0 states.
+[2026-11-23 17:28:11,274 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 0 to 0.
+[2026-11-23 17:28:11,274 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 0 states, 0 states have (on average 0.0) internal successors, (0), 0 states have internal predecessors, (0), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 17:28:11,274 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 0 states to 0 states and 0 transitions.
+[2026-11-23 17:28:11,274 INFO  L78                 Accepts]: Start accepts. Automaton has 0 states and 0 transitions. Word has length 211
+[2026-11-23 17:28:11,274 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 17:28:11,274 INFO  L471      AbstractCegarLoop]: Abstraction has 0 states and 0 transitions.
+[2026-11-23 17:28:11,275 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 99 states, 99 states have (on average 3.8181818181818183) internal successors, (378), 99 states have internal predecessors, (378), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 17:28:11,275 INFO  L276                IsEmpty]: Start isEmpty. Operand 0 states and 0 transitions.
+[2026-11-23 17:28:11,275 INFO  L282                IsEmpty]: Finished isEmpty. No accepting run.
+[2026-11-23 17:28:11,277 INFO  L782   garLoopResultBuilder]: Registering result SAFE for location ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION (0 of 1 remaining)
+[2026-11-23 17:28:11,285 INFO  L540       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (7)] Forceful destruction successful, exit code 0
+[2026-11-23 17:28:11,481 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable7,7 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true
+[2026-11-23 17:28:11,490 INFO  L422         BasicCegarLoop]: Path program histogram: [6, 1, 1]
+[2026-11-23 17:28:11,492 INFO  L343    DoubleDeckerVisitor]: Before removal of dead ends 0 states and 0 transitions.
+[2026-11-23 17:28:12,213 INFO  L170   ceAbstractionStarter]: Computing trace abstraction results
+[2026-11-23 17:28:12,243 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction CFG 23.11 05:28:12 BoogieIcfgContainer
+[2026-11-23 17:28:12,243 INFO  L131        PluginConnector]: ------------------------ END TraceAbstraction----------------------------
+[2026-11-23 17:28:12,243 INFO  L112        PluginConnector]: ------------------------Witness Printer----------------------------
+[2026-11-23 17:28:12,244 INFO  L270        PluginConnector]: Initializing Witness Printer...
+[2026-11-23 17:28:12,249 INFO  L274        PluginConnector]: Witness Printer initialized
+[2026-11-23 17:28:12,249 INFO  L184        PluginConnector]: Executing the observer RCFGCatcher from plugin Witness Printer for "de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 05:26:53" (3/4) ...
+[2026-11-23 17:28:12,251 INFO  L146         WitnessPrinter]: Generating witness for correct program
+[2026-11-23 17:28:12,261 INFO  L919   BoogieBacktranslator]: Reduced CFG by removing 8 nodes and edges
+[2026-11-23 17:28:12,261 INFO  L919   BoogieBacktranslator]: Reduced CFG by removing 3 nodes and edges
+[2026-11-23 17:28:12,262 INFO  L919   BoogieBacktranslator]: Reduced CFG by removing 2 nodes and edges
+[2026-11-23 17:28:12,324 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_b76ar1uu/w.graphml
+[2026-11-23 17:28:12,324 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_b76ar1uu/w.yml
+[2026-11-23 17:28:12,324 INFO  L131        PluginConnector]: ------------------------ END Witness Printer----------------------------
+[2026-11-23 17:28:12,325 INFO  L158              Benchmark]: Toolchain (without parser) took 79534.46ms. Allocated memory was 83.9MB in the beginning and 494.9MB in the end (delta: 411.0MB). Free memory was 60.1MB in the beginning and 353.3MB in the end (delta: -293.2MB). Peak memory consumption was 116.0MB. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,325 INFO  L158              Benchmark]: CDTParser took 0.51ms. Allocated memory is still 67.1MB. Free memory is still 45.2MB. There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,326 INFO  L158              Benchmark]: CACSL2BoogieTranslator took 402.54ms. Allocated memory is still 83.9MB. Free memory was 59.8MB in the beginning and 49.6MB in the end (delta: 10.2MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,326 INFO  L158              Benchmark]: Boogie Procedure Inliner took 49.76ms. Allocated memory is still 83.9MB. Free memory was 49.6MB in the beginning and 48.6MB in the end (delta: 922.1kB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,326 INFO  L158              Benchmark]: Boogie Preprocessor took 53.91ms. Allocated memory is still 83.9MB. Free memory was 48.6MB in the beginning and 47.6MB in the end (delta: 985.9kB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,326 INFO  L158              Benchmark]: RCFGBuilder took 632.11ms. Allocated memory is still 83.9MB. Free memory was 47.3MB in the beginning and 38.5MB in the end (delta: 8.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,327 INFO  L158              Benchmark]: TraceAbstraction took 78299.43ms. Allocated memory was 83.9MB in the beginning and 494.9MB in the end (delta: 411.0MB). Free memory was 38.2MB in the beginning and 357.6MB in the end (delta: -319.4MB). Peak memory consumption was 99.3MB. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,327 INFO  L158              Benchmark]: Witness Printer took 80.79ms. Allocated memory is still 494.9MB. Free memory was 357.6MB in the beginning and 353.3MB in the end (delta: 4.3MB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 17:28:12,329 INFO  L338   ainManager$Toolchain]: #######################  End [Toolchain 1] #######################
+ --- Results ---
+ * Results from de.uni_freiburg.informatik.ultimate.core:
+  - StatisticsResult: Toolchain Benchmarks
+    Benchmark results are:
+ * CDTParser took 0.51ms. Allocated memory is still 67.1MB. Free memory is still 45.2MB. There was no memory consumed. Max. memory is 16.1GB.
+ * CACSL2BoogieTranslator took 402.54ms. Allocated memory is still 83.9MB. Free memory was 59.8MB in the beginning and 49.6MB in the end (delta: 10.2MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Boogie Procedure Inliner took 49.76ms. Allocated memory is still 83.9MB. Free memory was 49.6MB in the beginning and 48.6MB in the end (delta: 922.1kB). There was no memory consumed. Max. memory is 16.1GB.
+ * Boogie Preprocessor took 53.91ms. Allocated memory is still 83.9MB. Free memory was 48.6MB in the beginning and 47.6MB in the end (delta: 985.9kB). There was no memory consumed. Max. memory is 16.1GB.
+ * RCFGBuilder took 632.11ms. Allocated memory is still 83.9MB. Free memory was 47.3MB in the beginning and 38.5MB in the end (delta: 8.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * TraceAbstraction took 78299.43ms. Allocated memory was 83.9MB in the beginning and 494.9MB in the end (delta: 411.0MB). Free memory was 38.2MB in the beginning and 357.6MB in the end (delta: -319.4MB). Peak memory consumption was 99.3MB. Max. memory is 16.1GB.
+ * Witness Printer took 80.79ms. Allocated memory is still 494.9MB. Free memory was 357.6MB in the beginning and 353.3MB in the end (delta: 4.3MB). There was no memory consumed. Max. memory is 16.1GB.
+ * Results from de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction:
+  - StatisticsResult: ErrorAutomatonStatistics
+    NumberErrorTraces: 0, NumberStatementsAllTraces: 0, NumberRelevantStatements: 0, 0.0s ErrorAutomatonConstructionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - PositiveResult [Line: 1]: a call to reach_error is unreachable
+    For all program executions holds that a call to reach_error is unreachable at this location
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 14 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 77.5s, OverallIterations: 8, TraceHistogramMax: 52, PathProgramHistogramMax: 6, EmptinessCheckTime: 0.0s, AutomataDifference: 37.5s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 410 SdHoareTripleChecker+Valid, 6.5s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 410 mSDsluCounter, 1095 SdHoareTripleChecker+Invalid, 5.5s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 1021 mSDsCounter, 157 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 5493 IncrementalHoareTripleChecker+Invalid, 5650 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 157 mSolverCounterUnsat, 74 mSDtfsCounter, 5493 mSolverCounterSat, 0.1s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 1333 GetRequests, 678 SyntacticMatches, 2 SemanticMatches, 653 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 36954 ImplicationChecksByTransitivity, 53.1s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=212occurred in iteration=7, InterpolantAutomatonStates: 403, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.1s AutomataMinimizationTime, 8 MinimizatonAttempts, 6 StatesRemovedByMinimization, 6 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.2s SsaConstructionTime, 2.2s SatisfiabilityAnalysisTime, 35.3s InterpolantComputationTime, 882 NumberOfCodeBlocks, 856 NumberOfCodeBlocksAsserted, 174 NumberOfCheckSat, 1296 ConstructedInterpolants, 0 QuantifiedInterpolants, 9923 SizeOfPredicates, 40 NumberOfNonLiveVariables, 1884 ConjunctsInSsa, 265 ConjunctsInUnsatCore, 20 InterpolantComputations, 2 PerfectInterpolantSequences, 11959/20496 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+  - AllSpecificationsHoldResult: All specifications hold
+    1 specifications checked. All of them hold
+  - InvariantResult [Line: 17]: Loop Invariant
+    Derived loop invariant: ((((((((((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (11 <= t)) && (a <= 5)) && (a <= ((long long) n + 1))) && (n <= 50)) && (((__int128) t + 25) <= s)) && (0 <= n)) || ((((((1 <= s) && (1 <= t)) && (__r_seen == 0)) && (n <= 50)) && (a == 0)) && (0 <= n))) || ((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (a <= 6)) && (((__int128) t + 36) <= s)) && (n <= 50)) && (36 <= n)) && (13 <= t))) || ((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (7 <= t)) && (a <= 3)) && (((__int128) 9 + t) <= s)) && (n <= 50)) && (9 <= n))) || (((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (((__int128) 6 + a) <= n)) && (a <= 4)) && (n <= 50)) && (9 <= t)) && (((__int128) 16 + t) <= s)) && (0 <= n))) || ((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (a <= 1)) && (((__int128) t + 1) <= s)) && (3 <= t)) && (n <= 50)) && (1 <= n))) || (((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (((__int128) 30 + a) <= n)) && (((__int128) 49 + t) <= s)) && (a <= 7)) && (n <= 50)) && (0 <= n)) && (15 <= t))) || (((((((((long long) 2 + n) <= ((__int128) __r_prev + a)) && (((__int128) t + 4) <= s)) && (5 <= t)) && (a <= 2)) && (a <= ((long long) n + 1))) && (n <= 50)) && (0 <= n)))
+RESULT: Ultimate proved your program to be correct!
+[2026-11-23 17:28:12,347 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Ended with exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Result:
+TRUE

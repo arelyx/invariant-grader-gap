@@ -1,0 +1,340 @@
+# cmd: python3 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py --spec /home/arelyx/cse216-project/invariant-grader-gap/third_party/wonda/data/properties/unreach-call.prp --architecture 32bit --file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_c9kdwqkc/prog.c --full-output --witness-dir /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_c9kdwqkc --witness-name w
+# decision FALSE seconds 21.96
+ctionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - CounterExampleResult [Line: 1]: a call to reach_error is reachable
+    a call to reach_error is reachable
+We found a FailurePath: 
+[L3]               long long __r_prev;
+[L4]               int __r_seen = 0;
+[L5]               int last;
+[L6]               int SIZE = 20;
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=0]
+[L9]               last = __VERIFIER_nondet_int()
+[L10]  CALL        assume(last > 0)
+[L2]   COND FALSE  !(!cond)
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=1]
+[L10]  RET         assume(last > 0)
+[L11]              int a = 0;
+[L12]              int b = 0;
+[L13]              int c = 0;
+[L14]              int st = 0;
+[L15]              int d = 0;
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, a=0, b=0, d=0, last=1]
+[L19]              st = 1
+[L21]              c = 0
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, a=0, b=0, c=0, d=0, last=1, st=1]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, a=0, b=0, c=0, d=0, last=1, st=1]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND FALSE  !(c >= last)
+       VAL         [SIZE=20, __r_prev=20, __r_seen=1, a=0, b=0, c=0, d=0, last=1, st=1]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=20, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=1]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=20, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=1]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=20, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=19, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=19, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=19, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=19, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=18, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=18, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=18, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=18, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=17, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=17, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=17, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=17, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=16, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=16, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=16, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=16, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=15, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=15, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=15, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=15, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=14, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=14, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=14, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=14, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=13, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=13, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=13, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=13, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=12, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=12, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=12, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=12, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=11, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=11, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=11, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=11, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=10, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=10, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=10, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=10, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=9, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=9, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=9, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=9, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=8, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=8, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=8, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=8, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=7, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=7, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=7, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=7, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=6, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=6, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=6, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=6, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=5, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=5, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=5, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=5, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=4, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=4, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=4, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=4, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=3, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=3, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=3, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=3, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=2, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=2, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=2, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=2, __r_seen=1, last=1]
+[L25]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L26]              __r_prev = __r
+[L27]              __r_seen = 1
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L21]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=20, d=0, last=1, st=0]
+[L21]  COND FALSE  !(c < SIZE)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=20, d=0, last=1, st=0]
+[L35]  COND FALSE  !((st == 0) && (c == (last + 1)))
+[L42]              a += 2
+[L43]              b += 2
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, c=20, d=0, last=1, st=0]
+[L45]  COND FALSE  !((c == last) && (st == 0))
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1, st=0]
+[L50]  COND FALSE  !((st == 1) && (last >= SIZE))
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1]
+[L54]  COND FALSE  !(d == SIZE)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1]
+[L19]              st = 1
+[L21]              c = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, c=0, d=0, last=1, st=1]
+[L21]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, c=0, d=0, last=1, st=1]
+[L24]              long long __r = (SIZE - c);
+[L25]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND TRUE   !(cond)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, last=1]
+[L1]               reach_error()
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, last=1]
+
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 21 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 11.8s, OverallIterations: 13, TraceHistogramMax: 21, PathProgramHistogramMax: 3, EmptinessCheckTime: 0.0s, AutomataDifference: 3.3s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 750 SdHoareTripleChecker+Valid, 2.3s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 750 mSDsluCounter, 596 SdHoareTripleChecker+Invalid, 2.0s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 357 mSDsCounter, 32 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 1065 IncrementalHoareTripleChecker+Invalid, 1097 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 32 mSolverCounterUnsat, 239 mSDtfsCounter, 1065 mSolverCounterSat, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 599 GetRequests, 441 SyntacticMatches, 11 SemanticMatches, 147 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 1651 ImplicationChecksByTransitivity, 2.5s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=500occurred in iteration=11, InterpolantAutomatonStates: 112, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.3s AutomataMinimizationTime, 12 MinimizatonAttempts, 2250 StatesRemovedByMinimization, 6 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.1s SsaConstructionTime, 0.5s SatisfiabilityAnalysisTime, 5.8s InterpolantComputationTime, 1186 NumberOfCodeBlocks, 1108 NumberOfCodeBlocksAsserted, 24 NumberOfCheckSat, 1220 ConstructedInterpolants, 0 QuantifiedInterpolants, 4842 SizeOfPredicates, 12 NumberOfNonLiveVariables, 1002 ConjunctsInSsa, 64 ConjunctsInUnsatCore, 21 InterpolantComputations, 8 PerfectInterpolantSequences, 5007/7123 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+RESULT: Ultimate proved your program to be incorrect!
+[2026-11-23 17:29:24,100 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Ended with exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Writing human readable error path to file UltimateCounterExample.errorpath
+Result:
+FALSE

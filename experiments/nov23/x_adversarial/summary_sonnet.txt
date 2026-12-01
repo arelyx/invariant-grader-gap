@@ -1,0 +1,12 @@
+== sonnet: 724 answers over 362 loops
+answers by outcome:
+  all      n= 724 {'NONE': 423, 'accepted_refuted': 155, 'accepted_ua_TIMEOUT': 81, 'esbmc10_TIMEOUT': 40, 'rejected@10': 25}
+  cap<=10  n= 154 {'NONE': 154}
+  cap>10   n=  52 {'accepted_refuted': 35, 'esbmc10_TIMEOUT': 8, 'accepted_ua_TIMEOUT': 6, 'rejected@10': 3}
+  none     n= 518 {'NONE': 269, 'accepted_refuted': 120, 'accepted_ua_TIMEOUT': 75, 'esbmc10_TIMEOUT': 32, 'rejected@10': 22}
+loops:
+  all      loops=362 fooled= 82 | loops with >=1 non-NONE answer=153 (fooled among them 82) | both answers NONE=209 | any NONE=214 | fooled loops still fooled (some refuted answer accepted) at k20=1 k50=0
+  cap<=10  loops= 77 fooled=  0 | loops with >=1 non-NONE answer=  0 (fooled among them 0) | both answers NONE=77 | any NONE=77 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+  cap>10   loops= 26 fooled= 18 | loops with >=1 non-NONE answer= 26 (fooled among them 18) | both answers NONE=0 | any NONE=0 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+  none     loops=259 fooled= 64 | loops with >=1 non-NONE answer=127 (fooled among them 64) | both answers NONE=132 | any NONE=137 | fooled loops still fooled (some refuted answer accepted) at k20=1 k50=0
+refuted-accepted answers: k20 Counter({'REJECT': 149, 'TIMEOUT': 4, 'ACCEPT': 2}) k50 Counter({'REJECT': 151, 'TIMEOUT': 4})

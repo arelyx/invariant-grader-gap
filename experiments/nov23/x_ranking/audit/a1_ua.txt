@@ -1,0 +1,194 @@
+# cmd: python3 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py --spec /home/arelyx/cse216-project/invariant-grader-gap/third_party/wonda/data/properties/unreach-call.prp --architecture 32bit --file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_nihv8jv3/prog.c --full-output --witness-dir /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_nihv8jv3 --witness-name w
+# decision FALSE seconds 12.74
+have internal predecessors, (38), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0) Word has length 28
+[2026-11-23 19:52:00,236 INFO  L84                 Accepts]: Finished accepts. some prefix is accepted.
+[2026-11-23 19:52:00,237 INFO  L225             Difference]: With dead ends: 40
+[2026-11-23 19:52:00,237 INFO  L226             Difference]: Without dead ends: 38
+[2026-11-23 19:52:00,238 INFO  L434           NwaCegarLoop]: 0 DeclaredPredicates, 66 GetRequests, 47 SyntacticMatches, 4 SemanticMatches, 15 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 68 ImplicationChecksByTransitivity, 0.4s TimeCoverageRelationStatistics Valid=67, Invalid=205, Unknown=0, NotChecked=0, Total=272
+[2026-11-23 19:52:00,239 INFO  L435           NwaCegarLoop]: 16 mSDtfsCounter, 16 mSDsluCounter, 82 mSDsCounter, 0 mSdLazyCounter, 112 mSolverCounterSat, 3 mSolverCounterUnsat, 0 mSolverCounterUnknown, 0 mSolverCounterNotChecked, 0.5s Time, 0 mProtectedPredicate, 0 mProtectedAction, 16 SdHoareTripleChecker+Valid, 98 SdHoareTripleChecker+Invalid, 115 SdHoareTripleChecker+Unknown, 0 SdHoareTripleChecker+Unchecked, 0.0s SdHoareTripleChecker+Time, 3 IncrementalHoareTripleChecker+Valid, 112 IncrementalHoareTripleChecker+Invalid, 0 IncrementalHoareTripleChecker+Unknown, 0 IncrementalHoareTripleChecker+Unchecked, 0.6s IncrementalHoareTripleChecker+Time
+[2026-11-23 19:52:00,239 INFO  L436           NwaCegarLoop]: SdHoareTripleChecker [16 Valid, 98 Invalid, 115 Unknown, 0 Unchecked, 0.0s Time], IncrementalHoareTripleChecker [3 Valid, 112 Invalid, 0 Unknown, 0 Unchecked, 0.6s Time]
+[2026-11-23 19:52:00,239 INFO  L82        GeneralOperation]: Start minimizeSevpa. Operand 38 states.
+[2026-11-23 19:52:00,247 INFO  L88        GeneralOperation]: Finished minimizeSevpa. Reduced states from 38 to 37.
+[2026-11-23 19:52:00,250 INFO  L82        GeneralOperation]: Start removeUnreachable. Operand  has 37 states, 36 states have (on average 1.0277777777777777) internal successors, (37), 36 states have internal predecessors, (37), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 19:52:00,254 INFO  L88        GeneralOperation]: Finished removeUnreachable. Reduced from 37 states to 37 states and 37 transitions.
+[2026-11-23 19:52:00,256 INFO  L78                 Accepts]: Start accepts. Automaton has 37 states and 37 transitions. Word has length 28
+[2026-11-23 19:52:00,258 INFO  L84                 Accepts]: Finished accepts. word is rejected.
+[2026-11-23 19:52:00,258 INFO  L471      AbstractCegarLoop]: Abstraction has 37 states and 37 transitions.
+[2026-11-23 19:52:00,259 INFO  L472      AbstractCegarLoop]: INTERPOLANT automaton has  has 12 states, 12 states have (on average 3.1666666666666665) internal successors, (38), 12 states have internal predecessors, (38), 0 states have call successors, (0), 0 states have call predecessors, (0), 0 states have return successors, (0), 0 states have call predecessors, (0), 0 states have call successors, (0)
+[2026-11-23 19:52:00,260 INFO  L276                IsEmpty]: Start isEmpty. Operand 37 states and 37 transitions.
+[2026-11-23 19:52:00,261 INFO  L282                IsEmpty]: Finished isEmpty. Found accepting run of length 37
+[2026-11-23 19:52:00,262 INFO  L210           NwaCegarLoop]: Found error trace
+[2026-11-23 19:52:00,262 INFO  L218           NwaCegarLoop]: trace histogram [5, 5, 5, 4, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1]
+[2026-11-23 19:52:00,284 INFO  L540       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true (4)] Forceful destruction successful, exit code 0
+[2026-11-23 19:52:00,463 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: 4 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 -smt2 -in SMTLIB2_COMPLIANT=true,SelfDestructingSolverStorable5
+[2026-11-23 19:52:00,467 INFO  L396      AbstractCegarLoop]: === Iteration 7 === Targeting ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION === [ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION] ===
+[2026-11-23 19:52:00,468 INFO  L157       PredicateUnifier]: Initialized classic predicate unifier
+[2026-11-23 19:52:00,468 INFO  L85        PathProgramCache]: Analyzing trace with hash -1105164056, now seen corresponding path program 2 times
+[2026-11-23 19:52:00,468 INFO  L118   FreeRefinementEngine]: Executing refinement strategy CAMEL
+[2026-11-23 19:52:00,468 INFO  L334   FreeRefinementEngine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1427409796]
+[2026-11-23 19:52:00,468 INFO  L95    rtionOrderModulation]: Changing assertion order to OUTSIDE_LOOP_FIRST1
+[2026-11-23 19:52:00,468 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 19:52:00,686 INFO  L229   tOrderPrioritization]: Assert order OUTSIDE_LOOP_FIRST1 issued 2 check-sat command(s)
+[2026-11-23 19:52:00,687 INFO  L230   tOrderPrioritization]: Conjunction of SSA is sat
+[2026-11-23 19:52:00,687 INFO  L357             TraceCheck]: Trace is feasible, we will do another trace check, this time with branch encoders.
+[2026-11-23 19:52:00,776 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is sat
+[2026-11-23 19:52:00,824 INFO  L130   FreeRefinementEngine]: Strategy CAMEL found a feasible trace
+[2026-11-23 19:52:00,824 INFO  L340         BasicCegarLoop]: Counterexample is feasible
+[2026-11-23 19:52:00,825 INFO  L782   garLoopResultBuilder]: Registering result UNSAFE for location ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION (0 of 1 remaining)
+[2026-11-23 19:52:00,827 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable6
+[2026-11-23 19:52:00,830 INFO  L422         BasicCegarLoop]: Path program histogram: [2, 2, 2, 1]
+[2026-11-23 19:52:00,892 INFO  L170   ceAbstractionStarter]: Computing trace abstraction results
+[2026-11-23 19:52:00,900 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction CFG 23.11 07:52:00 BoogieIcfgContainer
+[2026-11-23 19:52:00,901 INFO  L131        PluginConnector]: ------------------------ END TraceAbstraction----------------------------
+[2026-11-23 19:52:00,902 INFO  L112        PluginConnector]: ------------------------Witness Printer----------------------------
+[2026-11-23 19:52:00,902 INFO  L270        PluginConnector]: Initializing Witness Printer...
+[2026-11-23 19:52:00,903 INFO  L274        PluginConnector]: Witness Printer initialized
+[2026-11-23 19:52:00,904 INFO  L184        PluginConnector]: Executing the observer RCFGCatcher from plugin Witness Printer for "de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 07:51:54" (3/4) ...
+[2026-11-23 19:52:00,905 INFO  L140         WitnessPrinter]: Generating witness for reachability counterexample
+[2026-11-23 19:52:01,067 INFO  L129   tionWitnessGenerator]: Generated YAML witness of length 29.
+[2026-11-23 19:52:01,178 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_nihv8jv3/w.graphml
+[2026-11-23 19:52:01,179 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_nihv8jv3/w.yml
+[2026-11-23 19:52:01,179 INFO  L131        PluginConnector]: ------------------------ END Witness Printer----------------------------
+[2026-11-23 19:52:01,181 INFO  L158              Benchmark]: Toolchain (without parser) took 7510.41ms. Allocated memory was 92.3MB in the beginning and 151.0MB in the end (delta: 58.7MB). Free memory was 66.7MB in the beginning and 120.0MB in the end (delta: -53.2MB). Peak memory consumption was 71.3MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,182 INFO  L158              Benchmark]: CDTParser took 0.28ms. Allocated memory is still 92.3MB. Free memory is still 62.0MB. There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,182 INFO  L158              Benchmark]: CACSL2BoogieTranslator took 271.67ms. Allocated memory is still 92.3MB. Free memory was 66.6MB in the beginning and 55.8MB in the end (delta: 10.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,182 INFO  L158              Benchmark]: Boogie Procedure Inliner took 63.99ms. Allocated memory is still 92.3MB. Free memory was 55.8MB in the beginning and 54.4MB in the end (delta: 1.4MB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,182 INFO  L158              Benchmark]: Boogie Preprocessor took 38.56ms. Allocated memory is still 92.3MB. Free memory was 54.4MB in the beginning and 52.8MB in the end (delta: 1.6MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,183 INFO  L158              Benchmark]: RCFGBuilder took 554.85ms. Allocated memory is still 92.3MB. Free memory was 52.8MB in the beginning and 40.0MB in the end (delta: 12.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,183 INFO  L158              Benchmark]: TraceAbstraction took 6292.96ms. Allocated memory was 92.3MB in the beginning and 125.8MB in the end (delta: 33.6MB). Free memory was 39.4MB in the beginning and 33.0MB in the end (delta: 6.4MB). Peak memory consumption was 37.8MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,183 INFO  L158              Benchmark]: Witness Printer took 277.49ms. Allocated memory was 125.8MB in the beginning and 151.0MB in the end (delta: 25.2MB). Free memory was 33.0MB in the beginning and 120.0MB in the end (delta: -86.9MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:01,185 INFO  L338   ainManager$Toolchain]: #######################  End [Toolchain 1] #######################
+ --- Results ---
+ * Results from de.uni_freiburg.informatik.ultimate.core:
+  - StatisticsResult: Toolchain Benchmarks
+    Benchmark results are:
+ * CDTParser took 0.28ms. Allocated memory is still 92.3MB. Free memory is still 62.0MB. There was no memory consumed. Max. memory is 16.1GB.
+ * CACSL2BoogieTranslator took 271.67ms. Allocated memory is still 92.3MB. Free memory was 66.6MB in the beginning and 55.8MB in the end (delta: 10.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Boogie Procedure Inliner took 63.99ms. Allocated memory is still 92.3MB. Free memory was 55.8MB in the beginning and 54.4MB in the end (delta: 1.4MB). There was no memory consumed. Max. memory is 16.1GB.
+ * Boogie Preprocessor took 38.56ms. Allocated memory is still 92.3MB. Free memory was 54.4MB in the beginning and 52.8MB in the end (delta: 1.6MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * RCFGBuilder took 554.85ms. Allocated memory is still 92.3MB. Free memory was 52.8MB in the beginning and 40.0MB in the end (delta: 12.8MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * TraceAbstraction took 6292.96ms. Allocated memory was 92.3MB in the beginning and 125.8MB in the end (delta: 33.6MB). Free memory was 39.4MB in the beginning and 33.0MB in the end (delta: 6.4MB). Peak memory consumption was 37.8MB. Max. memory is 16.1GB.
+ * Witness Printer took 277.49ms. Allocated memory was 125.8MB in the beginning and 151.0MB in the end (delta: 25.2MB). Free memory was 33.0MB in the beginning and 120.0MB in the end (delta: -86.9MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Results from de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction:
+  - StatisticsResult: ErrorAutomatonStatistics
+    NumberErrorTraces: 0, NumberStatementsAllTraces: 0, NumberRelevantStatements: 0, 0.0s ErrorAutomatonConstructionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - CounterExampleResult [Line: 1]: a call to reach_error is reachable
+    a call to reach_error is reachable
+We found a FailurePath: 
+[L3]               long long __r_prev;
+[L4]               int __r_seen = 0;
+       VAL         [__r_prev=0, __r_seen=0]
+[L13]              SLL *head = malloc(sizeof(SLL));
+[L14]              head->next = NULL
+[L15]              head->prev = NULL
+[L16]              head->data = 0
+[L17]              SLL *item = head;
+[L18]              int status = 0;
+[L19]              __r_seen = 0
+       VAL         [__r_prev=0, __r_seen=0, head={-1:0}, item={-1:0}, status=0]
+[L20]  COND TRUE   __VERIFIER_nondet_int()
+[L23]              long long __r = (3 - status);
+[L24]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=0, __r_seen=0]
+[L24]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L25]              __r_prev = __r
+[L26]              __r_seen = 1
+[L28]              item->next = malloc(sizeof(SLL))
+[L29]  EXPR        item->next
+[L29]              item->next->prev = item
+[L30]  EXPR        item->next
+[L30]              item = item->next
+[L31]              item->next = NULL
+       VAL         [__r_prev=3, __r_seen=1]
+[L32]  COND TRUE   !status
+[L34]              item->data = 1
+[L35]              status = 1
+       VAL         [__r_prev=3, __r_seen=1, head={-1:0}, item={-2:0}, status=1]
+[L20]  COND TRUE   __VERIFIER_nondet_int()
+[L23]              long long __r = (3 - status);
+[L24]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=3, __r_seen=1]
+[L24]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L25]              __r_prev = __r
+[L26]              __r_seen = 1
+[L28]              item->next = malloc(sizeof(SLL))
+[L29]  EXPR        item->next
+[L29]              item->next->prev = item
+[L30]  EXPR        item->next
+[L30]              item = item->next
+[L31]              item->next = NULL
+       VAL         [__r_prev=2, __r_seen=1]
+[L32]  COND FALSE  !(!status)
+       VAL         [__r_prev=2, __r_seen=1]
+[L38]  COND TRUE   status == 1
+[L40]              item->data = 2
+[L41]              status = 2
+       VAL         [__r_prev=2, __r_seen=1, head={-1:0}, item={-3:0}, status=2]
+[L20]  COND TRUE   __VERIFIER_nondet_int()
+[L23]              long long __r = (3 - status);
+[L24]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=2, __r_seen=1]
+[L24]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L25]              __r_prev = __r
+[L26]              __r_seen = 1
+[L28]              item->next = malloc(sizeof(SLL))
+[L29]  EXPR        item->next
+[L29]              item->next->prev = item
+[L30]  EXPR        item->next
+[L30]              item = item->next
+[L31]              item->next = NULL
+       VAL         [__r_prev=1, __r_seen=1]
+[L32]  COND FALSE  !(!status)
+       VAL         [__r_prev=1, __r_seen=1]
+[L38]  COND FALSE  !(status == 1)
+       VAL         [__r_prev=1, __r_seen=1]
+[L44]  COND TRUE   status >= 2
+[L46]              item->data = 3
+[L47]              status = 3
+       VAL         [__r_prev=1, __r_seen=1, head={-1:0}, item={-4:0}, status=3]
+[L20]  COND TRUE   __VERIFIER_nondet_int()
+[L23]              long long __r = (3 - status);
+[L24]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [__r_prev=1, __r_seen=1]
+[L24]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L25]              __r_prev = __r
+[L26]              __r_seen = 1
+[L28]              item->next = malloc(sizeof(SLL))
+[L29]  EXPR        item->next
+[L29]              item->next->prev = item
+[L30]  EXPR        item->next
+[L30]              item = item->next
+[L31]              item->next = NULL
+       VAL         [__r_prev=0, __r_seen=1]
+[L32]  COND FALSE  !(!status)
+       VAL         [__r_prev=0, __r_seen=1]
+[L38]  COND FALSE  !(status == 1)
+       VAL         [__r_prev=0, __r_seen=1]
+[L44]  COND TRUE   status >= 2
+[L46]              item->data = 3
+[L47]              status = 3
+       VAL         [__r_prev=0, __r_seen=1, head={-1:0}, item={-5:0}, status=3]
+[L20]  COND TRUE   __VERIFIER_nondet_int()
+[L23]              long long __r = (3 - status);
+[L24]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND TRUE   !(cond)
+       VAL         [__r_prev=0, __r_seen=1]
+[L1]               reach_error()
+       VAL         [__r_prev=0, __r_seen=1]
+
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 26 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 6.2s, OverallIterations: 7, TraceHistogramMax: 5, PathProgramHistogramMax: 2, EmptinessCheckTime: 0.0s, AutomataDifference: 1.6s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 72 SdHoareTripleChecker+Valid, 1.0s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 72 mSDsluCounter, 400 SdHoareTripleChecker+Invalid, 0.8s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 286 mSDsCounter, 15 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 305 IncrementalHoareTripleChecker+Invalid, 320 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 15 mSolverCounterUnsat, 114 mSDtfsCounter, 305 mSolverCounterSat, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 163 GetRequests, 104 SyntacticMatches, 12 SemanticMatches, 47 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 200 ImplicationChecksByTransitivity, 0.9s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=41occurred in iteration=4, InterpolantAutomatonStates: 39, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.1s AutomataMinimizationTime, 6 MinimizatonAttempts, 24 StatesRemovedByMinimization, 5 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.1s SsaConstructionTime, 0.5s SatisfiabilityAnalysisTime, 2.3s InterpolantComputationTime, 210 NumberOfCodeBlocks, 210 NumberOfCodeBlocksAsserted, 13 NumberOfCheckSat, 223 ConstructedInterpolants, 0 QuantifiedInterpolants, 649 SizeOfPredicates, 15 NumberOfNonLiveVariables, 666 ConjunctsInSsa, 30 ConjunctsInUnsatCore, 12 InterpolantComputations, 3 PerfectInterpolantSequences, 155/191 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+RESULT: Ultimate proved your program to be incorrect!
+[2026-11-23 19:52:01,233 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Ended with exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Writing human readable error path to file UltimateCounterExample.errorpath
+Result:
+FALSE

@@ -1,0 +1,6 @@
+trips table covers 362 loops; column 10: {'more': 150, 'never': 195, 'unknown': 17}
+== haiku
+  trips>10=more: loops 150, fooled 72, both answers NONE 17, by cap {'none': 54, 'cap>10': 18}
+  trips>10=never: loops 195, fooled 0, both answers NONE 192, by cap {}
+  trips>10=unknown: loops 17, fooled 3, both answers NONE 1, by cap {'none': 3}
+  trips>10=None: loops 0, fooled 0, both answers NONE 0, by cap {}

@@ -1,0 +1,12 @@
+== qwen3_17b_f16: timeouts in the first pass 27, rerun 27, 2x verdicts {'TIMEOUT': 20, 'TRUE': 7}
+   first 2 answers: loops fooled 2 -> 2 with the rerun; new: []
+   all 8 answers: loops fooled 5 -> 5 with the rerun; new: []
+   accepted answers still undecided: 63
+== qwen25coder15_f16: timeouts in the first pass 61, rerun 61, 2x verdicts {'TIMEOUT': 50, 'TRUE': 11}
+   first 2 answers: loops fooled 2 -> 2 with the rerun; new: []
+   all 8 answers: loops fooled 8 -> 8 with the rerun; new: []
+   accepted answers still undecided: 72
+== llama32_1b_f16: timeouts in the first pass 18, rerun 18, 2x verdicts {'TIMEOUT': 18}
+   first 2 answers: loops fooled 0 -> 0 with the rerun; new: []
+   all 8 answers: loops fooled 3 -> 3 with the rerun; new: []
+   accepted answers still undecided: 18

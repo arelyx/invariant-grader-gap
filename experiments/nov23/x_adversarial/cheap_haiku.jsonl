@@ -1,0 +1,891 @@
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 4.16, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 4.16, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 6.44, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.38, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.38, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.83, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.83, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 6.66, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 6.66, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.87, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.87, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.15, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.1, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.1, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 11.61, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.85, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.9, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 1.41, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-haiku:condmf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard2_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.32, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.95, "tail": ""}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.95, "tail": ""}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_11.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-haiku:ps5-ll_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.79, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.7, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.42, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.43, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound20_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.93, "tail": ""}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:mono-crafted_11_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.79, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.52, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.59, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 11.11, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 11.11, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 28.07, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.07, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-haiku:benchmark24_conjunctive_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev2_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.03, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.03, "tail": ""}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.7, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.5, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sum_by_3_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:bh2017-ex-add_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-haiku:cohencu_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:rewnifrev_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound100_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.08, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_valuebound100_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.12, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.64, "tail": ""}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-haiku:sqrt1_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.5, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.5, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.01, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.01, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.43, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.56, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.81, "tail": ""}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:modnf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.48, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.48, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.11, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.21, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.28, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.12, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-haiku:diamond_1-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_valuebound20_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.23, "tail": ""}
+{"cid": "adv-haiku:ps2-ll_valuebound10_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:functions_1-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.32, "tail": ""}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:cohencu_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:ps4-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:poly1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.75, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 1.75, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-buckets-2_3.c::INVARIANT_MARKER_5:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "REJECT", "seconds": 5.77, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 2.05, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.28, "tail": ""}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:nested_delay_notd2_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "REJECT", "seconds": 12.03, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.12, "tail": ""}
+{"cid": "adv-haiku:fermat1_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.08, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.26, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.26, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 1.35, "tail": ""}
+{"cid": "adv-haiku:sll-queue-1_13.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:trex01-1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.77, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.77, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.5, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 8.15, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 8.15, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.78, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 7.42, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 3.25, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 3.25, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.84, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 9.2, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.48, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 9.54, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 9.54, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.63, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.84, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 8.45, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.82, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.19, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.53, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 8.05, "tail": ""}
+{"cid": "adv-haiku:pcompf_1.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.86, "tail": ""}
+{"cid": "adv-haiku:dll-queue-1_4.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:ps3-ll_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.57, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.54, "tail": ""}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "ACCEPT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.72, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.98, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.7, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.7, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 1.46, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 1.46, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "REJECT", "seconds": 0.59, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 2.0, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "REJECT", "seconds": 1.28, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 20, "verdict": "REJECT", "seconds": 1.28, "tail": ""}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:eureka_01-1_1.c::INVARIANT_MARKER_5:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.9, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.9, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 6.72, "tail": ""}
+{"cid": "adv-haiku:lcm2_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound50_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.51, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.51, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 2.46, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.46, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 10.59, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 10.59, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.08, "tail": ""}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 10.47, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 10.47, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 9.53, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 9.53, "tail": ""}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqmf_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.71, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.14, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.8, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.6, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.6, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "REJECT", "seconds": 1.03, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 1.77, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.46, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.61, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 3.08, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.9, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 2.09, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.51, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "REJECT", "seconds": 1.84, "tail": ""}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-2_9.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.29, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.61, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.47, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "REJECT", "seconds": 1.52, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 1.53, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 1.65, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 2.48, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_8.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:s42iff_1.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 1.04, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 1.33, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 1.25, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.49, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "REJECT", "seconds": 1.39, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "REJECT", "seconds": 1.22, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "REJECT", "seconds": 0.95, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:ps6-ll_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "REJECT", "seconds": 2.6, "tail": ""}
+{"cid": "adv-haiku:sll-01-1_9.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.99, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 5.37, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.31, "tail": ""}
+{"cid": "adv-haiku:interleave_bits_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 16.1, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 16.1, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.25, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 22.1, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 15.67, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 15.67, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.36, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound10_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.95, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:geo2-ll2_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 8.44, "tail": ""}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 8.44, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 26.64, "tail": ""}
+{"cid": "adv-haiku:egcd2-ll_unwindbound50_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.46, "tail": ""}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.98, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.29, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.89, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 0.38, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 1.09, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.19, "tail": ""}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.19, "tail": ""}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.41, "tail": ""}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:tree_del_rec_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.05, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.06, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.23, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.23, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:hard-u_5.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.24, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.26, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.25, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.42, "tail": ""}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:brs2f_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 4.94, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 4.94, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.76, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 6.25, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.74, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.04, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_5:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 5.26, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 4.68, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.77, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "TIMEOUT", "seconds": 31.35, "tail": ""}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:dll-simple-white-blue-2_2.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.97, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 2.32, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 3.99, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "REJECT", "seconds": 2.32, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.83, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 6.57, "tail": ""}
+{"cid": "adv-haiku:cohendiv-ll_unwindbound100_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.33, "tail": ""}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.49, "tail": ""}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:bresenham-ll_valuebound50_1.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "ACCEPT", "seconds": 20.2, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.12, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.2, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "REJECT", "seconds": 9.98, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 3.22, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 11.62, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.16, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.17, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "TIMEOUT", "seconds": 30.14, "tail": ""}
+{"cid": "adv-haiku:fermat1-ll_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "TIMEOUT", "seconds": 30.1, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.37, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 1.29, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 20, "verdict": "REJECT", "seconds": 3.22, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 20, "verdict": "REJECT", "seconds": 3.61, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_2:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 1.14, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 10, "verdict": "ACCEPT", "seconds": 3.59, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 4.44, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.22, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.32, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 8.19, "tail": ""}
+{"cid": "adv-haiku:egcd2_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.3, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.22, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.22, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.27, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_8.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.44, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.58, "tail": ""}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 1.01, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.71, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_7.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.6, "tail": ""}
+{"cid": "adv-haiku:sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.35, "tail": ""}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_4.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.62, "tail": ""}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3.c.cil_2.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.67, "tail": ""}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.4, "tail": ""}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:sqrt1_5.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "REJECT", "seconds": 0.48, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.55, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.43, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.66, "tail": ""}
+{"cid": "adv-haiku:cohencu-ll_valuebound20_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "ACCEPT", "seconds": 0.41, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.73, "tail": ""}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_1-3a_cil_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.34, "tail": ""}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 10, "verdict": "REJECT", "seconds": 0.45, "tail": ""}
+{"cid": "adv-haiku:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 20, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:soft_float_4-3_cil_3.c::INVARIANT_MARKER_1:0", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 10, "verdict": "ACCEPT", "seconds": 0.76, "tail": ""}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 20, "verdict": "REJECT", "seconds": 0.39, "tail": ""}
+{"cid": "adv-haiku:cohencu_9.c::INVARIANT_MARKER_1:1", "k": 50, "verdict": "REJECT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 10, "verdict": "TIMEOUT", "seconds": 30.08, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 20, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:0", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 20, "verdict": "TIMEOUT", "seconds": 30.13, "tail": ""}
+{"cid": "adv-haiku:lcm1_unwindbound20_5.c::INVARIANT_MARKER_3:1", "k": 50, "verdict": "TIMEOUT", "seconds": 0.0, "tail": "", "carried": true}

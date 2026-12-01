@@ -1,0 +1,1 @@
+{"case": "3_noreset", "expr": "SIZE - c", "note": "reset removed: must fail on 2nd entry", "esbmc": {"1": "ACCEPT", "2": "ACCEPT", "5": "ACCEPT", "10": "ACCEPT", "20": "ACCEPT", "21": "REJECT", "50": "REJECT"}, "ua": {"decision": "FALSE", "seconds": 21.96}}

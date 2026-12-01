@@ -1,0 +1,248 @@
+# cmd: python3 /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py --spec /home/arelyx/cse216-project/invariant-grader-gap/third_party/wonda/data/properties/unreach-call.prp --architecture 32bit --file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_wr0zjial/prog.c --full-output --witness-dir /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_wr0zjial --witness-name w
+# decision FALSE seconds 11.35
+gine]: Using trace check IpTcStrategyModuleSmtInterpolCraig [1993904862]
+[2026-11-23 19:52:25,866 INFO  L97    rtionOrderModulation]: Keeping assertion order NOT_INCREMENTALLY
+[2026-11-23 19:52:25,866 INFO  L127          SolverBuilder]: Constructing new instance of SMTInterpol with explicit timeout -1 ms and remaining time -1 ms
+[2026-11-23 19:52:25,876 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is sat
+[2026-11-23 19:52:25,876 INFO  L357             TraceCheck]: Trace is feasible, we will do another trace check, this time with branch encoders.
+[2026-11-23 19:52:25,883 INFO  L136    AnnotateAndAsserter]: Conjunction of SSA is sat
+[2026-11-23 19:52:25,900 INFO  L130   FreeRefinementEngine]: Strategy CAMEL found a feasible trace
+[2026-11-23 19:52:25,901 INFO  L340         BasicCegarLoop]: Counterexample is feasible
+[2026-11-23 19:52:25,902 INFO  L782   garLoopResultBuilder]: Registering result UNSAFE for location ULTIMATE.startErr0ASSERT_VIOLATIONERROR_FUNCTION (0 of 1 remaining)
+[2026-11-23 19:52:25,904 WARN  L453      AbstractCegarLoop]: Destroyed unattended storables created during the last iteration: SelfDestructingSolverStorable13
+[2026-11-23 19:52:25,907 INFO  L422         BasicCegarLoop]: Path program histogram: [3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[2026-11-23 19:52:25,940 INFO  L170   ceAbstractionStarter]: Computing trace abstraction results
+[2026-11-23 19:52:25,941 INFO  L201        PluginConnector]: Adding new model de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction CFG 23.11 07:52:25 BoogieIcfgContainer
+[2026-11-23 19:52:25,942 INFO  L131        PluginConnector]: ------------------------ END TraceAbstraction----------------------------
+[2026-11-23 19:52:25,942 INFO  L112        PluginConnector]: ------------------------Witness Printer----------------------------
+[2026-11-23 19:52:25,942 INFO  L270        PluginConnector]: Initializing Witness Printer...
+[2026-11-23 19:52:25,942 INFO  L274        PluginConnector]: Witness Printer initialized
+[2026-11-23 19:52:25,943 INFO  L184        PluginConnector]: Executing the observer RCFGCatcher from plugin Witness Printer for "de.uni_freiburg.informatik.ultimate.plugins.generator.rcfgbuilder CFG 23.11 07:52:20" (3/4) ...
+[2026-11-23 19:52:25,944 INFO  L140         WitnessPrinter]: Generating witness for reachability counterexample
+[2026-11-23 19:52:25,986 INFO  L129   tionWitnessGenerator]: Generated YAML witness of length 54.
+[2026-11-23 19:52:26,057 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_wr0zjial/w.graphml
+[2026-11-23 19:52:26,057 INFO  L149         WitnessManager]: Wrote witness to /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/ua_wr0zjial/w.yml
+[2026-11-23 19:52:26,057 INFO  L131        PluginConnector]: ------------------------ END Witness Printer----------------------------
+[2026-11-23 19:52:26,058 INFO  L158              Benchmark]: Toolchain (without parser) took 6356.63ms. Allocated memory was 83.9MB in the beginning and 125.8MB in the end (delta: 41.9MB). Free memory was 59.9MB in the beginning and 57.8MB in the end (delta: 2.0MB). Peak memory consumption was 46.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,061 INFO  L158              Benchmark]: CDTParser took 2.49ms. Allocated memory is still 67.1MB. Free memory is still 44.8MB. There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: CACSL2BoogieTranslator took 144.51ms. Allocated memory is still 83.9MB. Free memory was 59.9MB in the beginning and 49.5MB in the end (delta: 10.4MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: Boogie Procedure Inliner took 30.69ms. Allocated memory is still 83.9MB. Free memory was 49.5MB in the beginning and 48.2MB in the end (delta: 1.3MB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: Boogie Preprocessor took 30.06ms. Allocated memory is still 83.9MB. Free memory was 48.2MB in the beginning and 47.0MB in the end (delta: 1.2MB). There was no memory consumed. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: RCFGBuilder took 271.04ms. Allocated memory is still 83.9MB. Free memory was 47.0MB in the beginning and 37.0MB in the end (delta: 10.0MB). Peak memory consumption was 16.8MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: TraceAbstraction took 5751.91ms. Allocated memory was 83.9MB in the beginning and 125.8MB in the end (delta: 41.9MB). Free memory was 36.4MB in the beginning and 67.6MB in the end (delta: -31.1MB). Peak memory consumption was 4.5MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,062 INFO  L158              Benchmark]: Witness Printer took 114.95ms. Allocated memory is still 125.8MB. Free memory was 67.6MB in the beginning and 57.8MB in the end (delta: 9.7MB). Peak memory consumption was 16.8MB. Max. memory is 16.1GB.
+[2026-11-23 19:52:26,064 INFO  L338   ainManager$Toolchain]: #######################  End [Toolchain 1] #######################
+ --- Results ---
+ * Results from de.uni_freiburg.informatik.ultimate.core:
+  - StatisticsResult: Toolchain Benchmarks
+    Benchmark results are:
+ * CDTParser took 2.49ms. Allocated memory is still 67.1MB. Free memory is still 44.8MB. There was no memory consumed. Max. memory is 16.1GB.
+ * CACSL2BoogieTranslator took 144.51ms. Allocated memory is still 83.9MB. Free memory was 59.9MB in the beginning and 49.5MB in the end (delta: 10.4MB). Peak memory consumption was 8.4MB. Max. memory is 16.1GB.
+ * Boogie Procedure Inliner took 30.69ms. Allocated memory is still 83.9MB. Free memory was 49.5MB in the beginning and 48.2MB in the end (delta: 1.3MB). There was no memory consumed. Max. memory is 16.1GB.
+ * Boogie Preprocessor took 30.06ms. Allocated memory is still 83.9MB. Free memory was 48.2MB in the beginning and 47.0MB in the end (delta: 1.2MB). There was no memory consumed. Max. memory is 16.1GB.
+ * RCFGBuilder took 271.04ms. Allocated memory is still 83.9MB. Free memory was 47.0MB in the beginning and 37.0MB in the end (delta: 10.0MB). Peak memory consumption was 16.8MB. Max. memory is 16.1GB.
+ * TraceAbstraction took 5751.91ms. Allocated memory was 83.9MB in the beginning and 125.8MB in the end (delta: 41.9MB). Free memory was 36.4MB in the beginning and 67.6MB in the end (delta: -31.1MB). Peak memory consumption was 4.5MB. Max. memory is 16.1GB.
+ * Witness Printer took 114.95ms. Allocated memory is still 125.8MB. Free memory was 67.6MB in the beginning and 57.8MB in the end (delta: 9.7MB). Peak memory consumption was 16.8MB. Max. memory is 16.1GB.
+ * Results from de.uni_freiburg.informatik.ultimate.plugins.generator.traceabstraction:
+  - StatisticsResult: ErrorAutomatonStatistics
+    NumberErrorTraces: 0, NumberStatementsAllTraces: 0, NumberRelevantStatements: 0, 0.0s ErrorAutomatonConstructionTimeTotal, 0.0s FaulLocalizationTime, NumberStatementsFirstTrace: -1, TraceLengthAvg: 0, 0.0s ErrorAutomatonConstructionTimeAvg, 0.0s ErrorAutomatonDifferenceTimeAvg, 0.0s ErrorAutomatonDifferenceTimeTotal, NumberOfNoEnhancement: 0, NumberOfFiniteEnhancement: 0, NumberOfInfiniteEnhancement: 0
+  - CounterExampleResult [Line: 1]: a call to reach_error is reachable
+    a call to reach_error is reachable
+We found a FailurePath: 
+[L3]               long long __r_prev;
+[L4]               int __r_seen = 0;
+[L5]               int last;
+[L6]               int SIZE = 20;
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=0]
+[L9]               last = __VERIFIER_nondet_int()
+[L10]  CALL        assume(last > 0)
+[L2]   COND FALSE  !(!cond)
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=1]
+[L10]  RET         assume(last > 0)
+[L11]              int a = 0;
+[L12]              int b = 0;
+[L13]              int c = 0;
+[L14]              int st = 0;
+[L15]              int d = 0;
+[L16]              __r_seen = 0
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, a=0, b=0, d=0, last=1]
+[L20]              long long __r = (last);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND FALSE  !(!(cond))
+       VAL         [SIZE=20, __r_prev=0, __r_seen=0, last=1]
+[L21]  RET         assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L22]              __r_prev = __r
+[L23]              __r_seen = 1
+[L25]              st = 1
+[L26]              c = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=0, d=0, last=1, st=1]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=0, d=0, last=1, st=1]
+[L29]  COND FALSE  !(c >= last)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=0, d=0, last=1, st=1]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=1]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=1]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=1, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=2, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=3, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=4, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=5, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=6, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=7, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=8, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=9, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=10, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=11, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=12, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=13, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=14, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=15, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=16, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=17, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=18, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L26]  COND TRUE   c < SIZE
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L29]  COND TRUE   c >= last
+[L31]              st = 0
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=19, d=0, last=1, st=0]
+[L26]              c++
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=20, d=0, last=1, st=0]
+[L26]  COND FALSE  !(c < SIZE)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=0, b=0, c=20, d=0, last=1, st=0]
+[L35]  COND FALSE  !((st == 0) && (c == (last + 1)))
+[L42]              a += 2
+[L43]              b += 2
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, c=20, d=0, last=1, st=0]
+[L45]  COND FALSE  !((c == last) && (st == 0))
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1, st=0]
+[L50]  COND FALSE  !((st == 1) && (last >= SIZE))
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1]
+[L54]  COND FALSE  !(d == SIZE)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, a=2, b=2, d=0, last=1]
+[L20]              long long __r = (last);
+[L21]  CALL        assert((__r >= 0) && ((!__r_seen) || (__r < __r_prev)))
+[L1]   COND TRUE   !(cond)
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, last=1]
+[L1]               reach_error()
+       VAL         [SIZE=20, __r_prev=1, __r_seen=1, last=1]
+
+  - StatisticsResult: Ultimate Automizer benchmark data
+    CFG has 1 procedures, 20 locations, 1 error locations. Started 1 CEGAR loops. OverallTime: 5.7s, OverallIterations: 14, TraceHistogramMax: 20, PathProgramHistogramMax: 3, EmptinessCheckTime: 0.0s, AutomataDifference: 1.4s, DeadEndRemovalTime: 0.0s, HoareAnnotationTime: 0.0s, InitialAbstractionConstructionTime: 0.0s, HoareTripleCheckerStatistics: 0 mSolverCounterUnknown, 433 SdHoareTripleChecker+Valid, 0.7s IncrementalHoareTripleChecker+Time, 0 mSdLazyCounter, 433 mSDsluCounter, 394 SdHoareTripleChecker+Invalid, 0.6s Time, 0 mProtectedAction, 0 SdHoareTripleChecker+Unchecked, 0 IncrementalHoareTripleChecker+Unchecked, 188 mSDsCounter, 26 IncrementalHoareTripleChecker+Valid, 0 mProtectedPredicate, 798 IncrementalHoareTripleChecker+Invalid, 824 SdHoareTripleChecker+Unknown, 0 mSolverCounterNotChecked, 26 mSolverCounterUnsat, 206 mSDtfsCounter, 798 mSolverCounterSat, 0.0s SdHoareTripleChecker+Time, 0 IncrementalHoareTripleChecker+Unknown, PredicateUnifierStatistics: 0 DeclaredPredicates, 268 GetRequests, 154 SyntacticMatches, 2 SemanticMatches, 112 ConstructedPredicates, 0 IntricatePredicates, 0 DeprecatedPredicates, 885 ImplicationChecksByTransitivity, 1.4s Time, 0.0s BasicInterpolantAutomatonTime, BiggestAbstraction: size=274occurred in iteration=12, InterpolantAutomatonStates: 100, traceCheckStatistics: No data available, InterpolantConsolidationStatistics: No data available, PathInvariantsStatistics: No data available, 0/0 InterpolantCoveringCapability, TotalInterpolationStatistics: No data available, 0.0s DumpTime, AutomataMinimizationStatistics: 0.2s AutomataMinimizationTime, 13 MinimizatonAttempts, 1205 StatesRemovedByMinimization, 6 NontrivialMinimizations, HoareAnnotationStatistics: No data available, RefinementEngineStatistics: TRACE_CHECK: 0.0s SsaConstructionTime, 0.2s SatisfiabilityAnalysisTime, 2.8s InterpolantComputationTime, 596 NumberOfCodeBlocks, 569 NumberOfCodeBlocksAsserted, 22 NumberOfCheckSat, 590 ConstructedInterpolants, 0 QuantifiedInterpolants, 1854 SizeOfPredicates, 6 NumberOfNonLiveVariables, 287 ConjunctsInSsa, 24 ConjunctsInUnsatCore, 19 InterpolantComputations, 10 PerfectInterpolantSequences, 1651/2155 InterpolantCoveringCapability, INVARIANT_SYNTHESIS: No data available, INTERPOLANT_CONSOLIDATION: No data available, ABSTRACT_INTERPRETATION: No data available, PDR: No data available, ACCELERATED_INTERPOLATION: No data available, SIFA: No data available, ReuseStatistics: No data available, ConComCheckerStatistics: No data available
+RESULT: Ultimate proved your program to be incorrect!
+[2026-11-23 19:52:26,089 INFO  L552       MonitoredProcess]: [MP /home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/z3 SMTLIB2_COMPLIANT=true -memory:2024 -smt2 -in -t:4000 (1)] Ended with exit code 0
+Received shutdown request...
+--- End real Ultimate output ---
+
+Execution finished normally
+Writing output log to file Ultimate.log
+Writing human readable error path to file UltimateCounterExample.errorpath
+Result:
+FALSE

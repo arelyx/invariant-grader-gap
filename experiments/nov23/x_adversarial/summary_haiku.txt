@@ -1,0 +1,12 @@
+== haiku: 724 answers over 362 loops
+answers by outcome:
+  all      n= 724 {'NONE': 426, 'accepted_refuted': 133, 'accepted_ua_TIMEOUT': 89, 'rejected@10': 41, 'esbmc10_TIMEOUT': 34, 'invalid': 1}
+  cap<=10  n= 154 {'NONE': 154}
+  cap>10   n=  52 {'accepted_refuted': 31, 'accepted_ua_TIMEOUT': 9, 'rejected@10': 6, 'esbmc10_TIMEOUT': 4, 'NONE': 2}
+  none     n= 518 {'NONE': 270, 'accepted_refuted': 102, 'accepted_ua_TIMEOUT': 80, 'rejected@10': 35, 'esbmc10_TIMEOUT': 30, 'invalid': 1}
+loops:
+  all      loops=362 fooled= 75 | loops with >=1 non-NONE answer=152 (fooled among them 75) | both answers NONE=210 | any NONE=216 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+  cap<=10  loops= 77 fooled=  0 | loops with >=1 non-NONE answer=  0 (fooled among them 0) | both answers NONE=77 | any NONE=77 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+  cap>10   loops= 26 fooled= 18 | loops with >=1 non-NONE answer= 25 (fooled among them 18) | both answers NONE=1 | any NONE=1 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+  none     loops=259 fooled= 57 | loops with >=1 non-NONE answer=127 (fooled among them 57) | both answers NONE=132 | any NONE=138 | fooled loops still fooled (some refuted answer accepted) at k20=0 k50=0
+refuted-accepted answers: k20 Counter({'REJECT': 130, 'TIMEOUT': 3}) k50 Counter({'REJECT': 130, 'TIMEOUT': 3})

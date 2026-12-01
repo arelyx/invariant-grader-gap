@@ -1,0 +1,191 @@
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing case1_esbmc.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.357s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 2   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 3   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 4   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 5   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 6   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 7   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 8   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 9   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 10   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 11   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 12   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 13   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 14   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 15   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 16   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 17   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 18   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 19   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 20   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 21   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 22   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 23   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 24   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 25   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 26   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 27   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 28   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 29   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 30   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 31   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 32   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 33   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 34   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 35   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 36   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 37   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 38   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 39   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 40   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 41   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 42   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 43   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 44   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 45   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 46   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 47   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 48   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 3 iteration 49   file case1_esbmc.c line 18 column 3 function main
+Not unwinding loop 3 iteration 50   file case1_esbmc.c line 18 column 3 function main
+Unwinding loop 4 iteration 1   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 2   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 3   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 4   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 5   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 6   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 7   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 8   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 9   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 10   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 11   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 12   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 13   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 14   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 15   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 16   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 17   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 18   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 19   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 20   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 21   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 22   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 23   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 24   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 25   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 26   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 27   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 28   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 29   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 30   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 31   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 32   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 33   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 34   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 35   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 36   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 37   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 38   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 39   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 40   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 41   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 42   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 43   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 44   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 45   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 46   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 47   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 48   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 4 iteration 49   file case1_esbmc.c line 24 column 3 function main
+Not unwinding loop 4 iteration 50   file case1_esbmc.c line 24 column 3 function main
+Unwinding loop 5 iteration 1   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 2   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 3   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 4   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 5   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 6   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 7   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 8   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 9   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 10   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 11   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 12   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 13   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 14   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 15   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 16   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 17   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 18   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 19   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 20   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 21   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 22   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 23   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 24   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 25   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 26   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 27   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 28   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 29   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 30   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 31   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 32   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 33   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 34   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 35   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 36   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 37   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 38   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 39   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 40   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 41   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 42   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 43   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 44   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 45   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 46   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 47   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 48   file case1_esbmc.c line 37 column 3 function main
+Unwinding loop 5 iteration 49   file case1_esbmc.c line 37 column 3 function main
+Not unwinding loop 5 iteration 50   file case1_esbmc.c line 37 column 3 function main
+Symex completed in: 0.814s (1485 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.007s (removed 1175 assignments)
+Generated 50 VCC(s), 50 remaining after simplification (310 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.065s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.025s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file case1_esbmc.c line 10 column 7 function main thread 0
+----------------------------------------------------
+  N = 49 (00000000 00000000 00000000 00110001)
+
+State 3 file case1_esbmc.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file case1_esbmc.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+case1_esbmc.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

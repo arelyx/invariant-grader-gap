@@ -1,0 +1,44 @@
+# cmd: /home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c --unwind 5 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+# verdict ACCEPT seconds 0.46
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.356s
+GOTO program processing time: 0.000s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 21 column 3 function main
+Unwinding loop 3 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 21 column 3 function main
+Unwinding loop 3 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 21 column 3 function main
+Unwinding loop 3 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 21 column 3 function main
+Not unwinding loop 3 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 21 column 3 function main
+Unwinding loop 4 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 32 column 3 function main
+Unwinding loop 4 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 32 column 3 function main
+Unwinding loop 4 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 32 column 3 function main
+Unwinding loop 4 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 32 column 3 function main
+Not unwinding loop 4 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 32 column 3 function main
+Unwinding loop 5 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 45 column 3 function main
+Unwinding loop 5 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 45 column 3 function main
+Unwinding loop 5 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 45 column 3 function main
+Unwinding loop 5 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 45 column 3 function main
+Not unwinding loop 5 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c line 45 column 3 function main
+Symex completed in: 0.014s (210 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 161 assignments)
+Generated 5 VCC(s), 5 remaining after simplification (49 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.009s
+BMC program time: 0.025s
+
+** Results:
+/home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmp6dqh1q_b.c, function assert
+  PASSED       [assert.assertion.1]  line 4  reach_error
+
+** 0 of 1 properties failed, 1 passed
+WARNING: the unwinding bound cut a loop short while unwinding checks were disabled, so paths past the bound were assumed away rather than verified; this result holds only up to that bound
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.6.0 64-bit x86_64 linux

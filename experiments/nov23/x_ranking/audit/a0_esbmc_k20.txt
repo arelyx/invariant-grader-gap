@@ -1,0 +1,275 @@
+# cmd: /home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c --unwind 20 --32 --no-unwinding-assertions --no-pointer-check --no-bounds-check --no-div-by-zero-check --force-malloc-success
+# verdict REJECT seconds 0.32
+Target: 32-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.216s
+GOTO program processing time: 0.001s
+Starting Bounded Model Checking
+Unwinding loop 3 iteration 1   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 2   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 3   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 4   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 5   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 6   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 7   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 8   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 9   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 10   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 11   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 12   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 13   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 14   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 15   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 16   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 17   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 18   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Unwinding loop 3 iteration 19   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Not unwinding loop 3 iteration 20   file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 13 column 3 function main
+Symex completed in: 0.009s (488 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 262 assignments)
+Generated 19 VCC(s), 19 remaining after simplification (226 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 2 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 59 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111011)
+
+State 3 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 2 (00000000 00000000 00000000 00000010)
+
+State 4 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 5 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 58 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111010)
+
+State 6 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 3 (00000000 00000000 00000000 00000011)
+
+State 7 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 8 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 57 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111001)
+
+State 9 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 4 (00000000 00000000 00000000 00000100)
+
+State 10 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 56 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111000)
+
+State 11 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 56 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00111000)
+
+State 12 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 5 (00000000 00000000 00000000 00000101)
+
+State 13 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 55 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110111)
+
+State 14 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 55 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110111)
+
+State 15 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 6 (00000000 00000000 00000000 00000110)
+
+State 16 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 54 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110110)
+
+State 17 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 54 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110110)
+
+State 18 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 7 (00000000 00000000 00000000 00000111)
+
+State 19 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 53 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110101)
+
+State 20 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 53 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110101)
+
+State 21 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 8 (00000000 00000000 00000000 00001000)
+
+State 22 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 52 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110100)
+
+State 23 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 52 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110100)
+
+State 24 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 9 (00000000 00000000 00000000 00001001)
+
+State 25 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 51 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110011)
+
+State 26 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 51 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110011)
+
+State 27 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 10 (00000000 00000000 00000000 00001010)
+
+State 28 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 50 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110010)
+
+State 29 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 50 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110010)
+
+State 30 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 11 (00000000 00000000 00000000 00001011)
+
+State 31 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 49 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110001)
+
+State 32 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 49 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110001)
+
+State 33 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 12 (00000000 00000000 00000000 00001100)
+
+State 34 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 48 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110000)
+
+State 35 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 48 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00110000)
+
+State 36 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 13 (00000000 00000000 00000000 00001101)
+
+State 37 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 47 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101111)
+
+State 38 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 47 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101111)
+
+State 39 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 14 (00000000 00000000 00000000 00001110)
+
+State 40 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 46 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101110)
+
+State 41 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 46 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101110)
+
+State 42 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 15 (00000000 00000000 00000000 00001111)
+
+State 43 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 45 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101101)
+
+State 44 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 45 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101101)
+
+State 45 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 16 (00000000 00000000 00000000 00010000)
+
+State 46 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 44 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101100)
+
+State 47 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 44 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101100)
+
+State 48 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 17 (00000000 00000000 00000000 00010001)
+
+State 49 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 43 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101011)
+
+State 50 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 43 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101011)
+
+State 51 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 42 column 11 function main thread 0
+----------------------------------------------------
+  n = 18 (00000000 00000000 00000000 00010010)
+
+State 52 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 42 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101010)
+
+State 53 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 18 column 7 function main thread 0
+----------------------------------------------------
+  __r_prev = 42 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101010)
+
+State 54 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 16 column 7 function main thread 0
+----------------------------------------------------
+  __r = 42 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00101010)
+
+State 55 file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 4 column 50 function assert thread 0
+----------------------------------------------------
+Violated property:
+  file /home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c line 4 column 50 function assert
+  reach_error
+  0
+
+
+** Results:
+/home/arelyx/cse216-project/experiments/nov23/x_ranking/tmp/tmpwojelu7a.c, function assert
+  FAILED       [assert.assertion.1]  line 4  reach_error
+
+** 1 of 1 properties failed
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux
