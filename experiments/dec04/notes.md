@@ -50,7 +50,7 @@ the README.
 
 ## 4. Results
 
-AI-drafted working notes, not text for the course report. Filled in at about 17:50 on 4 December.
+AI-drafted working notes, not text for the course report. Filled in at about 17:50 on 4 December; 4.2 and 4.4 updated at about 18:05 after the retry finished.
 
 ### 4.1 Wonda Qwen3-0.6B, double-limit rerun (lake)
 
@@ -66,20 +66,29 @@ None of the 4 new FALSE pairs is accepted by ESBMC at bound 10 (see 4.4).
 
 ### 4.2 300 s retry of the base models' undecided pairs (insight)
 
-The process stopped between 17:30 and 17:40 without printing "done". Its log ends after
-"to run: 441" and nothing in the system journal explains the stop. It was not restarted (the
-instruction was to report, not restart). `retry_base.jsonl` holds 393 of the 441 distinct pairs.
-The 48 that never ran are all hard loops: 27 were UNKNOWN before and 21 TIMEOUT, covering 92
-answers. They stay "undecided" in the tables. Running `python retry_base_undecided.py 8 300`
-again in `experiments/dec04/` (outside the repo) would do only those 48, because the script skips
-finished pairs.
+The first process stopped between 17:30 and 17:40 without printing "done", after 393 of the 441
+distinct pairs; nothing in the system journal explains the stop. The remaining 48 (all hard loops,
+27 UNKNOWN and 21 TIMEOUT before, 92 answers) were run by the user unit `retry-base-dec04.service`
+(`retry_base_undecided.py 8 300`, which skips finished pairs), 17:47:17 to 18:02:36, ending with
+"done". `retry_base.jsonl` now holds all 441 of 441 distinct pairs, one row each.
 
-Before -> after for the 393 pairs that ran:
+Before -> after for all 441 pairs:
 
-- 256 UNKNOWN -> 256 UNKNOWN (UAutomizer gives up in about 5 s; more time does not help).
+- 283 UNKNOWN -> 283 UNKNOWN (UAutomizer gives up in about 5 s; more time does not help).
 - 17 ERROR -> 17 ERROR.
-- 120 TIMEOUT -> 13 TRUE, 4 FALSE, 98 TIMEOUT, 4 ERROR, 1 UNKNOWN.
-- In total: 17 of 393 pairs decided (13 proved, 4 refuted).
+- 141 TIMEOUT -> 16 TRUE, 4 FALSE, 116 TIMEOUT, 4 ERROR, 1 UNKNOWN.
+- In total: 20 of 441 pairs decided (16 proved, 4 refuted).
+
+The last 48 pairs added 3 proved (21 TIMEOUT -> 3 TRUE, 18 TIMEOUT; 27 UNKNOWN -> 27 UNKNOWN) and no
+refuted pair: two `freire2_valuebound10_1.c::INVARIANT_MARKER_1` variants of `4*s - 12*r*r == 1`
+(232 s and 279 s) and one `dijkstra-u_valuebound2_3.c::INVARIANT_MARKER_2` polynomial (172 s). They
+cover 5 answers, all Qwen3-1.7B (8 per loop). Table changes against the 17:50 tables, Qwen3-1.7B
+(8 per loop) only: proved 646 -> 651 and undecided 250 -> 245 (of 2,851 usable); proved with no
+ESBMC answer at k=10 86 of 646 -> 86 of 651 (13.3% -> 13.2%), at k=50 231 of 646 -> 231 of 651
+(35.8% -> 35.5%); proved with product, % or / 78 of 311 -> 78 of 316; pick-one-of-8 first answer
+proved 79 -> 80, first accepted at k=10 111 / 2 / 12 / 237 -> 113 / 2 / 10 / 237 (proved / wrong /
+undecided / none accepted, of 362 loops), some answer proved 132 -> 134. Wrong counts and every
+accepted-wrong count are unchanged.
 
 Two of the 4 newly refuted pairs are accepted by ESBMC at bound 10 and rejected at bound 50 (4.4).
 They are why the base-model counts in `nov30/notes.md` moved: Llama-3.2-1B went from 1 to 2 wrong
@@ -139,8 +148,13 @@ Raw-row spot check, 5 random rows of each file (seed 1). In `full2x_wonda06_f16.
 verdicts are TIMEOUT at 60.0 s, TRUE at 140 s (limit 240), TIMEOUT at 60.0 s, FALSE at 16.8 s and
 TRUE at 27.6 s. Across all 75 rows, every TIMEOUT sits at its limit (60 or 240 s) and every decided
 row is under it. In `retry_base.jsonl` the rows are UNKNOWN at 4.5 s (3 rows), TIMEOUT at 300.0 s
-and TIMEOUT at 300.05 s. Across all 393 rows, every TIMEOUT is at 300 s, UNKNOWN takes 4 to 63 s,
-and TRUE/FALSE take 35 to 235 s. Nothing looks wrong.
+and TIMEOUT at 300.05 s (drawn from the first 393 rows). Across all 441 rows, every TIMEOUT is at
+300.0 to 300.14 s, UNKNOWN takes 3.7 to 63 s, TRUE takes 35 to 279 s and FALSE 85 to 189 s. Nothing
+looks wrong.
+
+After the 48 remaining pairs (18:05): the k=10 accepted-wrong lists in `summary.md` are again
+identical for all eight runs and both loop sets (`git diff` touches only the Qwen3-1.7B proved and
+undecided rows). No new accepted pair, so no new `demo_one.py` run was needed.
 
 ### 4.5 Figure fix
 

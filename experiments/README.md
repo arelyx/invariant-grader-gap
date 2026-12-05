@@ -84,13 +84,11 @@ Later the same evening (`nov30/notes.md`, items 7 to 10):
 Done on 4 December (`dec04/notes.md`):
 
 - Wonda's 0.6B model is fully graded: 1 of 1,807 wrong invariants accepted at bound 10.
-- 393 of the 441 undecided base-model pairs were retried at 300 s; 17 were decided (13 proved, 4 refuted).
+- All 441 undecided base-model pairs were retried at 300 s; 20 were decided (16 proved, 4 refuted).
 - The final tables for all eight model runs are in `results/final/` (`src/final_tables.py`).
 
 Still open:
 
-- 48 of the 441 base-model pairs (92 answers, all hard loops) never ran, because the 300 s retry
-  stopped early. `dec04/notes.md` section 4.2 says how to finish them. They count as undecided.
 - How to state the headline: 0.5% or less for most runs against 1.3% for the Coder base model, and
   the two differ in kind.
 - 160 distinct pairs of the 11 November data still have no UAutomizer verdict after the longer-limit retry in `nov23/x_undecided`.

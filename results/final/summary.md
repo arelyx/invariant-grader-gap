@@ -26,7 +26,7 @@ not report text. Wrong = UAutomizer FALSE. Pointer comparisons with 0 or NULL ar
 | Wonda Qwen3-4B | 2866 | 1372 | 1359 | 135 | 553 of 1359 (40.7%) | 89 of 1359 (6.5%) | 7 of 1359 (0.5%) | 7 of 1359 (0.5%) | 7 of 1359 (0.5%) | 0 of 1359 (0.0%) | 0.00% to 1.61% | 1 of 191 |
 | Llama-3.2-1B | 1157 | 243 | 726 | 188 | 145 of 726 (20.0%) | 23 of 726 (3.2%) | 6 of 726 (0.8%) | 2 of 726 (0.3%) | 2 of 726 (0.3%) | 0 of 726 (0.0%) | 0.00% to 0.88% | 1 of 202 |
 | Qwen2.5-Coder-1.5B | 2763 | 764 | 1801 | 198 | 476 of 1801 (26.4%) | 112 of 1801 (6.2%) | 31 of 1801 (1.7%) | 23 of 1801 (1.3%) | 18 of 1801 (1.0%) | 4 of 1801 (0.2%) | 0.44% to 2.36% | 10 of 215 |
-| Qwen3-1.7B (8 per loop) | 2851 | 646 | 1955 | 250 | 416 of 1955 (21.3%) | 71 of 1955 (3.6%) | 15 of 1955 (0.8%) | 10 of 1955 (0.5%) | 10 of 1955 (0.5%) | 5 of 1955 (0.3%) | 0.00% to 1.27% | 3 of 198 |
+| Qwen3-1.7B (8 per loop) | 2851 | 651 | 1955 | 245 | 416 of 1955 (21.3%) | 71 of 1955 (3.6%) | 15 of 1955 (0.8%) | 10 of 1955 (0.5%) | 10 of 1955 (0.5%) | 5 of 1955 (0.3%) | 0.00% to 1.27% | 3 of 198 |
 | Wonda Qwen3-0.6B | 2872 | 842 | 1807 | 223 | 576 of 1807 (31.9%) | 73 of 1807 (4.0%) | 2 of 1807 (0.1%) | 1 of 1807 (0.1%) | 1 of 1807 (0.1%) | 0 of 1807 (0.0%) | 0.00% to 0.17% | 1 of 214 |
 
 ## Wrong invariants the bounded check accepts, the 155 loops that can make more than 10 trips
@@ -52,7 +52,7 @@ not report text. Wrong = UAutomizer FALSE. Pointer comparisons with 0 or NULL ar
 | Wonda Qwen3-4B | 1372 | 29 of 1372 (2.1%) | 32 of 1372 (2.3%) | 32 of 1372 (2.3%) | 189 of 1372 (13.8%) | 591 of 1372 (43.1%) |
 | Llama-3.2-1B | 243 | 3 of 243 (1.2%) | 4 of 243 (1.6%) | 4 of 243 (1.6%) | 26 of 243 (10.7%) | 86 of 243 (35.4%) |
 | Qwen2.5-Coder-1.5B | 764 | 1 of 764 (0.1%) | 3 of 764 (0.4%) | 3 of 764 (0.4%) | 56 of 764 (7.3%) | 239 of 764 (31.3%) |
-| Qwen3-1.7B (8 per loop) | 646 | 2 of 646 (0.3%) | 9 of 646 (1.4%) | 9 of 646 (1.4%) | 86 of 646 (13.3%) | 231 of 646 (35.8%) |
+| Qwen3-1.7B (8 per loop) | 651 | 2 of 651 (0.3%) | 9 of 651 (1.4%) | 9 of 651 (1.4%) | 86 of 651 (13.2%) | 231 of 651 (35.5%) |
 | Wonda Qwen3-0.6B | 842 | 16 of 842 (1.9%) | 17 of 842 (2.0%) | 18 of 842 (2.1%) | 65 of 842 (7.7%) | 351 of 842 (41.7%) |
 
 ## Proved invariants with no answer at k=10, by shape (product of variables, % or / against the rest), all loops
@@ -65,7 +65,7 @@ not report text. Wrong = UAutomizer FALSE. Pointer comparisons with 0 or NULL ar
 | Wonda Qwen3-4B | 187 of 757 (24.7%) | 2 of 615 (0.3%) |
 | Llama-3.2-1B | 22 of 127 (17.3%) | 4 of 116 (3.4%) |
 | Qwen2.5-Coder-1.5B | 51 of 316 (16.1%) | 5 of 448 (1.1%) |
-| Qwen3-1.7B (8 per loop) | 78 of 311 (25.1%) | 8 of 335 (2.4%) |
+| Qwen3-1.7B (8 per loop) | 78 of 316 (24.7%) | 8 of 335 (2.4%) |
 | Wonda Qwen3-0.6B | 60 of 362 (16.6%) | 5 of 480 (1.0%) |
 
 ## Picking one of 8 answers per loop (pointer cases not set aside)
@@ -75,7 +75,7 @@ not report text. Wrong = UAutomizer FALSE. Pointer comparisons with 0 or NULL ar
 | Wonda Qwen3-4B | 362 | 174 | 235 / 7 (5 pointer) / 8 / 112 | 286 |
 | Llama-3.2-1B | 343 | 67 | 133 / 2 (0 pointer) / 14 / 194 | 154 |
 | Qwen2.5-Coder-1.5B | 362 | 94 | 230 / 5 (0 pointer) / 13 / 114 | 250 |
-| Qwen3-1.7B (8 per loop) | 362 | 79 | 111 / 2 (0 pointer) / 12 / 237 | 132 |
+| Qwen3-1.7B (8 per loop) | 362 | 80 | 113 / 2 (0 pointer) / 10 / 237 | 134 |
 | Wonda Qwen3-0.6B | 362 | 98 | 199 / 0 (0 pointer) / 11 / 152 | 231 |
 
 ## Coverage

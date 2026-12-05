@@ -961,9 +961,9 @@
    "pointer comparisons set aside": 0,
    "all": {
     "usable": 2851,
-    "proved": 646,
+    "proved": 651,
     "wrong": 1955,
-    "undecided": 250,
+    "undecided": 245,
     "not run": 0,
     "esbmc missing at some bound": 0,
     "wrong accepted": {
@@ -990,7 +990,7 @@
      "20": 121,
      "50": 231
     },
-    "proved nonlinear": 311,
+    "proved nonlinear": 316,
     "proved nonlinear, no answer at 10": 78,
     "proved linear": 335,
     "proved linear, no answer at 10": 8,
@@ -1093,34 +1093,34 @@
    ],
    "pick": {
     "loops with a usable answer": 362,
-    "first answer proved": 79,
-    "some answer proved": 132,
+    "first answer proved": 80,
+    "some answer proved": 134,
     "first accepted at 1": {
-     "proved": 104,
+     "proved": 105,
      "wrong": 74,
      "wrong, pointer comparison": 0,
-     "undecided": 18,
+     "undecided": 17,
      "none accepted": 166
     },
     "first accepted at 2": {
-     "proved": 114,
+     "proved": 116,
      "wrong": 11,
      "wrong, pointer comparison": 0,
-     "undecided": 20,
+     "undecided": 18,
      "none accepted": 217
     },
     "first accepted at 10": {
-     "proved": 111,
+     "proved": 113,
      "wrong": 2,
      "wrong, pointer comparison": 0,
-     "undecided": 12,
+     "undecided": 10,
      "none accepted": 237
     },
     "first accepted at 50": {
-     "proved": 77,
+     "proved": 79,
      "wrong": 0,
      "wrong, pointer comparison": 0,
-     "undecided": 7,
+     "undecided": 5,
      "none accepted": 278
     }
    }
