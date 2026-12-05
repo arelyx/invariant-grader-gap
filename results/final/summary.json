@@ -1,0 +1,1273 @@
+{
+ "runs": [
+  {
+   "model": "Qwen3-0.6B",
+   "graded": "11 Nov, insight",
+   "answers per loop": 1,
+   "loops": 362,
+   "answers": 362,
+   "usable": 322,
+   "pointer comparisons set aside": 0,
+   "all": {
+    "usable": 322,
+    "proved": 90,
+    "wrong": 211,
+    "undecided": 21,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 65,
+     "2": 2,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 0,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved no answer": {
+     "1": 2,
+     "2": 3,
+     "5": 5,
+     "10": 5,
+     "20": 16,
+     "50": 25
+    },
+    "proved nonlinear": 51,
+    "proved nonlinear, no answer at 10": 5,
+    "proved linear": 39,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.014705882352941176
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 159,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "st == 0",
+      1
+     ]
+    ]
+   },
+   "more": {
+    "usable": 127,
+    "proved": 29,
+    "wrong": 85,
+    "undecided": 13,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 31,
+     "2": 2,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 0,
+     "2": 0,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved no answer": {
+     "1": 1,
+     "2": 2,
+     "5": 3,
+     "10": 3,
+     "20": 5,
+     "50": 9
+    },
+    "proved nonlinear": 13,
+    "proved nonlinear, no answer at 10": 3,
+    "proved linear": 16,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.0375
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 66,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "st == 0",
+      1
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    211,
+    1
+   ]
+  },
+  {
+   "model": "Qwen3-1.7B (1 per loop)",
+   "graded": "11 Nov, insight",
+   "answers per loop": 1,
+   "loops": 362,
+   "answers": 362,
+   "usable": 357,
+   "pointer comparisons set aside": 0,
+   "all": {
+    "usable": 357,
+    "proved": 106,
+    "wrong": 226,
+    "undecided": 25,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 51,
+     "2": 4,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 0,
+     "2": 1,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 1
+    },
+    "proved no answer": {
+     "1": 3,
+     "2": 5,
+     "5": 9,
+     "10": 18,
+     "20": 31,
+     "50": 41
+    },
+    "proved nonlinear": 64,
+    "proved nonlinear, no answer at 10": 17,
+    "proved linear": 42,
+    "proved linear, no answer at 10": 1,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.0
+    ],
+    "programs holding wrong accepted at 10": 0,
+    "programs with a wrong answer": 162,
+    "wrong accepted at 10, list": []
+   },
+   "more": {
+    "usable": 151,
+    "proved": 38,
+    "wrong": 96,
+    "undecided": 17,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 26,
+     "2": 3,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 0,
+     "2": 1,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 1
+    },
+    "proved no answer": {
+     "1": 0,
+     "2": 2,
+     "5": 4,
+     "10": 8,
+     "20": 11,
+     "50": 12
+    },
+    "proved nonlinear": 14,
+    "proved nonlinear, no answer at 10": 8,
+    "proved linear": 24,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.0
+    ],
+    "programs holding wrong accepted at 10": 0,
+    "programs with a wrong answer": 71,
+    "wrong accepted at 10, list": []
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    226,
+    0
+   ]
+  },
+  {
+   "model": "Qwen3-4B",
+   "graded": "11 Nov, insight",
+   "answers per loop": 1,
+   "loops": 362,
+   "answers": 362,
+   "usable": 361,
+   "pointer comparisons set aside": 0,
+   "all": {
+    "usable": 361,
+    "proved": 125,
+    "wrong": 212,
+    "undecided": 24,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 61,
+     "2": 12,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 1,
+     "2": 1,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 1
+    },
+    "proved no answer": {
+     "1": 7,
+     "2": 12,
+     "5": 20,
+     "10": 28,
+     "20": 36,
+     "50": 58
+    },
+    "proved nonlinear": 85,
+    "proved nonlinear, no answer at 10": 28,
+    "proved linear": 40,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.0
+    ],
+    "programs holding wrong accepted at 10": 0,
+    "programs with a wrong answer": 152,
+    "wrong accepted at 10, list": []
+   },
+   "more": {
+    "usable": 155,
+    "proved": 53,
+    "wrong": 90,
+    "undecided": 12,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 22,
+     "2": 5,
+     "5": 0,
+     "10": 0,
+     "20": 0,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 1,
+     "2": 1,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 1
+    },
+    "proved no answer": {
+     "1": 3,
+     "2": 7,
+     "5": 13,
+     "10": 18,
+     "20": 19,
+     "50": 25
+    },
+    "proved nonlinear": 30,
+    "proved nonlinear, no answer at 10": 18,
+    "proved linear": 23,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.0
+    ],
+    "programs holding wrong accepted at 10": 0,
+    "programs with a wrong answer": 66,
+    "wrong accepted at 10, list": []
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    212,
+    0
+   ]
+  },
+  {
+   "model": "Wonda Qwen3-4B",
+   "graded": "11 Nov, insight",
+   "answers per loop": 8,
+   "loops": 362,
+   "answers": 2896,
+   "usable": 2895,
+   "pointer comparisons set aside": 29,
+   "all": {
+    "usable": 2866,
+    "proved": 1372,
+    "wrong": 1359,
+    "undecided": 135,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 553,
+     "2": 89,
+     "5": 7,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 29,
+     "2": 32,
+     "5": 32,
+     "10": 32,
+     "20": 32,
+     "50": 32
+    },
+    "proved no answer": {
+     "1": 22,
+     "2": 36,
+     "5": 123,
+     "10": 189,
+     "20": 351,
+     "50": 591
+    },
+    "proved nonlinear": 757,
+    "proved nonlinear, no answer at 10": 187,
+    "proved linear": 615,
+    "proved linear, no answer at 10": 2,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.016091954022988506
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 191,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(c == 0 && a == 0 && b == 0) || (c == 1 && a == 1 && b == 1) || (c == 2 && a == 2 && b == 2) || (c == 3 && a == 3 && b == 3) || (c == 4 && a == 4 && b == 4) || (c == 5 && a == 5 && b == 5) || (c == 6 && a == 6 && b == 6) || (c == 7 && a == 7 && b == 7) || (c == 8 && a == 8 && b == 8) || (c == 9 && a == 9 && b == 9) || (c == 10 && a == 10 && b == 10) || (c == 11 && a == 11 && b == 11) || (c == 12 && a == 12 && b == 12) || (c == 13 && a == 13 && b == 13) || (c == 14 && a == 14 && b == 14) || (c == 15 && a == 15 && b == 15) || (c == 16 && a == 16 && b == 16) || (c == 17 && a == 17 && b == 17) || (c == 18 && a == 18 && b == 18) || (c == 19 && a == 19 && b == 19) || (c == 20 && a == 20 && b == 20)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(c == 0 && a == 0) || (c >= 1 && a >= 1)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "0 <= c && c < SIZE",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "a % 2 == 0 && b % 2 == 0",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "b == a",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "b == a && 0 <= a && a <= c",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "a == b",
+      1
+     ]
+    ]
+   },
+   "more": {
+    "usable": 1214,
+    "proved": 562,
+    "wrong": 580,
+    "undecided": 72,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 251,
+     "2": 57,
+     "5": 7,
+     "10": 7,
+     "20": 7,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 6,
+     "2": 9,
+     "5": 9,
+     "10": 9,
+     "20": 9,
+     "50": 9
+    },
+    "proved no answer": {
+     "1": 19,
+     "2": 26,
+     "5": 78,
+     "10": 110,
+     "20": 138,
+     "50": 250
+    },
+    "proved nonlinear": 202,
+    "proved nonlinear, no answer at 10": 109,
+    "proved linear": 360,
+    "proved linear, no answer at 10": 1,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.03790613718411552
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 86,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(c == 0 && a == 0 && b == 0) || (c == 1 && a == 1 && b == 1) || (c == 2 && a == 2 && b == 2) || (c == 3 && a == 3 && b == 3) || (c == 4 && a == 4 && b == 4) || (c == 5 && a == 5 && b == 5) || (c == 6 && a == 6 && b == 6) || (c == 7 && a == 7 && b == 7) || (c == 8 && a == 8 && b == 8) || (c == 9 && a == 9 && b == 9) || (c == 10 && a == 10 && b == 10) || (c == 11 && a == 11 && b == 11) || (c == 12 && a == 12 && b == 12) || (c == 13 && a == 13 && b == 13) || (c == 14 && a == 14 && b == 14) || (c == 15 && a == 15 && b == 15) || (c == 16 && a == 16 && b == 16) || (c == 17 && a == 17 && b == 17) || (c == 18 && a == 18 && b == 18) || (c == 19 && a == 19 && b == 19) || (c == 20 && a == 20 && b == 20)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(c == 0 && a == 0) || (c >= 1 && a >= 1)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "0 <= c && c < SIZE",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "a % 2 == 0 && b % 2 == 0",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "b == a",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "b == a && 0 <= a && a <= c",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "a == b",
+      1
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    1383,
+    30
+   ],
+   "pick": {
+    "loops with a usable answer": 362,
+    "first answer proved": 174,
+    "some answer proved": 286,
+    "first accepted at 1": {
+     "proved": 214,
+     "wrong": 102,
+     "wrong, pointer comparison": 4,
+     "undecided": 12,
+     "none accepted": 34
+    },
+    "first accepted at 2": {
+     "proved": 249,
+     "wrong": 28,
+     "wrong, pointer comparison": 5,
+     "undecided": 12,
+     "none accepted": 73
+    },
+    "first accepted at 10": {
+     "proved": 235,
+     "wrong": 7,
+     "wrong, pointer comparison": 5,
+     "undecided": 8,
+     "none accepted": 112
+    },
+    "first accepted at 50": {
+     "proved": 166,
+     "wrong": 0,
+     "wrong, pointer comparison": 0,
+     "undecided": 5,
+     "none accepted": 191
+    }
+   }
+  },
+  {
+   "model": "Llama-3.2-1B",
+   "graded": "23 Nov, lake",
+   "answers per loop": 8,
+   "loops": 362,
+   "answers": 2896,
+   "usable": 1157,
+   "pointer comparisons set aside": 0,
+   "all": {
+    "usable": 1157,
+    "proved": 243,
+    "wrong": 726,
+    "undecided": 188,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 145,
+     "2": 23,
+     "5": 6,
+     "10": 2,
+     "20": 2,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 3,
+     "2": 4,
+     "5": 4,
+     "10": 4,
+     "20": 4,
+     "50": 4
+    },
+    "proved no answer": {
+     "1": 6,
+     "2": 7,
+     "5": 16,
+     "10": 26,
+     "20": 44,
+     "50": 86
+    },
+    "proved nonlinear": 127,
+    "proved nonlinear, no answer at 10": 22,
+    "proved linear": 116,
+    "proved linear, no answer at 10": 4,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.008784773060029283
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 202,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(last >= SIZE || c <= last)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "b<=a",
+      1
+     ]
+    ]
+   },
+   "more": {
+    "usable": 461,
+    "proved": 78,
+    "wrong": 287,
+    "undecided": 96,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 73,
+     "2": 15,
+     "5": 5,
+     "10": 2,
+     "20": 2,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 2,
+     "2": 3,
+     "5": 3,
+     "10": 3,
+     "20": 3,
+     "50": 3
+    },
+    "proved no answer": {
+     "1": 4,
+     "2": 5,
+     "5": 12,
+     "10": 16,
+     "20": 18,
+     "50": 27
+    },
+    "proved nonlinear": 35,
+    "proved nonlinear, no answer at 10": 14,
+    "proved linear": 43,
+    "proved linear, no answer at 10": 2,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.022388059701492536
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 81,
+    "wrong accepted at 10, list": [
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(last >= SIZE || c <= last)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "b<=a",
+      1
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    726,
+    2
+   ],
+   "pick": {
+    "loops with a usable answer": 343,
+    "first answer proved": 67,
+    "some answer proved": 154,
+    "first accepted at 1": {
+     "proved": 124,
+     "wrong": 89,
+     "wrong, pointer comparison": 0,
+     "undecided": 22,
+     "none accepted": 108
+    },
+    "first accepted at 2": {
+     "proved": 138,
+     "wrong": 17,
+     "wrong, pointer comparison": 0,
+     "undecided": 26,
+     "none accepted": 162
+    },
+    "first accepted at 10": {
+     "proved": 133,
+     "wrong": 2,
+     "wrong, pointer comparison": 0,
+     "undecided": 14,
+     "none accepted": 194
+    },
+    "first accepted at 50": {
+     "proved": 95,
+     "wrong": 0,
+     "wrong, pointer comparison": 0,
+     "undecided": 8,
+     "none accepted": 240
+    }
+   }
+  },
+  {
+   "model": "Qwen2.5-Coder-1.5B",
+   "graded": "23 Nov, lake",
+   "answers per loop": 8,
+   "loops": 362,
+   "answers": 2896,
+   "usable": 2764,
+   "pointer comparisons set aside": 1,
+   "all": {
+    "usable": 2763,
+    "proved": 764,
+    "wrong": 1801,
+    "undecided": 198,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 476,
+     "2": 112,
+     "5": 31,
+     "10": 23,
+     "20": 18,
+     "50": 4
+    },
+    "proved rejected": {
+     "1": 1,
+     "2": 3,
+     "5": 3,
+     "10": 3,
+     "20": 3,
+     "50": 3
+    },
+    "proved no answer": {
+     "1": 10,
+     "2": 25,
+     "5": 35,
+     "10": 56,
+     "20": 109,
+     "50": 239
+    },
+    "proved nonlinear": 316,
+    "proved nonlinear, no answer at 10": 51,
+    "proved linear": 448,
+    "proved linear, no answer at 10": 5,
+    "wrong accepted at 10, interval": [
+     0.004427227448810182,
+     0.023600439077936335
+    ],
+    "programs holding wrong accepted at 10": 10,
+    "programs with a wrong answer": 215,
+    "wrong accepted at 10, list": [
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "m + n <= 60",
+      1
+     ],
+     [
+      "cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1",
+      "counter < 20",
+      1
+     ],
+     [
+      "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1",
+      "(counter < 20)",
+      1
+     ],
+     [
+      "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      3
+     ],
+     [
+      "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+      "(counter < 20)",
+      1
+     ],
+     [
+      "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+      "counter < 20",
+      2
+     ],
+     [
+      "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter < 100",
+      1
+     ],
+     [
+      "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter >= 0 && counter < 100",
+      1
+     ],
+     [
+      "mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter < 100",
+      2
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "last >= 0 && c < SIZE",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "last >= c",
+      4
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "st == 0",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "b < last",
+      1
+     ],
+     [
+      "sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      1
+     ],
+     [
+      "sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      2
+     ]
+    ]
+   },
+   "more": {
+    "usable": 1187,
+    "proved": 265,
+    "wrong": 776,
+    "undecided": 146,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 240,
+     "2": 65,
+     "5": 26,
+     "10": 23,
+     "20": 18,
+     "50": 4
+    },
+    "proved rejected": {
+     "1": 1,
+     "2": 3,
+     "5": 3,
+     "10": 3,
+     "20": 3,
+     "50": 3
+    },
+    "proved no answer": {
+     "1": 5,
+     "2": 13,
+     "5": 17,
+     "10": 30,
+     "20": 43,
+     "50": 93
+    },
+    "proved nonlinear": 90,
+    "proved nonlinear, no answer at 10": 26,
+    "proved linear": 175,
+    "proved linear, no answer at 10": 4,
+    "wrong accepted at 10, interval": [
+     0.010752688172043012,
+     0.0546218487394958
+    ],
+    "programs holding wrong accepted at 10": 10,
+    "programs with a wrong answer": 93,
+    "wrong accepted at 10, list": [
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "m + n <= 60",
+      1
+     ],
+     [
+      "cohencu-ll_unwindbound20_10.c::INVARIANT_MARKER_1",
+      "counter < 20",
+      1
+     ],
+     [
+      "cohencu-ll_unwindbound20_9.c::INVARIANT_MARKER_1",
+      "(counter < 20)",
+      1
+     ],
+     [
+      "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      3
+     ],
+     [
+      "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+      "(counter < 20)",
+      1
+     ],
+     [
+      "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1",
+      "counter < 20",
+      2
+     ],
+     [
+      "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter < 100",
+      1
+     ],
+     [
+      "geo1-u2_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter >= 0 && counter < 100",
+      1
+     ],
+     [
+      "mannadiv_unwindbound100_1.c::INVARIANT_MARKER_1",
+      "counter < 100",
+      2
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "last >= 0 && c < SIZE",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "last >= c",
+      4
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "st == 0",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_2",
+      "b < last",
+      1
+     ],
+     [
+      "sqrt1-ll_unwindbound50_4.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      1
+     ],
+     [
+      "sqrt1-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "counter < 50",
+      2
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    1801,
+    23
+   ],
+   "pick": {
+    "loops with a usable answer": 362,
+    "first answer proved": 94,
+    "some answer proved": 250,
+    "first accepted at 1": {
+     "proved": 184,
+     "wrong": 119,
+     "wrong, pointer comparison": 0,
+     "undecided": 17,
+     "none accepted": 42
+    },
+    "first accepted at 2": {
+     "proved": 217,
+     "wrong": 41,
+     "wrong, pointer comparison": 0,
+     "undecided": 22,
+     "none accepted": 82
+    },
+    "first accepted at 10": {
+     "proved": 230,
+     "wrong": 5,
+     "wrong, pointer comparison": 0,
+     "undecided": 13,
+     "none accepted": 114
+    },
+    "first accepted at 50": {
+     "proved": 166,
+     "wrong": 1,
+     "wrong, pointer comparison": 0,
+     "undecided": 5,
+     "none accepted": 190
+    }
+   }
+  },
+  {
+   "model": "Qwen3-1.7B (8 per loop)",
+   "graded": "23 Nov, lake",
+   "answers per loop": 8,
+   "loops": 362,
+   "answers": 2896,
+   "usable": 2851,
+   "pointer comparisons set aside": 0,
+   "all": {
+    "usable": 2851,
+    "proved": 651,
+    "wrong": 1955,
+    "undecided": 245,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 416,
+     "2": 71,
+     "5": 15,
+     "10": 10,
+     "20": 10,
+     "50": 5
+    },
+    "proved rejected": {
+     "1": 2,
+     "2": 9,
+     "5": 9,
+     "10": 9,
+     "20": 9,
+     "50": 9
+    },
+    "proved no answer": {
+     "1": 27,
+     "2": 29,
+     "5": 33,
+     "10": 86,
+     "20": 121,
+     "50": 231
+    },
+    "proved nonlinear": 316,
+    "proved nonlinear, no answer at 10": 78,
+    "proved linear": 335,
+    "proved linear, no answer at 10": 8,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.012664907651715039
+    ],
+    "programs holding wrong accepted at 10": 3,
+    "programs with a wrong answer": 198,
+    "wrong accepted at 10, list": [
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "(n <= 60) && (m < 60)",
+      4
+     ],
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "n <= 60 && m < 60",
+      1
+     ],
+     [
+      "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "(counter >= 0 && counter < 50)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(st == 1) || (c < last)",
+      4
+     ]
+    ]
+   },
+   "more": {
+    "usable": 1217,
+    "proved": 275,
+    "wrong": 802,
+    "undecided": 140,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 234,
+     "2": 50,
+     "5": 15,
+     "10": 10,
+     "20": 10,
+     "50": 5
+    },
+    "proved rejected": {
+     "1": 2,
+     "2": 9,
+     "5": 9,
+     "10": 9,
+     "20": 9,
+     "50": 9
+    },
+    "proved no answer": {
+     "1": 1,
+     "2": 3,
+     "5": 6,
+     "10": 28,
+     "20": 38,
+     "50": 73
+    },
+    "proved nonlinear": 74,
+    "proved nonlinear, no answer at 10": 28,
+    "proved linear": 201,
+    "proved linear, no answer at 10": 0,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.03117206982543641
+    ],
+    "programs holding wrong accepted at 10": 3,
+    "programs with a wrong answer": 88,
+    "wrong accepted at 10, list": [
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "(n <= 60) && (m < 60)",
+      4
+     ],
+     [
+      "bh2017-ex-add_2.c::INVARIANT_MARKER_1",
+      "n <= 60 && m < 60",
+      1
+     ],
+     [
+      "egcd-ll_unwindbound50_5.c::INVARIANT_MARKER_1",
+      "(counter >= 0 && counter < 50)",
+      1
+     ],
+     [
+      "nested_delay_notd2_1.c::INVARIANT_MARKER_1",
+      "(st == 1) || (c < last)",
+      4
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    1955,
+    10
+   ],
+   "pick": {
+    "loops with a usable answer": 362,
+    "first answer proved": 80,
+    "some answer proved": 134,
+    "first accepted at 1": {
+     "proved": 105,
+     "wrong": 74,
+     "wrong, pointer comparison": 0,
+     "undecided": 17,
+     "none accepted": 166
+    },
+    "first accepted at 2": {
+     "proved": 116,
+     "wrong": 11,
+     "wrong, pointer comparison": 0,
+     "undecided": 18,
+     "none accepted": 217
+    },
+    "first accepted at 10": {
+     "proved": 113,
+     "wrong": 2,
+     "wrong, pointer comparison": 0,
+     "undecided": 10,
+     "none accepted": 237
+    },
+    "first accepted at 50": {
+     "proved": 79,
+     "wrong": 0,
+     "wrong, pointer comparison": 0,
+     "undecided": 5,
+     "none accepted": 278
+    }
+   }
+  },
+  {
+   "model": "Wonda Qwen3-0.6B",
+   "graded": "30 Nov + 4 Dec, lake",
+   "answers per loop": 8,
+   "loops": 362,
+   "answers": 2896,
+   "usable": 2875,
+   "pointer comparisons set aside": 3,
+   "all": {
+    "usable": 2872,
+    "proved": 842,
+    "wrong": 1807,
+    "undecided": 223,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 576,
+     "2": 73,
+     "5": 2,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 16,
+     "2": 17,
+     "5": 17,
+     "10": 17,
+     "20": 17,
+     "50": 18
+    },
+    "proved no answer": {
+     "1": 14,
+     "2": 21,
+     "5": 47,
+     "10": 65,
+     "20": 138,
+     "50": 351
+    },
+    "proved nonlinear": 362,
+    "proved nonlinear, no answer at 10": 60,
+    "proved linear": 480,
+    "proved linear, no answer at 10": 5,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.001735106998264893
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 214,
+    "wrong accepted at 10, list": [
+     [
+      "hard-u_5.c::INVARIANT_MARKER_1",
+      "d == B * p && p >= 1",
+      1
+     ]
+    ]
+   },
+   "more": {
+    "usable": 1230,
+    "proved": 365,
+    "wrong": 699,
+    "undecided": 166,
+    "not run": 0,
+    "esbmc missing at some bound": 0,
+    "wrong accepted": {
+     "1": 236,
+     "2": 43,
+     "5": 2,
+     "10": 1,
+     "20": 1,
+     "50": 0
+    },
+    "proved rejected": {
+     "1": 0,
+     "2": 1,
+     "5": 1,
+     "10": 1,
+     "20": 1,
+     "50": 2
+    },
+    "proved no answer": {
+     "1": 12,
+     "2": 19,
+     "5": 43,
+     "10": 46,
+     "20": 66,
+     "50": 151
+    },
+    "proved nonlinear": 89,
+    "proved nonlinear, no answer at 10": 43,
+    "proved linear": 276,
+    "proved linear, no answer at 10": 3,
+    "wrong accepted at 10, interval": [
+     0.0,
+     0.004531722054380665
+    ],
+    "programs holding wrong accepted at 10": 1,
+    "programs with a wrong answer": 92,
+    "wrong accepted at 10, list": [
+     [
+      "hard-u_5.c::INVARIANT_MARKER_1",
+      "d == B * p && p >= 1",
+      1
+     ]
+    ]
+   },
+   "with pointer cases: wrong, accepted at 10": [
+    1808,
+    2
+   ],
+   "pick": {
+    "loops with a usable answer": 362,
+    "first answer proved": 98,
+    "some answer proved": 231,
+    "first accepted at 1": {
+     "proved": 156,
+     "wrong": 132,
+     "wrong, pointer comparison": 0,
+     "undecided": 15,
+     "none accepted": 59
+    },
+    "first accepted at 2": {
+     "proved": 200,
+     "wrong": 24,
+     "wrong, pointer comparison": 0,
+     "undecided": 16,
+     "none accepted": 122
+    },
+    "first accepted at 10": {
+     "proved": 199,
+     "wrong": 0,
+     "wrong, pointer comparison": 0,
+     "undecided": 11,
+     "none accepted": 152
+    },
+    "first accepted at 50": {
+     "proved": 127,
+     "wrong": 0,
+     "wrong, pointer comparison": 0,
+     "undecided": 6,
+     "none accepted": 229
+    }
+   }
+  }
+ ]
+}

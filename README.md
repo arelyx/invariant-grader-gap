@@ -14,28 +14,33 @@ The question comes from the limitations section of the Loop-R1 preprint, which u
 bound k < 10 in its reward and says this "may introduce false positives". We found no
 measurement of how many. No model training is involved here.
 
-## Preliminary results
+## Results
 
-See `results/summary.md` (all tables), `results/examples.md` (concrete cases) and
-`docs/project_summary.pdf` (write-up). Headline numbers are in the write-up, section 5.
+All tables are in `results/final/summary.md` (also `summary.json` and `tables.tex`), produced by
+`src/final_tables.py` from the raw verdict files in this repository. The figures
+(`results/final/fig_bound_curve`, `fig_pick_of_8`, `fig_proved_side`, PDF and PNG) come from
+`src/final_figures.py`. The notes for the last runs are in `experiments/dec04/notes.md`.
 
-3,935 valid candidates graded by both tools (UAutomizer: 1,628 proved, 2,016 wrong, 291 no answer).
+Wrong invariants (UAutomizer FALSE) that the bounded check accepts, all 362 loops. Pointer
+comparisons with 0 or NULL are set aside (undefined C, see `experiments/nov23/x_pointer`). Each
+row is one model run. Runs with 1 and with 8 answers per loop are never added together. The
+interval resamples whole programs.
 
-| bound k | wrong invariants the bounded check accepts |
-|---|---|
-| 1 | 737 / 2,016 (36.6%) |
-| 2 | 119 / 2,016 (5.9%) |
-| 5 | 27 / 2,016 (1.3%) |
-| 10 | 27 / 2,016 (1.3%, 95% interval 0.9 to 1.9) |
-| 50 | 10 / 2,016 (0.5%) |
+| model | answers per loop x loops | wrong | accepted at k=1 | accepted at k=10 | 95% interval at k=10 |
+|---|---|---|---|---|---|
+| Qwen3-0.6B | 1 x 362 | 211 | 65 of 211 (30.8%) | 1 of 211 (0.5%) | 0.00% to 1.47% |
+| Qwen3-1.7B (1 per loop) | 1 x 362 | 226 | 51 of 226 (22.6%) | 0 of 226 (0.0%) | 0.00% to 0.00% |
+| Qwen3-4B | 1 x 362 | 212 | 61 of 212 (28.8%) | 0 of 212 (0.0%) | 0.00% to 0.00% |
+| Wonda Qwen3-4B | 8 x 362 | 1,359 | 553 of 1,359 (40.7%) | 7 of 1,359 (0.5%) | 0.00% to 1.61% |
+| Llama-3.2-1B | 8 x 362 | 726 | 145 of 726 (20.0%) | 2 of 726 (0.3%) | 0.00% to 0.88% |
+| Qwen2.5-Coder-1.5B | 8 x 362 | 1,801 | 476 of 1,801 (26.4%) | 23 of 1,801 (1.3%) | 0.44% to 2.36% |
+| Qwen3-1.7B (8 per loop) | 8 x 362 | 1,955 | 416 of 1,955 (21.3%) | 10 of 1,955 (0.5%) | 0.00% to 1.27% |
+| Wonda Qwen3-0.6B | 8 x 362 | 1,807 | 576 of 1,807 (31.9%) | 1 of 1,807 (0.1%) | 0.00% to 0.17% |
 
-- Of the 27 at k=10, 4 are true bound effects (one loop, caught at k=50). The other 23 are
-  pointer-versus-zero comparisons on list programs that a larger bound does not catch.
-- 34 candidates were proved by UAutomizer and rejected by ESBMC; the ones inspected are signed
-  overflow.
-- Among proved invariants, ESBMC times out on 12.8% at k=10 and 41.7% at k=50.
-- Picking one of 8 samples per loop: first sample is proved 46.4% of the time, first sample
-  accepted at k=10 is proved 69.9%, best possible 76.5%.
+UAutomizer TIMEOUT, UNKNOWN and ERROR are never counted as right or wrong. The undecided counts,
+the 155 long loops, the proved invariants the check rejects or does not answer, and the pick-one-of-8
+comparison are in `results/final/summary.md`. The earlier tables (`results/summary.md`, 11 November
+data only) are kept for reference.
 
 ## How it works
 
@@ -62,14 +67,19 @@ src/full_grader.py    UAutomizer wrapper
 src/generate.py       samples candidate invariants from a model served by vLLM
 src/run_cheap.py      bounded check over a candidates file, at several bounds
 src/run_full.py       UAutomizer over a candidates file
-src/analyze.py        joins both verdicts, counts disagreements, writes results/
+src/analyze.py        joins both verdicts, counts disagreements, writes results/ (11 November data)
+src/final_tables.py   final tables for every model run, writes results/final/summary.{md,json}, tables.tex
+src/final_figures.py  the three final figures from results/final/summary.json (needs matplotlib)
 scripts/setup.sh      fetches Wonda, UAutomizer and ESBMC into third_party/
 scripts/gen_batch.sh  serve one model, sample, stop the server
 scripts/import_prior_runs.py   imports the candidates graded on 2026-11-10
 scripts/show_query.py prints the C file for one candidate
+scripts/demo_one.py   grades one (loop, invariant) pair with both tools at chosen bounds
 data/instances.json   362 loops from 219 InvBench programs (from the Wonda evaluation set)
 data/candidates*.jsonl  sampled invariants; batch 1 already carries UAutomizer verdicts
 results/              raw verdicts (jsonl), summary tables, examples, figure
+results/final/        final tables and figures for all eight model runs
+experiments/          follow-up runs and their notes (see experiments/README.md)
 docs/                 LaTeX write-up
 ```
 
@@ -101,7 +111,7 @@ Sampling new candidates needs a GPU and vLLM: `scripts/gen_batch.sh <tag> <hf mo
 - 103 of the 362 loops are in programs whose loops are capped by a small constant, where a
   bounded check is complete once k reaches the cap.
 - Both graders ran at the same time on one 32-core machine, so some timeouts may be load.
-- All models are Qwen3 based.
+- Six of the eight model runs are Qwen3 based; the others are Llama-3.2-1B and Qwen2.5-Coder-1.5B.
 
 ## Credits and data
 
