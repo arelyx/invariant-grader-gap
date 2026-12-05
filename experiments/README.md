@@ -36,6 +36,7 @@ without editing those paths. The result files are complete and can be read as th
 | `nov23/x_adversarial` | Can a model fool the check on purpose? | A large closed model, told how the check works, fools it on 82 of 362 loops. The three small models manage 5, 8 and 2 loops. |
 | `nov23/x_ranking` | The same measurement for ranking functions | Only the instrumentation is worth keeping; the data came from models outside the project's scope. |
 | `nov30` | Checks against the work split of 17 November | See below. |
+| `dec04` | Finish Wonda 0.6B grading, retry the base models' undecided answers at 300 s | See "Open" below and `dec04/notes.md`. |
 
 ## 30 November: against the work split of 17 November
 
@@ -80,8 +81,17 @@ Later the same evening (`nov30/notes.md`, items 7 to 10):
 
 ## Open
 
-- Finish grading Wonda's 0.6B model (`nov30/x_wonda_small/notes.md` says how).
-- How to state the headline: 0.4% for the 11 November models against 1.2% for the Coder base
-  model, and the two differ in kind.
-- 441 base-model invariants and 160 earlier ones have no UAutomizer verdict.
+Done on 4 December (`dec04/notes.md`):
+
+- Wonda's 0.6B model is fully graded: 1 of 1,807 wrong invariants accepted at bound 10.
+- 393 of the 441 undecided base-model pairs were retried at 300 s; 17 were decided (13 proved, 4 refuted).
+- The final tables for all eight model runs are in `results/final/` (`src/final_tables.py`).
+
+Still open:
+
+- 48 of the 441 base-model pairs (92 answers, all hard loops) never ran, because the 300 s retry
+  stopped early. `dec04/notes.md` section 4.2 says how to finish them. They count as undecided.
+- How to state the headline: 0.5% or less for most runs against 1.3% for the Coder base model, and
+  the two differ in kind.
+- 160 distinct pairs of the 11 November data still have no UAutomizer verdict after the longer-limit retry in `nov23/x_undecided`.
 - The quick analyses in `nov23/x_main_analysis` have not been redone.

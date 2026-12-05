@@ -1,0 +1,11 @@
+Mon Nov 30 06:19:56 PM PST 2026 cheap round, 0 rows, final=0
+Mon Nov 30 06:20:07 PM PST 2026 cheap round, 40 rows, final=0
+Mon Nov 30 06:20:36 PM PST 2026 round start, 240 rows, final=0
+Mon Nov 30 06:23:35 PM PST 2026 UAutomizer on accepted-at-10: 58 answers so far
+Mon Nov 30 06:23:51 PM PST 2026 A round start, 1632 rows, final=0
+Mon Nov 30 06:26:34 PM PST 2026 A round start, 2712 rows, final=0
+Mon Nov 30 06:33:19 PM PST 2026 A round start, 2896 rows, final=1
+Mon Nov 30 06:33:53 PM PST 2026 A done
+carried rows written: 3486
+Mon Nov 30 06:33:53 PM PST 2026 B start: 811 answers accepted at 10; C: 961 answers to run at 20 and 50
+paused bounds-20/50 runner 4130266 at 18:40:02

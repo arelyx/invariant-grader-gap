@@ -1,0 +1,75 @@
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < (p + q) && p >= 0", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 13.09, "limit_2x": 60}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < (p * 2) + q", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 14.81, "limit_2x": 60}
+{"instance": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_1", "invariant": "(p * p) + (q * r) == n * q", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 32.73, "limit_2x": 60}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < (p * 4 + q) && p >= 0", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 25.55, "limit_2x": 60}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < 4 * p + q", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 28.27, "limit_2x": 60}
+{"instance": "hard2_valuebound2_6.c::INVARIANT_MARKER_2", "invariant": "1 <= d && d <= 2 * p", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 8.42, "limit_2x": 60}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < 4 * p + q", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 27.01, "limit_2x": 60}
+{"instance": "sll-buckets-2_3.c::INVARIANT_MARKER_3", "invariant": "bcki != NULL", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "sqmf_1.c::INVARIANT_MARKER_3", "invariant": "0 <= i && i < N && a[i] == i + i * i", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.03, "limit_2x": 60}
+{"instance": "dijkstra-u_valuebound2_1.c::INVARIANT_MARKER_2", "invariant": "r < (p * 4 + q) && p >= 0", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 27.37, "limit_2x": 60}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "a == x * p + y * r", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 22.2, "limit_2x": 60}
+{"instance": "egcd3-ll_valuebound2_1.c::INVARIANT_MARKER_1", "invariant": "(y * r + x * p) == a", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 22.48, "limit_2x": 60}
+{"instance": "nested_delay_notd2_1.c::INVARIANT_MARKER_2", "invariant": "d == 0 || c < last + 1", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 22.5, "limit_2x": 60}
+{"instance": "hard2_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "d == B * p && (p != 1 || d == B)", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 23.11, "limit_2x": 60}
+{"instance": "hard-ll_valuebound2_4.c::INVARIANT_MARKER_2", "invariant": "A == B * q + r && 1 <= B", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 16.89, "limit_2x": 60}
+{"instance": "divbin2_valuebound1_2.c::INVARIANT_MARKER_2", "invariant": "A == q * B + r", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 27.57, "limit_2x": 60}
+{"instance": "sll-buckets-2_3.c::INVARIANT_MARKER_2", "invariant": "bcki != NULL", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "divbin2_valuebound1_2.c::INVARIANT_MARKER_2", "invariant": "r >= 0 && A == (q * b + r)", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.04, "limit_2x": 60}
+{"instance": "freire2_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "4*s - 12*r*r == 1", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "freire2_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "(4*s - (12*r*r)) == 1", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "prodbin-ll_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "z + (x * y) == a * b", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "prodbin-ll_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "z + x * y == a * b", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.05, "limit_2x": 240}
+{"instance": "prodbin-ll_valuebound10_1.c::INVARIANT_MARKER_1", "invariant": "z + x*y == a*b", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_2", "invariant": "r + d * q == A", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 98.92, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_2", "invariant": "(p * p) + (r * q) == n * q", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 112.72, "limit_2x": 240}
+{"instance": "hard-u_valuebound1_6.c::INVARIANT_MARKER_2", "invariant": "A == d * q + r", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 129.87, "limit_2x": 240}
+{"instance": "freire2_valuebound10_6.c::INVARIANT_MARKER_1", "invariant": "r <= 5 && r >= 1", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 165.24, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_2.c::INVARIANT_MARKER_2", "invariant": "p * p + r * q == n * q", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 146.56, "limit_2x": 240}
+{"instance": "egcd2-ll_valuebound50_2.c::INVARIANT_MARKER_2", "invariant": "a == x * p + y * r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.11, "limit_2x": 240}
+{"instance": "hard2_4.c::INVARIANT_MARKER_2", "invariant": "A == B * q + r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "hard2_4.c::INVARIANT_MARKER_2", "invariant": "A == r + (q * B)", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "hard2_4.c::INVARIANT_MARKER_2", "invariant": "1 <= B && A == (q * B) + r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.1, "limit_2x": 240}
+{"instance": "prodbin-ll_valuebound5_1.c::INVARIANT_MARKER_1", "invariant": "z + x*y == a*b && 0 <= x && x <= 5*a && 0 <= y", "split": "easy", "full_correct_2x": "FALSE", "t_correct_2x": 16.78, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_3", "invariant": "a == x * p + y * r && b == x * q + y * s", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.04, "limit_2x": 60}
+{"instance": "hard2_4.c::INVARIANT_MARKER_2", "invariant": "A == (q * B) + r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "sll-buckets-2_3.c::INVARIANT_MARKER_3", "invariant": "bcki == NULL", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.04, "limit_2x": 60}
+{"instance": "tree_del_rec_3.c::INVARIANT_MARKER_2", "invariant": "n == m + i", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "tree_del_rec_3.c::INVARIANT_MARKER_2", "invariant": "m == n && 1 <= n", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "tree_del_rec_3.c::INVARIANT_MARKER_2", "invariant": "m == n && i >= 0", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "tree_del_rec_3.c::INVARIANT_MARKER_2", "invariant": "0 <= i && i < m && n == i + m", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "tree_del_rec_3.c::INVARIANT_MARKER_2", "invariant": "m == n && i + 1 <= m", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2", "invariant": "end == NULL || end->colour == BLACK", "split": "easy", "full_correct_2x": "FALSE", "t_correct_2x": 40.15, "limit_2x": 60}
+{"instance": "sll-buckets-2_3.c::INVARIANT_MARKER_4", "invariant": "bcki != NULL && (bcki == bucket || bcki->list == NULL)", "split": "easy", "full_correct_2x": "FALSE", "t_correct_2x": 24.65, "limit_2x": 60}
+{"instance": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2", "invariant": "end == NULL || end != 1", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.03, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_1", "invariant": "a == x * p + y * r", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 40.67, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2", "invariant": "1 <= b && 1 <= a", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 17.64, "limit_2x": 60}
+{"instance": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_2", "invariant": "end == NULL || (end != NULL && end->colour == BLACK)", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.06, "limit_2x": 60}
+{"instance": "freire2_valuebound10_4.c::INVARIANT_MARKER_1", "invariant": "r >= 1 && x >= 3.25 - s", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2", "invariant": "1 <= b && 0 <= a", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 22.56, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound50_4.c::INVARIANT_MARKER_2", "invariant": "1 <= b && a >= 1", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 21.35, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_2", "invariant": "a == x * p + y * r", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 56.88, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_1.c::INVARIANT_MARKER_2", "invariant": "a == x * p + y * r && b == x * q + y * s", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.05, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_3", "invariant": "1 <= b && a == k * b + c", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 37.37, "limit_2x": 60}
+{"instance": "egcd3-ll_unwindbound10_3.c::INVARIANT_MARKER_2", "invariant": "1 <= counter && counter <= 10 && 1 <= a && 0 <= b", "split": "easy", "full_correct_2x": "TRUE", "t_correct_2x": 22.48, "limit_2x": 60}
+{"instance": "dll-rb-cnstr_1-2_3.c::INVARIANT_MARKER_3", "invariant": "end == NULL || (RED == list->colour && end != NULL)", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.05, "limit_2x": 60}
+{"instance": "dijkstra-u_unwindbound2_6.c::INVARIANT_MARKER_2", "invariant": "p * p + q * q == n * r + 4 * q * p", "split": "easy", "full_correct_2x": "TIMEOUT", "t_correct_2x": 60.01, "limit_2x": 60}
+{"instance": "eureka_01-1_1.c::INVARIANT_MARKER_5", "invariant": "i == 0 || distance[i] >= 0", "split": "hard", "full_correct_2x": "FALSE", "t_correct_2x": 26.1, "limit_2x": 240}
+{"instance": "hard-u_5.c::INVARIANT_MARKER_2", "invariant": "B * p == d && (p == 1 || p >= 2)", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.03, "limit_2x": 240}
+{"instance": "hard-u_5.c::INVARIANT_MARKER_2", "invariant": "d == B * p", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.04, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2", "invariant": "4*n*q*r == q*(q+1)*p", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.1, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_4.c::INVARIANT_MARKER_2", "invariant": "4 * q * p == n * (n + 1) * r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.1, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_5.c::INVARIANT_MARKER_2", "invariant": "p * q * q == p * (4 * q) + 4 * n * p * r && 3 * p * r + 4 * n * q == r * r", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.07, "limit_2x": 240}
+{"instance": "egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2", "invariant": "(p * x + r * y) == a", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 154.55, "limit_2x": 240}
+{"instance": "egcd2-ll_unwindbound50_6.c::INVARIANT_MARKER_2", "invariant": "a == p*x + r*y", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 153.85, "limit_2x": 240}
+{"instance": "dijkstra-u_valuebound2_6.c::INVARIANT_MARKER_2", "invariant": "p * p + (q * r) == n * q", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 151.64, "limit_2x": 240}
+{"instance": "dll-simple-white-blue-2_2.c::INVARIANT_MARKER_4", "invariant": "head == NULL || (x != NULL && x->data <= 1)", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "egcd2_3.c::INVARIANT_MARKER_1", "invariant": "b == y * s + x * q", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "egcd2_3.c::INVARIANT_MARKER_1", "invariant": "q*x + y*s == b", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "poly1_1.c::INVARIANT_MARKER_2", "invariant": "0 <= i && i < SIZE && a[i] == i*i", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "poly1_1.c::INVARIANT_MARKER_2", "invariant": "i * i == a[i]", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.02, "limit_2x": 240}
+{"instance": "poly1_1.c::INVARIANT_MARKER_2", "invariant": "0 <= i && i < SIZE && a[i] == i * i", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.01, "limit_2x": 240}
+{"instance": "hard-u_valuebound1_4.c::INVARIANT_MARKER_2", "invariant": "q * B + r == A", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 65.43, "limit_2x": 240}
+{"instance": "geo3-ll_unwindbound2_1.c::INVARIANT_MARKER_1", "invariant": "(z*x - x + a) - (az * y) == 0", "split": "hard", "full_correct_2x": "TRUE", "t_correct_2x": 139.98, "limit_2x": 240}
+{"instance": "egcd2_3.c::INVARIANT_MARKER_2", "invariant": "b == y * s + x * q && 1 <= x && 1 <= y", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.04, "limit_2x": 240}
+{"instance": "hard2_valuebound20_5.c::INVARIANT_MARKER_1", "invariant": "r == A && B == (2 * d) / (2 * p)", "split": "hard", "full_correct_2x": "TIMEOUT", "t_correct_2x": 240.04, "limit_2x": 240}

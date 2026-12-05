@@ -1,0 +1,19 @@
+wonda06_f16: 0 loops done, 362 to do
+Warning: Failed to parse property '(x == 0 && y == 0) || (y < c && ((4 * x - 3 * y * y) + 2 * y) == 0))': :1:90: before: )
+Warning: Failed to parse property '(q*q - r <= n && (p * p + q * q - r) == 0)) || (r < n)': :1:76: before: )
+Warning: Failed to parse property '(r >= 1 && (4 * s - r * r) == 1)) || (r > 1 && x - s < 3)': :1:79: before: )
+Warning: Failed to parse property '(y == 1 && c == 1) || (c < k && ((x + y) - z) * x == c * (z - 1)))': :1:88: before: )
+Warning: Failed to parse property '(a==x&&b==y&&q*r+s*t==1&&p*q+r*s==0&&t>=0)t==1||b==y&&a==x&&q*r+s*t==0&&p*q+t*s==1&&t>=0||a==x&&b==y&&r*s+2*q*p==0&&s+t==1&&t>=0': :1:64: before: t
+Warning: Failed to parse property 'A % 2 == 1 && ((long long) 4) * A == u * u - v * v - 2 * u + 2 * v)': :1:89: before: )
+Warning: Failed to parse property '(r >= 1 && ((6 * n + 4) * p + q) == 16 * h)) || (r < 1 && (3 * n + 2) * p + q) == 4 * h)': :1:109: before: )
+Warning: Failed to parse property 'c * c + x == y * y && k <= short': : Invalid expression
+Warning: Failed to parse property '(a >= 1 && b >= 1 && ((p * x + s * y) - a) == 0)) || (a > b && (q * x + r - s * y) == 0))': :1:110: before: )
+Warning: Failed to parse property 'c[i] == b[i-1]*b[i-1]+': : Invalid expression
+Warning: Failed to parse property 'i >= 1 && c[i] == b[i-1]*b[i-1]+': : Invalid expression
+Warning: Failed to parse property '(a < b && ((r_add + 1U) << 24U) == a)) || (a >= b && (b < r_add + 1U))': :1:92: before: )
+Warning: Failed to parse property '4 * A + 4 * r == (u * u - v * v) - 2 * u + 2 * v)': :1:71: before: )
+Warning: Failed to parse property '1 <= B && ((d == 0 && (p == 1 || r >= d)) || (p == 2 * p) || (d == 2 * d && (r + 2 * p) == B * p)))': :1:121: before: )
+Warning: Failed to parse property '1 <= n && (r >= h || (p * p - n + r) == 0))': :1:65: before: )
+Warning: Failed to parse property '(i == 0 && z == 0) || (i >= 1 && ((x & (1U << i)) << i) | (y & (1U << i)) << (i + 1)))': :1:108: before: )
+Warning: Failed to parse property '(i < 8 && ((x & (1U << i)) << i) == z) || (i >= 8 && (z & (1U << i)) << i) == x)': :1:102: before: )
+wonda06_f16: done
