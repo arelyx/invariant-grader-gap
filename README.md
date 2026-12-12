@@ -48,9 +48,9 @@ Linux x86_64 with git, curl, unzip, Python 3.10 or newer and Java 21
 (`sudo apt install git curl unzip python3-venv openjdk-21-jre-headless` on Ubuntu).
 
 ```bash
-git clone --recurse-submodules https://github.com/arelyx/invariant-grader-gap.git
+git clone https://github.com/arelyx/invariant-grader-gap.git
 cd invariant-grader-gap
-make all      # = make setup (verifiers, Wonda, .venv) + make models (7 models, ~29 GB) + make check
+make all      # = make setup (Wonda, verifiers, .venv) + make models (7 models, ~29 GB) + make check
 ```
 
 Or step by step:
@@ -65,8 +65,15 @@ Or step by step:
 | `make generate TAG=q06b N=8` | serves one model with vLLM and samples N invariants per loop into `runs/q06b/candidates.jsonl`; `LOOPS=5` for a quick test | GPU, minutes to an hour |
 | `make grade TAG=q06b` | ESBMC at bounds 1, 2, 5, 10, 20, 50 and UAutomizer on those answers, then a short summary | CPU, hours for a full run |
 
-Grading and the tables need no GPU and no models. `make help` lists the targets. Already cloned
-without `--recurse-submodules`? `make setup` fetches the submodule. To look at one case by hand:
+Grading and the tables need no GPU and no models. `make help` lists the targets.
+
+Wonda is a git submodule (`third_party/wonda`, pinned to the commit the results used), and
+`make setup` checks it out. Avoid `git clone --recurse-submodules`: Wonda's own repository has a
+`data/InvBench` submodule entry with no URL, so the recursive step fails with
+`fatal: No url found for submodule path 'third_party/wonda/data/InvBench'`. The files this project
+uses are checked out anyway; run `make setup` after such a clone and carry on.
+
+To look at one case by hand:
 `.venv/bin/python scripts/demo_one.py "fermat2-ll_unwindbound20_1.c::INVARIANT_MARKER_1" "counter < 20" 2,10,20 --show`.
 
 ### Models
