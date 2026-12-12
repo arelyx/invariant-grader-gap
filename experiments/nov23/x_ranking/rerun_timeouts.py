@@ -2,12 +2,14 @@
 First runs happened while the machine was heavily overloaded (load average up to ~80 on 32 cores).
 Same timeouts (30 s easy, 120 s hard). Writes ua_rerun.jsonl (first result kept in ua.jsonl).
 usage: python rerun_timeouts.py [workers=3]"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, os, sys, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import rank_query as rq, tools
 from rank_query import queries, paths
-H = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+H = _REPO + "/experiments/nov23/x_ranking"
 W = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 UA_TO = {"easy": 30, "hard": 120}
 inst = {i["id"]: i for i in json.load(open(paths.DATA / "instances.json"))}

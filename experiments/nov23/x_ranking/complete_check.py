@@ -3,12 +3,14 @@ assertions. If ESBMC reports VERIFICATION SUCCESSFUL, no execution makes more th
 any loop and the ranking assertion holds on all of them (a proof, in ESBMC's 32-bit semantics).
 FAILED is split by the reason ESBMC prints: an unwinding assertion (inconclusive) or the ranking
 assertion (a real counterexample). usage: python complete_check.py [workers=3]"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, os, re, sys, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import rank_query as rq, tools, cheap_grader
 from rank_query import queries, paths
-H = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+H = _REPO + "/experiments/nov23/x_ranking"
 W = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 K, TO = 60, 60
 inst = {i["id"]: i for i in json.load(open(paths.DATA / "instances.json"))}

@@ -1,7 +1,9 @@
 """Coordinator's analysis of the bounded reading C (out/Cu.jsonl): --loop-invariant-check --unwind 10.
 Reuses classify_C from analyze.py without running its report."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json, sys, collections, statistics, io, contextlib
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+HERE = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, HERE + "/src")
 name = sys.argv[1] if len(sys.argv) > 1 else "Cu"   # read before the import: analyze.py overwrites sys.argv
 with contextlib.redirect_stdout(io.StringIO()):

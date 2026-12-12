@@ -1,4 +1,6 @@
 """Shared helpers: build the trip-counter file, run ESBMC / UAutomizer, keep raw output."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json
 import os
 import re
@@ -9,7 +11,7 @@ import sys
 import tempfile
 import time
 
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+REPO = _REPO
 sys.path.insert(0, f"{REPO}/src")
 import paths  # noqa: E402
 import queries  # noqa: E402

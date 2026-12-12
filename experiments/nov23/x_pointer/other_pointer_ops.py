@@ -2,11 +2,13 @@
 (b) scan every valid invariant for other pointer operations whose meaning depends on the
 memory model: pointer subtraction, pointer cast to an integer type, pointer ==/!= a nonzero
 integer constant, pointer used in arithmetic with < etc. (already counted)."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys
 from collections import Counter
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_pointer")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_pointer")
 import importlib.util
-spec = importlib.util.spec_from_file_location("f", "/home/arelyx/cse216-project/experiments/nov23/x_pointer/find_pointer_cmp.py")
+spec = importlib.util.spec_from_file_location("f", _REPO + "/experiments/nov23/x_pointer/find_pointer_cmp.py")
 import io, contextlib
 buf = io.StringIO()
 with contextlib.redirect_stdout(buf):

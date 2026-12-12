@@ -11,9 +11,11 @@ Loop sets:
   never      196 loops proved never to make more than 10 trips
   unknown    11 loops neither tool could classify
 Run from experiments/nov30:  python loopsets.py"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, glob, collections, re
-N23 = "/home/arelyx/cse216-project/experiments/nov23"
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+N23 = _REPO + "/experiments/nov23"
+REPO = _REPO
 K = (1, 2, 5, 10, 20, 50)
 J = lambda p: [json.loads(l) for l in open(p)]
 inst = {i["id"]: i for i in json.load(open(f"{REPO}/data/instances.json"))}

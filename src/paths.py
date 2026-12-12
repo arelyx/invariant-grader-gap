@@ -13,4 +13,7 @@ DATA = ROOT / "data"
 RESULTS = ROOT / "results"
 TMP = ROOT / "runs" / "tmp"
 
+if not (WONDA / "wonda" / "core").is_dir():
+    raise ImportError(f"Wonda not found at {WONDA}. It is a git submodule: run "
+                      "`git submodule update --init` (or scripts/setup.sh) from the repository root.")
 sys.path.insert(0, str(WONDA))

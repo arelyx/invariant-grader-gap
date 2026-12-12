@@ -2,8 +2,10 @@
 usage: python gen.py <model alias> <n_samples> <out.jsonl> [workers=4] [limit]
 Appends; skips (instance, sample) pairs already in out. One line per answer.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, os, subprocess, sys, tempfile, threading, time
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths  # noqa
 from wonda.eval.validate import validate_model_answer
 from concurrent.futures import ThreadPoolExecutor

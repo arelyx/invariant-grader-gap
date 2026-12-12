@@ -1,0 +1,21 @@
+{
+  "_comment": "The seven Hugging Face models behind the eight runs in results/final/summary.md (Qwen3-1.7B was run twice: 1 and 8 answers per loop). 'revision' is the commit that was sampled, where it was recorded; scripts/download_models.py and scripts/gen_batch.sh read this file.",
+  "models": [
+    {"tag": "q06b", "hf": "Qwen/Qwen3-0.6B", "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+     "runs": ["Qwen3-0.6B (1 per loop)"], "size_gb": 1.5},
+    {"tag": "q17b", "hf": "Qwen/Qwen3-1.7B", "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+     "runs": ["Qwen3-1.7B (1 per loop)", "Qwen3-1.7B (8 per loop)"], "size_gb": 4.1},
+    {"tag": "q4bi", "hf": "Qwen/Qwen3-4B-Instruct-2507", "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+     "runs": ["Qwen3-4B (1 per loop)"], "size_gb": 8.1},
+    {"tag": "w4b8", "hf": "idopinto/Wonda-Qwen3-4B-Instruct-2507-V2-gt2-e2", "revision": "e0c4aafb313cf33d15f91bd87cd0ac4dd3e5fa8d",
+     "runs": ["Wonda Qwen3-4B (8 per loop)"], "size_gb": 8.1,
+     "note": "last commit that changed the weights (2026-01-19); later commits only edit the model card"},
+    {"tag": "wonda06", "hf": "idopinto/Wonda-Qwen3-0.6B-nt-V2-gt2-e2", "revision": "6e8d59cc949d4eaf95d5d6240c0aefbb5eb9f9cb",
+     "runs": ["Wonda Qwen3-0.6B (8 per loop)"], "size_gb": 1.2},
+    {"tag": "llama32_1b", "hf": "unsloth/Llama-3.2-1B-Instruct", "revision": "5a8abab4a5d6f164389b1079fb721cfab8d7126c",
+     "runs": ["Llama-3.2-1B (8 per loop)"], "size_gb": 2.5,
+     "note": "ungated mirror of meta-llama/Llama-3.2-1B-Instruct; model.safetensors has the same SHA-256 as the official file"},
+    {"tag": "qwen25coder15", "hf": "Qwen/Qwen2.5-Coder-1.5B-Instruct", "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+     "runs": ["Qwen2.5-Coder-1.5B (8 per loop)"], "size_gb": 3.1}
+  ]
+}

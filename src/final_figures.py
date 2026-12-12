@@ -27,7 +27,8 @@ FLOOR = 0.03   # zero drawn here on the log axis and labelled 0
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight")
+    # no CreationDate, so rerunning on unchanged data leaves the PDFs byte-identical
+    fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight", metadata={"CreationDate": None})
     fig.savefig(OUT / f"{name}.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
 

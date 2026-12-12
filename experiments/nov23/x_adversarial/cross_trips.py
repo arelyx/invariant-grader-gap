@@ -1,8 +1,10 @@
 """Cross fooled loops with x_trips/trips_final.json (column "10": can the loop be entered more
 than 10 times: more / never / unknown). usage: python cross_trips.py <tag> [<tag2>]"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys, collections, re
-T = json.load(open("/home/arelyx/cse216-project/experiments/nov23/x_trips/trips_final.json"))
-I = {i["id"]: i for i in json.load(open("/home/arelyx/cse216-project/invariant-grader-gap/data/instances.json"))}
+T = json.load(open(_REPO + "/experiments/nov23/x_trips/trips_final.json"))
+I = {i["id"]: i for i in json.load(open(_REPO + "/data/instances.json"))}
 def cap(iid):
     m = re.search(r"unwindbound(\d+)", I[iid]["file"])
     return "none" if not m else ("cap<=10" if int(m.group(1)) <= 10 else "cap>10")

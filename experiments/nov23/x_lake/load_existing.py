@@ -4,11 +4,13 @@ rows(): one dict per valid candidate graded by both tools, with
   full  = UAutomizer decision (TRUE/FALSE/UNKNOWN/TIMEOUT/ERROR), cls = proved/wrong/no answer,
   cheap = {k: ESBMC verdict}
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob
 import json
 from collections import defaultdict
 
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+REPO = _REPO
 BOUNDS = [1, 2, 5, 10, 20, 50]
 
 

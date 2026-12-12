@@ -6,12 +6,14 @@ usage:
   run_tools.py query <instance_id> <invariant> <out_c_file>   (build the correctness query)
 Every run appends one line to runs.jsonl (tool, file, verdict, seconds, command).
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, os, shutil, signal, subprocess, sys, time
 
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_pointer/"
+HERE = _REPO + "/experiments/nov23/x_pointer/"
 LOG = HERE + "runs.jsonl"
 
 

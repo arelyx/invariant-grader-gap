@@ -1,0 +1,5 @@
+# Grading, tables and figures. Installed into .venv by scripts/setup.sh.
+# pycparser is pinned to the version that produced the results (Wonda's AstProgram parses with it).
+pycparser==3.12
+matplotlib>=3.8
+huggingface_hub>=0.34

@@ -1,5 +1,7 @@
 """Final tables for notes.md. Reads only out/*.jsonl and the repo data; runs no tool.
 usage: python src/final.py > out/final_tables.md"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import contextlib
 import io
 import json
@@ -8,7 +10,7 @@ import statistics
 import sys
 from collections import Counter
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+HERE = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, HERE + "/src")
 with contextlib.redirect_stdout(io.StringIO()):
     import analyze as A   # loads data; its report is discarded

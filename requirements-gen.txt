@@ -1,0 +1,3 @@
+# Model serving for scripts/gen_batch.sh. Installed into .venv-gen by `scripts/setup.sh --gen`.
+# 0.33.0 is the version that served the 11 November runs. Needs an NVIDIA GPU.
+vllm==0.33.0

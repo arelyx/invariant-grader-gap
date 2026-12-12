@@ -8,11 +8,13 @@ toolchain search, same CLI settings, same output parsing in run_ultimate), excep
 settings file is chosen by the first argument and there is no second run. With "bitvector" this
 is exactly the call Ultimate.py makes on its retry ("Retrying with bit-precise analysis").
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import importlib.util
 import os
 import sys
 
-UA = "/home/arelyx/cse216-project/invariant-grader-gap/third_party/uautomizer/UAutomizer-linux/Ultimate.py"
+UA = _REPO + "/third_party/uautomizer/UAutomizer-linux/Ultimate.py"
 spec = importlib.util.spec_from_file_location("ultimate_wrapper", UA)
 U = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(U)

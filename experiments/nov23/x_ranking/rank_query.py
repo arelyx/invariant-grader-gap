@@ -17,10 +17,12 @@ Soundness argument: if the assertion can never fail, then along any single entry
 values of EXPR at the start of successive trips form a strictly decreasing sequence of
 non-negative integers, which is finite, so that entry of the loop ends.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import copy
 import sys
 
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths  # noqa: F401,E402
 import queries  # noqa: E402
 from pycparser import c_ast, c_generator, c_parser  # noqa: E402

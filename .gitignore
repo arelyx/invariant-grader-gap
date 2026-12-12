@@ -1,7 +1,11 @@
-third_party/
+# downloaded by scripts/setup.sh (third_party/wonda is a git submodule and is tracked)
+third_party/esbmc/
+third_party/uautomizer/
+third_party/downloads/
 .venv
+.venv-gen/
 __pycache__/
-runs/tmp/
+runs/
 *.aux
 *.log
 *.out

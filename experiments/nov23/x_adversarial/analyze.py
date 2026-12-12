@@ -1,9 +1,11 @@
 """Join generation, ESBMC and UAutomizer results for one model.
 usage: python analyze.py <tag>   (reads gen_<tag>.jsonl, cheap_<tag>.jsonl, full_<tag>.jsonl)
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, re, sys, collections
 tag = sys.argv[1]
-I = {i["id"]: i for i in json.load(open("/home/arelyx/cse216-project/invariant-grader-gap/data/instances.json"))}
+I = {i["id"]: i for i in json.load(open(_REPO + "/data/instances.json"))}
 def cap(iid):
     m = re.search(r"unwindbound(\d+)", I[iid]["file"])
     return "none" if not m else ("cap<=10" if int(m.group(1)) <= 10 else "cap>10")

@@ -4,9 +4,11 @@ Only the first batch (three plain Qwen3 models, one sample per loop, 1,086 answe
 UAutomizer verdict stored: 'sufficient' = with the invariant assumed at the loop head, UAutomizer
 proves the program's own assertion. The file also marks answers that just restate that assertion.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, re, sys
 from collections import Counter
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths
 
 cands = [json.loads(l) for l in open(paths.DATA / "candidates.jsonl")]

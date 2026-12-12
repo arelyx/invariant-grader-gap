@@ -1,6 +1,8 @@
 """Case 3 (inner loop of nested_delay_notd2_1, SIZE - c) with the reset statement removed."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import tools
 code = open("handcheck/case3.c").read()
 assert code.count("    __r_seen = 0;\n") == 1

@@ -1,8 +1,10 @@
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json, sys, collections
 sys.path.insert(0, "src")
 import build
 from pycparser import c_ast
-inst = json.load(open("/home/arelyx/cse216-project/invariant-grader-gap/data/instances.json"))
+inst = json.load(open(_REPO + "/data/instances.json"))
 kinds = collections.Counter(); where = collections.Counter(); bad = []
 progs = {}
 for i in inst:

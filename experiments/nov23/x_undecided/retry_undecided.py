@@ -4,9 +4,11 @@ First run used 30 s (easy loops) and 120 s (hard loops). Here: 300 s for every o
 usage: python retry_undecided.py [workers=3] [timeout=300]
 Writes retry.jsonl line by line; finished pairs are skipped on restart.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob, json, sys, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths, queries
 from full_grader import run_uautomizer
 

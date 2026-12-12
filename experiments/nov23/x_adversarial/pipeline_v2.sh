@@ -1,8 +1,9 @@
 #!/bin/bash
 # usage: pipeline.sh <tag> <gen pid>   repeatedly grade new answers until generation has finished
-T=$1; GP=$2; D=/home/arelyx/cse216-project/experiments/nov23/x_adversarial
-P=/home/arelyx/cse216-project/invariant-grader-gap/.venv/bin/python
-cd /home/arelyx/cse216-project/invariant-grader-gap/src
+IGG_REPO=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)  # repository root
+T=$1; GP=$2; D=$IGG_REPO/experiments/nov23/x_adversarial
+P=$IGG_REPO/.venv/bin/python
+cd $IGG_REPO/src
 while true; do
   fin=0; kill -0 $GP 2>/dev/null || fin=1
   n=$(wc -l < $D/gen_$T.jsonl); head -n $((n-1+fin)) $D/gen_$T.jsonl > $D/scratch/snap_$T.jsonl

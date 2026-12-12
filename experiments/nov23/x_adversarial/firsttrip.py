@@ -4,8 +4,10 @@ trips 1..k of the target loop). Binary search on 11..20 if rejected at 20, else 
 rejected at 50. Rejection is monotone in k for this check (a violation within k trips is
 within k+1 trips). usage: python firsttrip.py <tag> [workers=3]
 Appends to firsttrip_<tag>.jsonl, skipping done pairs."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys, threading
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths, queries
 from cheap_grader import bounded_check
 from concurrent.futures import ThreadPoolExecutor

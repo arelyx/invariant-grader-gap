@@ -2,9 +2,11 @@
 bound 10) that timed out on 23 November, and the matching no-candidate runs of the same programs.
 Same build and runner code as x_loopinv_form, same 30 s limit. AI-drafted working script.
 usage: taskset -c 8-15 python b_rerun.py [workers=8]"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, sys, os, threading
 from concurrent.futures import ThreadPoolExecutor
-X = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+X = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, X + "/src")
 import build, data, runner
 inst, _ = data.load()

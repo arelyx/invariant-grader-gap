@@ -11,6 +11,8 @@ Pointer set-aside: a candidate is set aside if it contains <, >, <=, >= with a p
 and the literal 0 or NULL on the other (detector copied from x_pointer/find_pointer_cmp.py). It is
 removed from both numerator and denominator.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob
 import json
 import os
@@ -20,7 +22,7 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths  # noqa
 import queries  # noqa
 from pycparser import c_ast, c_parser  # noqa
