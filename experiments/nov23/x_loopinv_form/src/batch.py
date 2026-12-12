@@ -12,6 +12,8 @@ job sets:
 Results go to out/<mode>.jsonl, one line per run, skipping keys already done.
 Raw ESBMC output is kept for the 20 audit pairs (seed 1) in raw/<mode>/.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import hashlib
 import json
 import os
@@ -21,7 +23,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+HERE = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, HERE + "/src")
 import build  # noqa: E402
 import data  # noqa: E402

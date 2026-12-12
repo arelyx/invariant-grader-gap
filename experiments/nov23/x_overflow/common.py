@@ -4,6 +4,8 @@ Loading mirrors invariant-grader-gap/src/analyze.py: candidates from data/candid
 UAutomizer verdicts from the candidate row (batch "single") or results/full_*.jsonl (keyed by
 (instance, invariant)), ESBMC 32-bit verdicts from results/cheap_*.jsonl (keyed by cid).
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob
 import json
 import os
@@ -16,7 +18,7 @@ import tempfile
 import time
 from collections import defaultdict
 
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+REPO = _REPO
 sys.path.insert(0, REPO + "/src")
 import paths  # noqa: E402
 import queries  # noqa: E402

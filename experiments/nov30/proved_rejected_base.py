@@ -3,12 +3,14 @@ pairs, 16 answers): is the cause signed overflow, as it was for the 34 in the 11
 For each pair, at the smallest rejecting bound: 32-bit again, the same with --ir (unbounded
 integers), and 32-bit with ESBMC's overflow checks on. AI-drafted working script.
 Run from experiments/nov30 with the repo's venv python."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, os, sys, collections
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_overflow")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_overflow")
 import common
 common.TMP = os.path.abspath("tmp"); os.makedirs("raw_pr", exist_ok=True)
 inst = common.instances()
-N23 = "/home/arelyx/cse216-project/experiments/nov23"
+N23 = _REPO + "/experiments/nov23"
 J = lambda p: [json.loads(l) for l in open(p)]
 first = {}
 for tag in ("llama32_1b_f16", "qwen25coder15_f16", "qwen3_17b_f16"):

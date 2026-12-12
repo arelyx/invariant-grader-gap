@@ -1,6 +1,8 @@
 """Run ESBMC on one check file in one reading; parse verdict and per-claim lines."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import os, re, signal, subprocess, tempfile, time
-E = "/home/arelyx/cse216-project/invariant-grader-gap/third_party/esbmc/release/bin/esbmc"
+E = _REPO + "/third_party/esbmc/release/bin/esbmc"
 BASE = ["--32", "--no-pointer-check", "--no-bounds-check", "--no-div-by-zero-check",
         "--force-malloc-success"]
 MODES = {
@@ -11,7 +13,7 @@ MODES = {
     "C2": ["--loop-invariant", "--unwind", "10", "--no-unwinding-assertions"],
 }
 PRELUDE = "#ifndef NULL\n#define NULL ((void *)0)\n#endif\n"
-TMP = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form/tmp"
+TMP = _REPO + "/experiments/nov23/x_loopinv_form/tmp"
 
 CLAIM = re.compile(r"^\s*(PASSED|FAILED|UNKNOWN|NOT CHECKED|VACUOUS\w*|SKIPPED|[A-Z][A-Z ]+?)\s+\[([^\]]+)\]\s+line\s+(\d+)\s+(.*)$", re.M)
 

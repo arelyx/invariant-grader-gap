@@ -1,7 +1,9 @@
 """Shared loading and the k-induction runner. Reuses the repo's loading logic (analyze.py) read-only."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob, json, os, re, signal, subprocess, sys, tempfile, time
 from collections import defaultdict
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths, queries  # noqa
 
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -1,10 +1,12 @@
 """Trap checks: (a) answers whose expression uses a variable declared unsigned or long long
 (where the long long temporary or 32-bit wraparound can matter); (b) loops for which no answer was
 proved, by loop type. Prints markdown."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, re, sys
 from collections import Counter, defaultdict
-H = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
-inst = {i["id"]: i for i in json.load(open("/home/arelyx/cse216-project/invariant-grader-gap/data/instances.json"))}
+H = _REPO + "/experiments/nov23/x_ranking"
+inst = {i["id"]: i for i in json.load(open(_REPO + "/data/instances.json"))}
 stats = {r["id"]: r for r in json.load(open(f"{H}/loop_stats.json"))}
 ua = {}
 for fn in ("ua.jsonl", "ua_rerun.jsonl"):

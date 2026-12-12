@@ -1,12 +1,14 @@
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, re, collections, glob
-B='/home/arelyx/cse216-project/'
+B=_REPO+'/'
 def jl(p):
     out=[]
     for i,l in enumerate(open(p)):
         l=l.strip()
         if l: out.append(json.loads(l))
     return out
-inst=json.load(open(B+'invariant-grader-gap/data/instances.json'))
+inst=json.load(open(B+'data/instances.json'))
 ids=[x['id'] for x in inst]; assert len(set(ids))==len(ids)
 RX=re.compile(r'counter\s*\+\+\s*\)?\s*<\s*(\d+)')
 caps={}; multi=0
@@ -82,7 +84,7 @@ for tag in ['llama32_1b_f16','qwen25coder15_f16','qwen3_17b_f16']:
 cells(tot,totcheap,'\nBASE TOTAL')
 
 # ---- 11 Nov
-G=B+'invariant-grader-gap/'
+G=B+''
 cand=[]
 for p in sorted(glob.glob(G+'data/candidates*.jsonl')): cand+=jl(p)
 cids=[c['cid'] for c in cand]; print('\nnov11 cands',len(cand),'unique cids',len(set(cids)),collections.Counter((c['batch'],c['model']) for c in cand))

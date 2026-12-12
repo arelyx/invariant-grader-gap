@@ -1,8 +1,10 @@
 """Hand check of the instrumentation on five programs. Writes the generated C and raw tool output
 to handcheck/ and a summary to handcheck/summary.jsonl."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import rank_query as rq, tools
 from rank_query import queries, paths
 inst = {i["id"]: i for i in json.load(open(paths.DATA / "instances.json"))}

@@ -2,9 +2,11 @@
 bound-10 ESBMC verdict is TIMEOUT (run or carried from a smaller bound). Same flags and 30 s
 limit as the repo's cheap grader, bound 10 run directly. AI-drafted working script.
 usage: taskset -c 8-15,24-31 <repo venv python> esbmc_timeouts_rerun.py [workers=12]"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, os, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_overflow")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_overflow")
 import common
 common.TMP = os.path.abspath("tmp")
 inst = common.instances()

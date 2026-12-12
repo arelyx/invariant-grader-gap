@@ -1,7 +1,9 @@
 """Load candidates, UAutomizer verdicts and reading-A verdicts the way the repo's analyze.py does."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import glob, json
 from collections import defaultdict
-R = "/home/arelyx/cse216-project/invariant-grader-gap"
+R = _REPO
 
 def load():
     inst = {i["id"]: i for i in json.load(open(f"{R}/data/instances.json"))}

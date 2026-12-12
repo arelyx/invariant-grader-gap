@@ -2,12 +2,14 @@
 first run (30 s / 120 s) and the double-limit rerun (60 s / 240 s). Same limit and code path as
 nov23/x_undecided/retry_undecided.py, which did this for the 11 November data.
 usage: python retry_base_undecided.py [workers=6] [timeout=300]   (writes retry_base.jsonl, skips finished)"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, sys, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths, queries
 from full_grader import run_uautomizer
-R = "/home/arelyx/cse216-project/experiments/nov23/x_lake/results"
+R = _REPO + "/experiments/nov23/x_lake/results"
 TAGS = ["llama32_1b_f16", "qwen25coder15_f16", "qwen3_17b_f16"]
 workers = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 timeout = float(sys.argv[2]) if len(sys.argv) > 2 else 300.0

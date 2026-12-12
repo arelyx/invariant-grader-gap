@@ -6,13 +6,15 @@ finished pairs, so it can be re-run. At most 3 ESBMC and 2 UAutomizer processes 
 ESBMC: 30 s per run; a REJECT or TIMEOUT at bound k is carried to every larger bound (marked
 "carried"), as in the repo's src/run_cheap.py. UAutomizer: 30 s easy, 120 s hard (src/run_full.py).
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import hashlib, json, os, sys, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import rank_query as rq, tools
 from rank_query import queries, paths
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+HERE = _REPO + "/experiments/nov23/x_ranking"
 BOUNDS = [1, 2, 5, 10, 20, 50]
 UA_TO = {"easy": 30, "hard": 120}
 inst = {i["id"]: i for i in json.load(open(paths.DATA / "instances.json"))}

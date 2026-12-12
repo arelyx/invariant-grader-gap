@@ -5,9 +5,11 @@ bound (or at a trip limit t) implies a rejection at every larger one.
 Wrong = UAutomizer FALSE in the main pass or in the 2x rerun.
 usage (from experiments/nov23): python x_lake/audit/firsttrip_lake.py [workers]
 Output: x_lake/audit/firsttrip_lake.jsonl, one line per pair, resumable."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json, sys, collections, threading
 from concurrent.futures import ThreadPoolExecutor
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_trips")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_trips")
 import tools
 K = (1, 2, 5, 10, 20, 50)
 J = lambda p: [json.loads(l) for l in open(p)]

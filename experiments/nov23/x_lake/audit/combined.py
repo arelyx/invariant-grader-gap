@@ -1,8 +1,10 @@
 """Seven-model table (coordinator's own code). Wrong = refuted by UAutomizer in the main pass or in the
 longer-limit rerun. The 23 invalid pointer comparisons of x_pointer/the23.jsonl are set aside.
 Run from experiments/nov23:  python x_lake/audit/combined.py"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json, glob, collections
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+REPO = _REPO
 K = (1, 2, 5, 10, 20, 50)
 J = lambda p: [json.loads(l) for l in open(p)]
 trips = {k: v["10"] for k, v in json.load(open("x_trips/trips_final.json")).items()}

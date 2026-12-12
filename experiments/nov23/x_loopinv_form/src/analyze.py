@@ -1,11 +1,13 @@
 """Join readings B, B2, C, C2 with UAutomizer and reading A. Prints a markdown report to stdout."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json
 import os
 import statistics
 import sys
 from collections import Counter, defaultdict
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+HERE = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, HERE + "/src")
 import data  # noqa: E402
 

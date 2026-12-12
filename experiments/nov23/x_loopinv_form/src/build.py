@@ -12,10 +12,12 @@ The marker call of the chosen loop is also removed.
 mode="marker": invariant marker before the loop, target kept.
 mode="none":   no candidate at all, target kept (baseline: the program's own assertion only).
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import copy
 import sys
 
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths  # noqa: F401,E402
 from pycparser import c_ast  # noqa: E402
 from wonda.core.ast_program import (AstProgram, PATCH, TARGET_ASSERT_MARKER,  # noqa: E402

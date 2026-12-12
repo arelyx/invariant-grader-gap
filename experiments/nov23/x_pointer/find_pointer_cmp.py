@@ -9,13 +9,15 @@ pointer if it is an ID declared as pointer, a StructRef whose field is a pointer
 a cast to a pointer type, or an expression with a pointer at top level of +/- arithmetic.
 Writes pointer_cmp_all.jsonl and the23.jsonl.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob, json, sys, re
 from collections import Counter, defaultdict
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths
 from pycparser import c_parser, c_ast
 
-OUT = "/home/arelyx/cse216-project/experiments/nov23/x_pointer/"
+OUT = _REPO + "/experiments/nov23/x_pointer/"
 BOUNDS = [1, 2, 5, 10, 20, 50]
 
 cands = []

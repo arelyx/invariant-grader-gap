@@ -2,8 +2,10 @@
 programs with replacement (5,000 times, seed 0), same method as nov23/x_main_analysis/cluster_ci.py.
 Three base models, the Coder model alone, and the 11 November data with the pointer cases set
 aside and the longer rerun included. AI-drafted. Run from experiments/nov30."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, glob, random, collections
-N23 = "/home/arelyx/cse216-project/experiments/nov23"; REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+N23 = _REPO + "/experiments/nov23"; REPO = _REPO
 J = lambda p: [json.loads(l) for l in open(p)]
 trips = {k: v["10"] for k, v in json.load(open(f"{N23}/x_trips/trips_final.json")).items()}
 sets = {}

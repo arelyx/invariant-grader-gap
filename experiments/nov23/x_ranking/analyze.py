@@ -1,8 +1,10 @@
 """Join answers with ESBMC and UAutomizer verdicts and print the tables (markdown) to stdout.
 Also writes wrong_accepted_k10.jsonl. Counts are per answer (sample), like the invariant study."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys
 from collections import Counter, defaultdict
-H = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+H = _REPO + "/experiments/nov23/x_ranking"
 BOUNDS = [1, 2, 5, 10, 20, 50]
 stats = {r["id"]: r for r in json.load(open(f"{H}/loop_stats.json"))}
 answers = []

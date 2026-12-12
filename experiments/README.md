@@ -7,10 +7,14 @@ and what was left unfinished. Read the notes before quoting a number.
 
 ## How to read the paths
 
-The scripts were run from a folder next to this repository
-(`/home/arelyx/cse216-project/experiments/`), and they contain absolute paths to that folder and
-to the repository. They are copied here unchanged, so they do not run from inside the repository
-without editing those paths. The result files are complete and can be read as they are.
+The scripts were first run from a folder next to this repository, with absolute paths to that
+folder and to the repository. Those paths are now computed from each script's own location
+(`_REPO` in Python, `$IGG_REPO` in shell), so the analysis scripts run from a fresh clone after
+`make setup`; `nov30/loopsets.py`, `nov30/cluster_ci_base.py` and `nov30/esbmc_timeouts_analyze.py`
+reproduce their committed `*_out.txt` files byte for byte. Nothing else in the scripts was changed.
+Some scripts still expect to be started from their own folder, and scripts that read the raw tool
+logs left out below cannot run. The scripts under `nov23/x_lake/lake/` and `nov30/x_wonda_small/lake/`
+ran on a second machine and keep its paths. The result files are complete and can be read as they are.
 
 ## What was left out
 

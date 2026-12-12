@@ -1,6 +1,8 @@
 """Merge b_rerun.jsonl into the reading-B sample of nov23/x_loopinv_form and recount. AI-drafted."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../.."))
 import json, collections, sys, random
-X = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+X = _REPO + "/experiments/nov23/x_loopinv_form"
 J = lambda p: [json.loads(l) for l in open(p)]
 rr = J("b_rerun.jsonl")
 print(len(rr), "reruns:", dict(collections.Counter((x['kind'], x['verdict']) for x in rr)))

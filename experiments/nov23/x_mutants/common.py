@@ -1,7 +1,9 @@
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import sys, json, glob
 from collections import defaultdict
 from pathlib import Path
-REPO = Path("/home/arelyx/cse216-project/invariant-grader-gap")
+REPO = Path(_REPO)
 sys.path.insert(0, str(REPO / "src"))
 import paths
 HERE = Path(__file__).resolve().parent

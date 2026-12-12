@@ -4,12 +4,14 @@ Files named ..._unwindboundN... contain a counter that stops the loop after N tr
 Reads only the repo's data/ and results/ files (same joins as src/analyze.py).
 usage: python capped_split.py
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob
 import json
 import re
 from collections import Counter
 
-REPO = "/home/arelyx/cse216-project/invariant-grader-gap"
+REPO = _REPO
 
 # 1. The cap of each loop, taken from its file name (None = no cap).
 def cap_of(file_name):

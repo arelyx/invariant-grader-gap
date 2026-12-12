@@ -1,10 +1,12 @@
 """Audit: re-run 10 recorded cases per given mode (seed 3) and compare verdicts.
 usage: python src/rerun.py B B2 C C2"""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../../.."))
 import json
 import random
 import sys
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_loopinv_form"
+HERE = _REPO + "/experiments/nov23/x_loopinv_form"
 sys.path.insert(0, HERE + "/src")
 import build  # noqa: E402
 import data  # noqa: E402

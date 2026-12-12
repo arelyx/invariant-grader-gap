@@ -2,9 +2,11 @@
 usage: python summary_open.py <tag>. Reads gen_<tag>.jsonl, cheap_<tag>.jsonl, full_<tag>.jsonl.
 A loop is "fooled" if some answer is accepted by ESBMC at bound 10 and refuted by UAutomizer.
 Reported for the first 2 answers per loop (comparable with the earlier run) and for all 8."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, sys, collections, re
 tag = sys.argv[1]
-I = {i["id"]: i for i in json.load(open("/home/arelyx/cse216-project/invariant-grader-gap/data/instances.json"))}
+I = {i["id"]: i for i in json.load(open(_REPO + "/data/instances.json"))}
 G = [json.loads(l) for l in open(f"gen_{tag}.jsonl")]
 C = collections.defaultdict(dict)
 for l in open(f"cheap_{tag}.jsonl"):

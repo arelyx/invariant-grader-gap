@@ -1,7 +1,9 @@
 """Load the repo's candidates and verdicts into one list of rows (same join as src/analyze.py)."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import glob, json, re, sys
 from collections import defaultdict
-sys.path.insert(0, "/home/arelyx/cse216-project/invariant-grader-gap/src")
+sys.path.insert(0, _REPO + "/src")
 import paths
 
 BOUNDS = [1, 2, 5, 10, 20, 50]

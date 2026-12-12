@@ -1,8 +1,10 @@
 """Final status of every valid answer, combining UAutomizer (first run, re-run of timeouts), the bounded
 ESBMC runs, and the complete ESBMC run (unwind 60 with unwinding assertions) on UA no-answer pairs."""
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json
 from collections import Counter, defaultdict
-H = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+H = _REPO + "/experiments/nov23/x_ranking"
 es = defaultdict(dict)
 for r in map(json.loads, open(f"{H}/esbmc.jsonl")): es[(r["instance"], r["expr"])][r["k"]] = r["verdict"]
 ua = {}

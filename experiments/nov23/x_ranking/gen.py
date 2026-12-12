@@ -3,15 +3,17 @@
 usage: python gen.py <alias haiku|sonnet> <n_samples> <out.jsonl>
 Appends one line per (instance, sample); skips finished ones. At most 4 calls in flight.
 """
+import os as _os  # repository root, relative to this file (was an absolute path on the authors' machine)
+_REPO = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "../../.."))
 import json, re, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import threading
-sys.path.insert(0, "/home/arelyx/cse216-project/experiments/nov23/x_ranking")
+sys.path.insert(0, _REPO + "/experiments/nov23/x_ranking")
 import rank_query as rq
 from rank_query import queries, paths
 from pycparser import c_parser
 
-HERE = "/home/arelyx/cse216-project/experiments/nov23/x_ranking"
+HERE = _REPO + "/experiments/nov23/x_ranking"
 SYS = open(f"{HERE}/prompt_system.txt").read().strip()
 USR = open(f"{HERE}/prompt_user.txt").read()
 alias, n, out_path = sys.argv[1], int(sys.argv[2]), sys.argv[3]
